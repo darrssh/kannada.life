@@ -140,6 +140,8 @@ CORS_ALLOWED_ORIGINS = [o.strip() for o in env("CORS_ALLOWED_ORIGINS", "https://
 CSRF_TRUSTED_ORIGINS = [o.strip() for o in env("CSRF_TRUSTED_ORIGINS", "https://kannada.life,https://api.kannada.life").split(",") if o.strip()]
 # Public base URL of this backend as seen by the static frontend (for form posts)
 PUBLIC_BACKEND_URL = env("PUBLIC_BACKEND_URL", "https://api.kannada.life").rstrip("/")
+# Path prefix of the static export ("" at domain apex; "/kannada.life" on <user>.github.io/<repo>/)
+STATIC_BASE_PATH = env("STATIC_BASE_PATH", "").rstrip("/")
 
 # LLM (OpenAI-compatible) — optional. Without a key, AI Writer falls back to a
 # clearly-marked template draft. It NEVER auto-publishes either way (apps/ai_content).

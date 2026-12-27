@@ -103,6 +103,14 @@ class Command(BaseCommand):
             )
             # RSS links -> exported xml files
             html = html.replace(f'href="/{lang}/rss/"', f'href="/{lang}/rss.xml"')
+            # Project-site subpath (e.g. <user>.github.io/kannada.life/): prefix
+            # every root-relative internal URL so CSS/JS/links resolve there.
+            # At the custom-domain apex STATIC_BASE_PATH="" and nothing changes.
+            base = getattr(settings, "STATIC_BASE_PATH", "")
+            if base:
+                html = html.replace('href="/', f'href="{base}/')
+                html = html.replace('src="/', f'src="{base}/')
+                html = html.replace('action="/', f'action="{base}/')
             if "</body>" in html:
                 html = html.replace("</body>", SUBSCRIBE_JS, 1)
             dest = out / path.strip("/") / "index.html"
@@ -121,7 +129,13 @@ class Command(BaseCommand):
         for lang in ("kn", "en", "hi"):
             d = out / lang / "search"
             d.mkdir(parents=True, exist_ok=True)
-            (d / "index.html").write_text(SEARCH_PAGE.replace("__LANG__", lang), encoding="utf-8")
+            search_html = SEARCH_PAGE.replace("__LANG__", lang)
+            base = getattr(settings, "STATIC_BASE_PATH", "")
+            if base:
+                search_html = search_html.replace('href="/', f'href="{base}/')
+                search_html = search_html.replace("fetch('/'", f"fetch('{base}/'")
+                search_html = search_html.replace("href=\"/'+LANG+'/'+it.slug+'/'\"", f"href=\"{base}/'+LANG+'/'+it.slug+'/'\"")
+            (d / "index.html").write_text(search_html, encoding="utf-8")
             items = [
                 {"title": t.title, "slug": t.slug, "summary": t.summary or t.meta_description or "", "category": t.article.category.slug}
                 for t in ArticleTranslation.objects.filter(language=lang, status=Status.PUBLISHED).select_related("article__category")
