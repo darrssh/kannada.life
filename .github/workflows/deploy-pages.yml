@@ -1,6 +1,6 @@
 name: Deploy frontend to GitHub Pages
 
-# kannada.life frontend -> GitHub Pages
+# kannada.life frontend -> GitHub Pages (retry)
 # The generated static_site/ folder is committed to the repo, so Pages
 # deployment is just an upload of that folder (no build needed in CI).
 # Re-export locally before committing content changes:
