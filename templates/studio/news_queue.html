@@ -1,0 +1,35 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<p><a href="/studio/">← Dashboard</a></p>
+<h1 style="margin-top:0">Karnataka News Queue</h1>
+<p style="color:var(--muted)">Collected stories (headline + excerpt + source link only). Edit the summary in your own words, pick the guide this update belongs to, then Approve → it publishes as a dated update on that guide. Reject anything political/crime/sensational or unverified.</p>
+
+{% if items %}
+{% for item in items %}
+<div style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px">
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+    <span class="pill">{{ item.pillar_slug|default:"general" }}</span>
+    <span style="color:var(--muted);font-size:13px">{{ item.source_name }} · {{ item.fetched_at|date:"d M H:i" }}{% if item.source_published_at %} · src {{ item.source_published_at|date:"d M" }}{% endif %}</span>
+    {% if item.matched_translation %}<span class="pill approved">matches: {{ item.matched_translation.title|truncatechars:40 }}</span>{% endif %}
+  </div>
+  <h3 style="margin:8px 0 4px"><a href="{{ item.source_url }}" target="_blank" rel="nofollow noopener">{{ item.title }} ↗</a></h3>
+  <p style="color:var(--muted);margin:0 0 12px;font-size:15px">{{ item.excerpt|truncatechars:280 }}</p>
+  <form method="post" action="/studio/news/{{ item.pk }}/action/">
+    {% csrf_token %}
+    <div class="row"><label>Update headline (edit in your words)</label><input type="text" name="title" value="{{ item.title|escape }}"></div>
+    <div class="row"><label>Summary shown to readers (2–3 lines, original)</label><textarea name="summary" rows="3">{{ item.excerpt }}</textarea></div>
+    <div class="row"><label>Link to guide</label>
+      <select name="article_id">
+        <option value="">— choose guide —</option>
+        {% for a in guides %}<option value="{{ a.pk }}" {% if item.matched_translation and item.matched_translation.article_id == a.pk %}selected{% endif %}>{{ a.topic }}</option>{% endfor %}
+      </select>
+    </div>
+    <button class="btn green" type="submit" name="decision" value="approve">Approve &amp; publish update</button>
+    <button class="btn ghost" type="submit" name="decision" value="reject">Reject</button>
+  </form>
+</div>
+{% endfor %}
+{% else %}
+<p style="color:var(--muted)">Queue empty. Run <code>python manage.py collect_news</code> to fetch today's Karnataka stories.</p>
+{% endif %}
+{% endblock %}

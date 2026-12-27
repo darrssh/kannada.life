@@ -11,6 +11,8 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 
+from django.utils.text import slugify
+
 from apps.articles.models import (
     Article,
     ArticleRevision,
@@ -18,8 +20,10 @@ from apps.articles.models import (
     AuditLog,
     DailyReport,
     EditorialReview,
+    NewsItem,
     SourceReference,
     Status,
+    UpdatePost,
 )
 from apps.ai_content.models import AIJob
 from apps.ai_content.services import generate_draft
@@ -48,6 +52,7 @@ def dashboard(request):
         "recent_audits": list(AuditLog.objects.all()[:10]),
         "daily_report": DailyReport.objects.order_by("-report_date").first(),
         "daily_reports": list(DailyReport.objects.order_by("-report_date")[:7]),
+        "pending_news": NewsItem.objects.filter(status=NewsItem.Status.PENDING).count(),
     }
     return render(request, "studio/dashboard.html", context)
 
@@ -218,6 +223,57 @@ def ai_generate(request, pk):
     warn = " AI flagged: no sources attached — add SourceReferences before review." if result["needs_source_review"] else ""
     messages.success(request, f"AI draft created as DRAFT [{language}].{warn}")
     return redirect("studio-article", pk=pk)
+
+
+@staff_required
+def news_queue(request):
+    items = list(NewsItem.objects.filter(status=NewsItem.Status.PENDING).order_by("-fetched_at")[:40])
+    guides = Article.objects.filter(translations__language="kn", translations__status=Status.PUBLISHED).distinct()
+    return render(request, "studio/news_queue.html", {"items": items, "guides": list(guides)})
+
+
+@staff_required
+@require_POST
+def news_action(request, item_id):
+    item = get_object_or_404(NewsItem, pk=item_id)
+    decision = request.POST.get("decision", "")
+    if decision == "reject":
+        item.status = NewsItem.Status.REJECTED
+        item.save(update_fields=["status"])
+        _audit(request, "news.reject", item.title[:120])
+        messages.warning(request, "News item rejected.")
+        return redirect("studio-news")
+    if decision != "approve":
+        return redirect("studio-news")
+    article_id = request.POST.get("article_id") or (item.matched_translation.article_id if item.matched_translation else None)
+    if not article_id:
+        messages.error(request, "Pick a guide to link this update to before approving.")
+        return redirect("studio-news")
+    article = get_object_or_404(Article, pk=article_id)
+    title = (request.POST.get("title") or item.title).strip()[:255]
+    summary = (request.POST.get("summary") or item.excerpt).strip()
+    base_slug = (slugify(title)[:80] or "karnataka-update")
+    slug = base_slug
+    n = 2
+    while UpdatePost.objects.filter(language="kn", slug=slug).exists():
+        slug = f"{base_slug}-{n}"
+        n += 1
+    update = UpdatePost.objects.create(
+        article=article,
+        language="kn",
+        title=title,
+        slug=slug,
+        summary=summary,
+        body=f"<p>{summary}</p><p>ಮೂಲ: <a href='{item.source_url}'>{item.source_name}</a></p>",
+        source_url=item.source_url,
+        is_published=True,
+    )
+    item.status = NewsItem.Status.APPROVED
+    item.converted_update = update
+    item.save(update_fields=["status", "converted_update"])
+    _audit(request, "news.approve", title[:120], {"update_slug": slug})
+    messages.success(request, f"News published as update: /kn/news/{slug}/ (linked from its guide)")
+    return redirect("studio-news")
 
 
 @staff_required

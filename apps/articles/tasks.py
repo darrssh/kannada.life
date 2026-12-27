@@ -17,3 +17,10 @@ def daily_research_task():
     from apps.articles.analytics import run_daily_research
 
     run_daily_research()
+
+
+@shared_task
+def collect_news_task():
+    from apps.articles.news import collect_news
+
+    collect_news()

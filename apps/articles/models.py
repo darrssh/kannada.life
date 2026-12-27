@@ -217,6 +217,41 @@ class UpdatePost(models.Model):
         return reverse("update-detail", kwargs={"lang": lang or self.language, "slug": self.slug})
 
 
+class NewsItem(models.Model):
+    """A collected Karnataka news story awaiting editorial approval.
+
+    Collector stores only headline + short excerpt + source link (never the
+    publisher's full text or images). An editor approves it in the Studio,
+    which converts it into an UpdatePost linked to the evergreen guide.
+    """
+
+    class Status(models.TextChoices):
+        PENDING = "pending", "Pending review"
+        APPROVED = "approved", "Approved (converted)"
+        REJECTED = "rejected", "Rejected"
+
+    title = models.CharField(max_length=500)
+    source_name = models.CharField(max_length=200)
+    source_url = models.URLField(max_length=1000, unique=True)
+    excerpt = models.TextField(blank=True, help_text="Short source excerpt — editor rewrites the update summary.")
+    source_published_at = models.DateTimeField(null=True, blank=True)
+    pillar_slug = models.CharField(max_length=80, blank=True, db_index=True)
+    matched_translation = models.ForeignKey(
+        "ArticleTranslation", on_delete=models.SET_NULL, null=True, blank=True, related_name="matched_news"
+    )
+    status = models.CharField(max_length=12, choices=Status.choices, default=Status.PENDING, db_index=True)
+    converted_update = models.ForeignKey(
+        UpdatePost, on_delete=models.SET_NULL, null=True, blank=True, related_name="converted_from"
+    )
+    fetched_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-fetched_at"]
+
+    def __str__(self):
+        return self.title[:80]
+
+
 class PageView(models.Model):
     """First-party traffic record (works with or without GA4)."""
 

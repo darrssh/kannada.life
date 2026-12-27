@@ -164,6 +164,10 @@ CELERY_BEAT_SCHEDULE = {
         "task": "apps.articles.tasks.daily_research_task",
         "schedule": 86400.0,
     },
+    "collect-karnataka-news": {
+        "task": "apps.articles.tasks.collect_news_task",
+        "schedule": 21600.0,  # every 6 hours; editor approves from the Studio queue
+    },
 }
 
 if not DEBUG:

@@ -12,7 +12,8 @@ from apps.articles.models import (
     Status,
 )
 from apps.articles.analytics import run_daily_research
-from apps.articles.models import DailyReport, PageView, SearchLog
+from apps.articles.models import DailyReport, NewsItem, PageView, SearchLog, UpdatePost
+from apps.articles.news import ingest, parse_rss
 from apps.editorial.models import TopicIdea
 from apps.subscriptions.models import Subscriber
 
@@ -185,6 +186,47 @@ class KannadaLifeTestCase(TestCase):
 
         r = self.client.post("/api/subscribe/", data=_json.dumps({"email": "nope"}), content_type="application/json")
         self.assertEqual(r.status_code, 400)
+
+    def test_news_rss_parse_and_ingest(self):
+        xml = b"""<?xml version="1.0"?><rss version="2.0"><channel>
+        <item><title>Gruha Lakshmi instalment released in Karnataka</title>
+        <link>https://example.com/news/1</link>
+        <description>&lt;p&gt;The Karnataka government released the Gruha Lakshmi instalment.&lt;/p&gt;</description>
+        <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate></item>
+        <item><title>Man arrested in Bengaluru murder case</title>
+        <link>https://example.com/news/2</link><description>Crime story.</description></item>
+        <item><title>Weather in Tamil Nadu today</title>
+        <link>https://example.com/news/3</link><description>Chennai rain.</description></item>
+        </channel></rss>"""
+        items = parse_rss(xml, "TestFeed", "schemes")
+        self.assertEqual(len(items), 3)
+        created, skipped = ingest(items)
+        self.assertEqual(created, 1)  # only the Karnataka Gruha Lakshmi item passes relevance+exclusions
+        ni = NewsItem.objects.get()
+        self.assertEqual(ni.pillar_slug, "schemes")
+        self.assertEqual(ni.matched_translation_id, self.kn.pk)
+        # dedupe on re-ingest
+        created2, _ = ingest(items)
+        self.assertEqual(created2, 0)
+
+    def test_news_approve_converts_to_update(self):
+        self.client.force_login(self.editor)
+        ni = NewsItem.objects.create(
+            title="Gruha Lakshmi new instalment announced in Karnataka",
+            source_name="TestSource", source_url="https://example.com/news/approve",
+            excerpt="The government announced a new Gruha Lakshmi instalment.",
+            matched_translation=self.kn,
+        )
+        r = self.client.post(f"/studio/news/{ni.pk}/action/", {
+            "decision": "approve", "article_id": self.article.pk,
+            "title": "ಗೃಹಲಕ್ಷ್ಮಿ ಹೊಸ ಕಂತು ಘೋಷಣೆ", "summary": "ಹೊಸ ಕಂತಿನ ಬಗ್ಗೆ ಅಧಿಕೃತ ಮಾಹಿತಿ ಬಂದಿದೆ.",
+        })
+        self.assertEqual(r.status_code, 302)
+        ni.refresh_from_db()
+        self.assertEqual(ni.status, NewsItem.Status.APPROVED)
+        self.assertIsNotNone(ni.converted_update)
+        page = self.client.get(f"/kn/news/{ni.converted_update.slug}/")
+        self.assertEqual(page.status_code, 200)
 
     def test_jobs_page_and_news_page_render(self):
         self.assertEqual(self.client.get("/kn/jobs/").status_code, 200)
