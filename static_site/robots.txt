@@ -4,4 +4,4 @@ Disallow: /studio/
 Disallow: /admin/
 Disallow: */search/
 
-Sitemap: https://kannada.life/sitemap.xml
+Sitemap: https://news.kannada.life/sitemap.xml
