@@ -173,6 +173,12 @@ class Command(BaseCommand):
             r = client.get(f"/{name}")
             if r.status_code == 200:
                 (out / name).write_bytes(r.content)
+        # Persistent root files that must survive re-exports (e.g. the Google
+        # Search Console verification file in verification/).
+        verification_dir = settings.BASE_DIR / "verification"
+        if verification_dir.exists():
+            for vf in verification_dir.glob("*.html"):
+                shutil.copy2(vf, out / vf.name)
         host = settings.SITE_URL.replace("https://", "").replace("http://", "").strip("/")
         (out / "CNAME").write_text(host + "\n", encoding="utf-8")
         (out / ".nojekyll").write_text("", encoding="utf-8")
