@@ -3,7 +3,7 @@ from django.contrib.auth import views as auth_views
 from django.http import HttpResponseRedirect, JsonResponse
 from django.urls import include, path, re_path
 
-from apps.articles.views import ads_txt_view, robots_view, sitemap_view, track_view
+from apps.articles.views import ads_txt_view, news_sitemap_view, robots_view, sitemap_view, track_view
 from apps.subscriptions.views import api_subscribe
 
 LANG = r"(?P<lang>kn|en|hi)"
@@ -14,6 +14,7 @@ urlpatterns = [
     path("health/", lambda r: JsonResponse({"status": "ok", "service": "kannada.life"})),
     path("admin/", admin.site.urls),
     path("sitemap.xml", sitemap_view, name="sitemap"),
+    path("news-sitemap.xml", news_sitemap_view, name="news-sitemap"),
     path("robots.txt", robots_view, name="robots"),
     path("ads.txt", ads_txt_view, name="ads-txt"),
     # Editorial Studio (staff only)

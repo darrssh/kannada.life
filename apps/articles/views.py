@@ -90,10 +90,26 @@ def article_view(request, lang, slug):
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": t.title,
+        "datePublished": t.published_at.isoformat() if t.published_at else "",
         "dateModified": (t.published_at or t.updated_at).isoformat() if (t.published_at or t.updated_at) else "",
+        "image": [f"{settings.SITE_URL}/static/images/og-default.png"],
         "author": {"@type": "Person", "name": t.article.author.name if t.article.author else "kannada.life"},
-        "publisher": {"@type": "Organization", "name": "kannada.life"},
+        "publisher": {"@type": "Organization", "name": "kannada.life", "logo": {"@type": "ImageObject", "url": f"{settings.SITE_URL}/static/images/favicon.png"}},
         "inLanguage": lang,
+    }
+    breadcrumb_schema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "kannada.life", "item": f"{settings.SITE_URL}/{lang}/"},
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": t.article.category.name(lang),
+                "item": f"{settings.SITE_URL}/{lang}/{t.article.category.slug}/",
+            },
+            {"@type": "ListItem", "position": 3, "name": t.title, "item": f"{settings.SITE_URL}/{lang}/{t.slug}/"},
+        ],
     }
     faq_schema = None
     if t.faqs:
@@ -125,6 +141,7 @@ def article_view(request, lang, slug):
             "meta_title": t.meta_title or t.title,
             "meta_description": t.meta_description or t.summary,
             "schema_json": json.dumps(schema, ensure_ascii=False),
+            "breadcrumb_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
             "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False) if faq_schema else None,
             "subscribe_form": SubscribeForm(initial={"language": lang, "topic_slug": t.slug}),
         },
@@ -179,15 +196,19 @@ def search_view(request, lang):
     q = request.GET.get("q", "").strip()
     results = []
     if q:
-        # Cross-language/synonym expansion: romanised queries map to Kannada terms.
-        terms = [q]
-        low = q.lower()
-        for en, kn in SYNONYMS.items():
-            if en in low:
-                terms.append(kn)
-        query = Q()
-        for term in terms:
-            query |= Q(title__icontains=term) | Q(body__icontains=term) | Q(summary__icontains=term) | Q(slug__icontains=term.replace(" ", "-"))
+        # Tokenised AND search: every query token must match somewhere
+        # (title/body/summary/slug), with transliteration synonyms per token.
+        # Fixes multi-word queries like "ಗೃಹಲಕ್ಷ್ಮಿ ಸ್ಟೇಟಸ್" whose words are
+        # not adjacent in the article title.
+        tokens = [t for t in q.split() if t.strip()]
+        query = None
+        for tok in tokens:
+            g = Q(title__icontains=tok) | Q(body__icontains=tok) | Q(summary__icontains=tok) | Q(slug__icontains=tok.replace(" ", "-"))
+            for en, kn in SYNONYMS.items():
+                if tok.lower() in en:
+                    g |= Q(title__icontains=kn) | Q(body__icontains=kn) | Q(summary__icontains=kn)
+            query = g if query is None else (query & g)
+        query = query or Q()
         results = list(
             ArticleTranslation.objects.filter(query, status=Status.PUBLISHED, language=lang)
             .select_related("article__category")
@@ -267,20 +288,61 @@ def sitemap_view(request):
     from django.conf import settings as djsettings
 
     base = djsettings.SITE_URL
-    urls = []
+    entries = []  # (url, lastmod_date_or_None)
+
+    def add(url, dt=None):
+        entries.append((url, dt.date().isoformat() if dt else None))
+
     for lang in ("kn", "en", "hi"):
-        urls.append(f"{base}/{lang}/")
-        urls.append(f"{base}/{lang}/jobs/")
-        urls.append(f"{base}/{lang}/news/")
+        add(f"{base}/{lang}/")
+        add(f"{base}/{lang}/jobs/")
+        add(f"{base}/{lang}/news/")
         for c in Category.objects.all():
-            urls.append(f"{base}/{lang}/{c.slug}/")
+            add(f"{base}/{lang}/{c.slug}/")
         for t in ArticleTranslation.objects.filter(status=Status.PUBLISHED, language=lang):
             if t.is_live:
-                urls.append(f"{base}/{lang}/{t.slug}/")
+                add(f"{base}/{lang}/{t.slug}/", t.last_verified_at or t.published_at or t.updated_at)
         for u in UpdatePost.objects.filter(language=lang, is_published=True):
-            urls.append(f"{base}/{lang}/news/{u.slug}/")
-    body = "\n".join(f"  <url><loc>{u}</loc></url>" for u in urls)
-    xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n'
+            add(f"{base}/{lang}/news/{u.slug}/", u.published_at)
+    lines = []
+    for url, lm in entries:
+        lines.append(f"  <url><loc>{url}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + "</url>")
+    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(lines) + "\n</urlset>\n"
+    return HttpResponse(xml, content_type="application/xml")
+
+
+def news_sitemap_view(request):
+    """Google News sitemap for recent updates (submit separately in Search Console)."""
+    from datetime import timedelta
+
+    from django.conf import settings as djsettings
+    from django.utils import timezone as _tz
+
+    base = djsettings.SITE_URL
+    since = _tz.now() - timedelta(days=7)
+    items = UpdatePost.objects.filter(is_published=True, published_at__gte=since).order_by("-published_at")[:100]
+    body_lines = []
+    for u in items:
+        loc = f"{base}/{u.language}/news/{u.slug}/"
+        pub = u.published_at.isoformat()
+        body_lines.append(
+            "  <url>\n"
+            f"    <loc>{loc}</loc>\n"
+            "    <news:news>\n"
+            "      <news:publication><news:name>kannada.life</news:name>"
+            f"<news:language>{u.language}</news:language></news:publication>\n"
+            f"      <news:publication_date>{pub}</news:publication_date>\n"
+            f"      <news:title>{u.title}</news:title>\n"
+            "    </news:news>\n"
+            "  </url>"
+        )
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        + "\n".join(body_lines)
+        + "\n</urlset>\n"
+    )
     return HttpResponse(xml, content_type="application/xml")
 
 
@@ -294,6 +356,7 @@ def robots_view(request):
         "Disallow: /admin/\n"
         "Disallow: */search/\n\n"
         f"Sitemap: {djsettings.SITE_URL}/sitemap.xml\n"
+        f"Sitemap: {djsettings.SITE_URL}/news-sitemap.xml\n"
     )
     return HttpResponse(text, content_type="text/plain")
 

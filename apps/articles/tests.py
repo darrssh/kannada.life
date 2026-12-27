@@ -255,6 +255,16 @@ class KannadaLifeTestCase(TestCase):
             r = self.client.get("/ads.txt")
             self.assertContains(r, "google.com, pub-1234567890123456, DIRECT")
 
+    def test_search_tokenised_multiword(self):
+        # Screenshot bug: "ಗೃಹಲಕ್ಷ್ಮಿ ಸ್ಟೇಟಸ್" words are not adjacent in the title.
+        r = self.client.get("/kn/search/", {"q": "ಗೃಹಲಕ್ಷ್ಮಿ ಸ್ಟೇಟಸ್"})
+        self.assertContains(r, "gruha-lakshmi-status")
+
+    def test_news_sitemap_renders(self):
+        r = self.client.get("/news-sitemap.xml")
+        self.assertEqual(r.status_code, 200)
+        self.assertContains(r, "sitemap-news")
+
     def test_jobs_page_and_news_page_render(self):
         self.assertEqual(self.client.get("/kn/jobs/").status_code, 200)
         self.assertEqual(self.client.get("/kn/news/").status_code, 200)

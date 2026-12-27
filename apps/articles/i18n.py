@@ -40,6 +40,7 @@ UI = {
         "updated": "ನವೀಕರಿಸಲಾಗಿದೆ",
         "by": "ಬರೆದವರು",
         "reviewed_by": "ಪರಿಶೀಲಿಸಿದವರು",
+        "published": "ಪ್ರಕಟಿಸಲಾಗಿದೆ",
     },
     "en": {
         "site_name": "kannada.life",
@@ -77,6 +78,7 @@ UI = {
         "updated": "Updated",
         "by": "By",
         "reviewed_by": "Reviewed by",
+        "published": "Published",
     },
     "hi": {
         "site_name": "kannada.life",
@@ -114,6 +116,7 @@ UI = {
         "updated": "अपडेट किया गया",
         "by": "लेखक",
         "reviewed_by": "समीक्षक",
+        "published": "प्रकाशित",
     },
 }
 

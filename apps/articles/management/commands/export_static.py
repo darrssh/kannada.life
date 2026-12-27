@@ -37,21 +37,32 @@ SEARCH_PAGE = """<!DOCTYPE html><html lang="__LANG__"><head><meta charset="utf-8
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Search — kannada.life</title><meta name="robots" content="noindex,follow">
 <link rel="stylesheet" href="/static/css/site.css"></head><body>
-<header class="topbar"><div class="wrap"><a class="logo" href="/__LANG__/">kannada<span>.life</span></a></div></header>
+<header class="topbar"><div class="wrap"><a class="logo" href="/__LANG__/">kannada<span>.life</span></a><nav class="nav"><a href="/__LANG__/schemes/">Schemes</a><a href="/__LANG__/jobs/">Jobs</a><a href="/__LANG__/news/">News</a><a href="/__LANG__/help/">Help</a><span class="langs"><a href="/kn/search/">ಕನ್ನಡ</a><a href="/en/search/">English</a><a href="/hi/search/">हिन्दी</a></span></nav></div></header>
 <main class="wrap" style="padding-top:28px;max-width:820px">
 <form id="f" style="display:flex;gap:8px;margin-bottom:22px">
 <input type="search" name="q" id="q" placeholder="Search…" style="flex:1;padding:13px 15px;border:2px solid #14202b;border-radius:12px">
 <button class="btn orange" type="submit">Search</button></form>
 <div id="results" class="grid"></div><p id="none" style="color:var(--muted)"></p></main>
+<footer><div class="wrap"><small>kannada.life — independent information website. Not affiliated with the government. Always confirm on the official portal.</small></div></footer>
 <script>
 var LANG="__LANG__";
+var SYN={gruha:'ಗೃಹಲಕ್ಷ್ಮಿ',lakshmi:'ಲಕ್ಷ್ಮಿ',status:'ಸ್ಥಿತಿ',ration:'ರೇಷನ್',card:'ಕಾರ್ಡ್',scholarship:'ವಿದ್ಯಾರ್ಥಿವೇತನ',kisan:'ಕಿಸಾನ್',aadhaar:'ಆಧಾರ್',seva:'ಸೇವಾ',sindhu:'ಸಿಂಧು',payment:'ಪಾವತಿ',check:'ಪರಿಶೀಲಿಸಿ',pass:'ಪಾಸ್',bus:'ಬಸ್',job:'ಉದ್ಯೋಗ',jobs:'ಉದ್ಯೋಗ',certificate:'ಪ್ರಮಾಣಪತ್ರ'};
 var box=document.getElementById('results'), none=document.getElementById('none');
 function run(){
   var q=(new URLSearchParams(location.search).get('q')||'').toLowerCase().trim();
   document.getElementById('q').value=q;
   if(!q) return;
+  var tokens=q.split(/\\s+/).filter(Boolean);
   fetch('/'+LANG+'/search-index.json').then(function(r){return r.json();}).then(function(items){
-    var hits=items.filter(function(it){ return (it.title+' '+it.summary+' '+it.slug).toLowerCase().indexOf(q)>-1; });
+    var scored=items.map(function(it){
+      var blob=(it.title+' '+it.summary+' '+it.slug+' '+(it.keywords||'')).toLowerCase();
+      var m=0;
+      tokens.forEach(function(t){ if(blob.indexOf(t)>-1 || (SYN[t] && blob.indexOf(SYN[t])>-1)) m++; });
+      return {it:it,m:m};
+    }).filter(function(x){ return x.m>0; })
+      .sort(function(a,b){return b.m-a.m;});
+    var allTok=scored.filter(function(x){return x.m===tokens.length;});
+    var hits=(allTok.length?allTok:scored).map(function(x){return x.it;});
     if(!hits.length){ none.textContent='No results. Try a popular guide from the homepage.'; return; }
     box.innerHTML=hits.map(function(it){return '<a class="card" href="/'+LANG+'/'+it.slug+'/"><h3>'+it.title+'</h3><p>'+it.summary+'</p></a>';}).join('');
   });
@@ -137,7 +148,17 @@ class Command(BaseCommand):
                 search_html = search_html.replace("href=\"/'+LANG+'/'+it.slug+'/'\"", f"href=\"{base}/'+LANG+'/'+it.slug+'/'\"")
             (d / "index.html").write_text(search_html, encoding="utf-8")
             items = [
-                {"title": t.title, "slug": t.slug, "summary": t.summary or t.meta_description or "", "category": t.article.category.slug}
+                {
+                    "title": t.title,
+                    "slug": t.slug,
+                    "summary": t.summary or t.meta_description or "",
+                    "category": t.article.category.slug,
+                    "keywords": " ".join(
+                        [f.get("q", "") + " " + f.get("a", "") for f in t.faqs]
+                        + [s.get("heading", "") + " " + s.get("text", "") for s in t.steps]
+                        + [(e.get("label", "") + " " + e.get("value", "")) for e in t.eligibility]
+                    )[:2000],
+                }
                 for t in ArticleTranslation.objects.filter(language=lang, status=Status.PUBLISHED).select_related("article__category")
                 if t.is_live
             ]
@@ -148,7 +169,7 @@ class Command(BaseCommand):
 
         # Assets + root files
         shutil.copytree(settings.BASE_DIR / "static", out / "static")
-        for name in ("sitemap.xml", "robots.txt", "ads.txt"):
+        for name in ("sitemap.xml", "news-sitemap.xml", "robots.txt", "ads.txt"):
             r = client.get(f"/{name}")
             if r.status_code == 200:
                 (out / name).write_bytes(r.content)

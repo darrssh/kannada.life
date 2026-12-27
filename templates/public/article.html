@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block head_extra %}
 {% if schema_json %}<script type="application/ld+json">{{ schema_json|safe }}</script>{% endif %}
+{% if breadcrumb_json %}<script type="application/ld+json">{{ breadcrumb_json|safe }}</script>{% endif %}
 {% if faq_schema_json %}<script type="application/ld+json">{{ faq_schema_json|safe }}</script>{% endif %}
 {% endblock %}
 {% block content %}
@@ -13,7 +14,7 @@
   <div class="byline">
     {% if t.article.author %}{{ ui.by }} {{ t.article.author.name }}{% if t.article.author.credentials %} ({{ t.article.author.credentials }}){% endif %} · {% endif %}
     {% if t.reviewed_by %}{{ ui.reviewed_by }} {{ t.reviewed_by.get_full_name|default:t.reviewed_by.username }} · {% endif %}
-    {% if t.last_verified_at %}{{ ui.last_verified }}: {{ t.last_verified_at|date:"d M Y" }}{% endif %}
+    {% if t.published_at %}{{ ui.published }}: {{ t.published_at|date:"d M Y" }} · {% endif %}{% if t.last_verified_at %}{{ ui.last_verified }}: {{ t.last_verified_at|date:"d M Y" }}{% endif %}
   </div>
 
   {% if updates %}

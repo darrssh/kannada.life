@@ -24,6 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/site.css' %}">
 <link rel="alternate" type="application/rss+xml" title="kannada.life RSS" href="/{{ lang }}/rss/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"kannada.life","url":"{{ site_url }}/{{ lang }}/","inLanguage":"{{ lang }}","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"{{ site_url }}/{{ lang }}/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
 {% block head_extra %}{% endblock %}
 </head>
 <body>
