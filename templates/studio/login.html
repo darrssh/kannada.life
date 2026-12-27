@@ -1,0 +1,13 @@
+{% extends "studio/base.html" %}
+{% block title %}Login — Editorial Studio{% endblock %}
+{% block content %}
+<div style="max-width:420px;margin:40px auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px">
+  <h1 style="margin-top:0">Editorial Studio login</h1>
+  <form method="post">{% csrf_token %}
+    <div class="row"><label>Username</label><input type="text" name="username" required autofocus></div>
+    <div class="row"><label>Password</label><input type="password" name="password" required></div>
+    <button class="btn orange" type="submit" style="width:100%">Login</button>
+  </form>
+  <p style="color:var(--muted);font-size:14px">Staff accounts only (is_staff). Create one with <code>python manage.py createsuperuser</code>.</p>
+</div>
+{% endblock %}

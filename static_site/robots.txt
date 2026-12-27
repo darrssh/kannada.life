@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /studio/
+Disallow: /admin/
+Disallow: */search/
+
+Sitemap: https://kannada.life/sitemap.xml

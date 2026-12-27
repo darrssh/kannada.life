@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="articlewrap">
+  <h1>{{ page_title }}</h1>
+  <div class="bodytext">
+  {% if page_key == "about" %}
+    {% if lang == "kn" %}<p>kannada.life — ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು, ಉದ್ಯೋಗಗಳು, ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಸೇವೆಗಳ ಬಗ್ಗೆ ಸರಳ ಕನ್ನಡದಲ್ಲಿ ಹಂತ-ಹಂತದ ಮಾಹಿತಿ ನೀಡುವ ಸ್ವತಂತ್ರ ವೆಬ್‌ಸೈಟ್.</p><p>ಪ್ರತಿ ಲೇಖನಕ್ಕೂ ಅಧಿಕೃತ ಮೂಲ (ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್/ಅಧಿಸೂಚನೆ) ಮತ್ತು ಕೊನೆಯ ಪರಿಶೀಲನೆ ದಿನಾಂಕವನ್ನು ನಾವು ತೋರಿಸುತ್ತೇವೆ. AI ಸಾಧನಗಳು ಸಂಶೋಧನೆ ಮತ್ತು ಕರಡಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ, ಆದರೆ ಪ್ರತಿ ಆವೃತ್ತಿಯನ್ನು ಮಾನವ ಸಂಪಾದಕರು ಪರಿಶೀಲಿಸಿ ಅನುಮೋದಿಸುತ್ತಾರೆ.</p><p>ನಾವು ಕರ್ನಾಟಕ ಅಥವಾ ಭಾರತ ಸರ್ಕಾರದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ. ಯಾವಾಗಲೂ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p>
+    {% elif lang == "hi" %}<p>kannada.life — सरकारी योजनाओं, नौकरियों, छात्रवृत्ति और सेवाओं पर सरल कन्नड़ में चरण-दर-चरण जानकारी देने वाली स्वतंत्र वेबसाइट।</p><p>AI उपकरण शोध और मसौदे में मदद करते हैं, लेकिन हर संस्करण को मानव संपादक समीक्षा और अनुमोदन करते हैं। हम सरकार से संबद्ध नहीं हैं।</p>
+    {% else %}<p>kannada.life is an independent website publishing step-by-step guidance — in simple Kannada first, with English and Hindi — on Karnataka government schemes, jobs, scholarships and services.</p><p>Every article links to its official source and shows a last-verified date. AI tools assist research and drafting; a named human editor reviews and approves every published version, per language. We are not affiliated with the Government of Karnataka or India — always confirm on the official portal.</p>{% endif %}
+  {% elif page_key == "contact" %}
+    <p>{% if lang == "kn" %}ಸಂಪರ್ಕ ಇಮೇಲ್:{% elif lang == "hi" %}संपर्क ईमेल:{% else %}Contact email:{% endif %} <a href="mailto:{{ contact_email }}">{{ contact_email }}</a></p>
+    <p>{{ ui.disclaimer }}</p>
+  {% elif page_key == "privacy" %}
+    {% if lang == "kn" %}<p>ನಾವು ಕನಿಷ್ಠ ಡೇಟಾವನ್ನು ಮಾತ್ರ ಸಂಗ್ರಹಿಸುತ್ತೇವೆ: ಚಂದಾಗೆ ಇಮೇಲ್, ಭಾಷೆ ಮತ್ತು ವಿಷಯಗಳು. ದ್ವಿ-ಆಯ್ಕೆ (double opt-in) ಮೂಲಕ ಮಾತ್ರ ಚಂದಾ ಸಕ್ರಿಯಗೊಳ್ಳುತ್ತದೆ. ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಅನಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಬಹುದು ಅಥವಾ ಡೇಟಾ ಅಳಿಸಲು ವಿನಂತಿಸಬಹುದು. ನಾವು ಡೇಟಾವನ್ನು ಮಾರಾಟ ಮಾಡುವುದಿಲ್ಲ. ಆಧಾರ್/ಆರ್ಥಿಕ ದಾಖಲೆಗಳನ್ನು ನಾವು ಎಂದಿಗೂ ಕೇಳುವುದಿಲ್ಲ.</p>
+    {% elif lang == "hi" %}<p>हम केवल न्यूनतम डेटा संग्रहित करते हैं: सदस्यता के लिए ईमेल, भाषा और विषय। डेटा बेचा नहीं जाता। कभी भी सदस्यता रद्द या डेटा हटाने का अनुरोध किया जा सकता है।</p>
+    {% else %}<p>We collect the minimum data needed for subscriptions: email, language and followed topics — activated only via double opt-in. Unsubscribe or request deletion at any time via {{ contact_email }}. We never sell subscriber data and never ask for Aadhaar or financial documents. This aligns with India's DPDP Act, 2023.</p>{% endif %}
+  {% elif page_key == "terms" %}
+    {% if lang == "kn" %}<p>kannada.life ವಿಷಯವು ಸಾಮಾನ್ಯ ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ. ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಯೇ ಅಂತಿಮ. ವಿಷಯವನ್ನು ವೈಯಕ್ತಿಕ, ವಾಣಿಜ್ಯವಲ್ಲದ ಬಳಕೆಗೆ ಬಳಸಿ; ಮೂಲಗಳೊಂದಿಗೆ ಕ್ರೆಡಿಟ್ ನೀಡಿದರೆ ಮರುಪ್ರಕಟಣೆಗೆ ಅವಕಾಶವಿದೆ.</p>
+    {% elif lang == "hi" %}<p>सामग्री केवल सामान्य जानकारी के लिए है। आधिकारिक अधिसूचना ही अंतिम है।</p>
+    {% else %}<p>Content on kannada.life is general information only; the official notification always prevails. You may share links freely. Republication with credit and a link back is permitted for non-commercial use.</p>{% endif %}
+  {% elif page_key == "disclaimer" %}
+    {% if lang == "kn" %}<p>kannada.life ಸ್ವತಂತ್ರ ಮಾಹಿತಿ ವೆಬ್‌ಸೈಟ್. ಕರ್ನಾಟಕ/ಭಾರತ ಸರ್ಕಾರದೊಂದಿಗೆ ಸಂಬಂಧವಿಲ್ಲ. ದಿನಾಂಕಗಳು, ಮೊತ್ತಗಳು ಮತ್ತು ಅರ್ಹತೆ ಬದಲಾಗಬಹುದು — ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಯಾವಾಗಲೂ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p>
+    {% elif lang == "hi" %}<p>kannada.life स्वतंत्र है और सरकार से संबद्ध नहीं है। विवरण हमेशा आधिकारिक पोर्टल पर सत्यापित करें।</p>
+    {% else %}<p>kannada.life is independent and not affiliated with the Government of Karnataka or India. Dates, amounts and eligibility can change — always confirm on the official portal. Eligibility tools on this site are guidance only, not determinations.</p>{% endif %}
+  {% elif page_key == "editorial" %}
+    {% if lang == "kn" %}<p>ಪ್ರತಿ ಸರ್ಕಾರಿ ಲೇಖನಕ್ಕೂ ಅಧಿಕೃತ ಮೂಲ, ಲೇಖಕ ಮತ್ತು ಪರಿಶೀಲಕರಿದ್ದು, ಕೊನೆಯ ಪರಿಶೀಲನೆ ದಿನಾಂಕ ಗೋಚರಿಸುತ್ತದೆ. AI ಕರಡುಗಳು ಸಂಪಾದಕ ಅನುಮೋದನೆ ಇಲ್ಲದೆ ಪ್ರಕಟಗೊಳ್ಳುವುದಿಲ್ಲ. ತಪ್ಪನ್ನು {{ contact_email }} ಗೆ ತಿಳಿಸಿ — ದಿನಾಂಕದ ಅಪ್‌ಡೇಟ್ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಾವು ತಿದ್ದುಪಡಿ ಮಾಡುತ್ತೇವೆ.</p>
+    {% elif lang == "hi" %}<p>हर लेख में आधिकारिक स्रोत और अंतिम सत्यापन तिथि दी जाती है। AI मसौदे संपादक अनुमोदन के बिना प्रकाशित नहीं होते।</p>
+    {% else %}<p>Every government article carries an official source, a named author and reviewer, and a visible last-verified date. AI assists drafting; no version publishes without human approval in that language. Report errors to {{ contact_email }} — corrections are logged with dated update notes.</p>{% endif %}
+  {% elif page_key == "help" %}
+    {% if lang == "kn" %}<p><strong>ಹೇಗೆ ಹುಡುಕುವುದು?</strong> ಮುಖಪುಟದ ಹುಡುಕಾಟ ಪಟ್ಟಿಯಲ್ಲಿ ಯೋಜನೆಯ ಹೆಸರು ಬರೆಯಿರಿ (ಕನ್ನಡ ಅಥವಾ ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ).</p><p><strong>ಅಪ್‌ಡೇಟ್ ಪಡೆಯುವುದು ಹೇಗೆ?</strong> ಲೇಖನದ ಕೊನೆಯ ಚಂದಾ ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ; ಖಚಿತೀಕರಣ ಇಮೇಲ್ ಬರುತ್ತದೆ.</p><p><strong>ತಪ್ಪು ಕಂಡುಬಂದರೆ?</strong> {{ contact_email }} ಗೆ ತಿಳಿಸಿ.</p>
+    {% elif lang == "hi" %}<p><strong>कैसे खोजें?</strong> मुख्य पृष्ठ के खोज बॉक्स में योजना का नाम लिखें।</p>
+    {% else %}<p><strong>How do I search?</strong> Type the scheme or job name in the homepage search box — Kannada script or transliteration both work.</p><p><strong>How do I get updates?</strong> Use the subscription form on any article; you'll receive a confirmation email.</p><p><strong>Found an error?</strong> Email {{ contact_email }}.</p>{% endif %}
+  {% endif %}
+  </div>
+  <div class="disclaimer">{{ ui.disclaimer }}</div>
+</article>
+{% endblock %}

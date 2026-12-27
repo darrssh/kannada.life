@@ -1,0 +1,58 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<h1 style="margin-top:0">Dashboard</h1>
+<p style="color:var(--muted)">Pipeline: Research → Draft → Translation → Review → Approve → Publish. Approval is per-language; AI never publishes.</p>
+
+<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin:18px 0">
+  {% for status,n in by_status.items %}<div class="card" style="text-align:center"><div style="font-size:30px;font-weight:800">{{ n }}</div><span class="pill {{ status }}">{{ status }}</span></div>{% endfor %}
+</div>
+
+{% if daily_report %}
+<h2>Daily research &amp; analytics — {{ daily_report.report_date }}</h2>
+<table>
+  <tbody>
+    <tr><th style="width:260px">Pageviews today</th><td>{{ daily_report.pageviews }} · {{ daily_report.unique_visitors }} unique visitors</td></tr>
+    <tr><th>Internal searches (7d)</th><td>{{ daily_report.internal_searches }} · {{ daily_report.zero_result_searches }} zero-result → topics proposed below</td></tr>
+    <tr><th>New topic ideas from research</th><td>{{ daily_report.new_topic_ideas }}</td></tr>
+    <tr><th>Top zero-result queries</th><td>{% for q,n in daily_report.details.top_zero_result_queries %}{{ q }} ({{ n }}){% if not forloop.last %} · {% endif %}{% empty %}—{% endfor %}</td></tr>
+    <tr><th>Source failures / overdue reviews</th><td>{{ daily_report.details.source_failures|length }} / {{ daily_report.details.overdue_reviews }}</td></tr>
+    <tr><th>Google data</th><td>GSC rows imported: {{ daily_report.details.gsc_rows_imported }} {% if daily_report.details.gsc_error %}({{ daily_report.details.gsc_error }}){% endif %}</td></tr>
+  </tbody>
+</table>
+<p style="color:var(--muted);font-size:14px">Run manually anytime: <code>python manage.py daily_research</code> · Scheduled daily via Celery beat. Recent: {% for r in daily_reports %}{{ r.report_date }} ({{ r.pageviews }} views){% if not forloop.last %} · {% endif %}{% endfor %}</p>
+{% else %}
+<p style="background:#fdf6e3;border:1px solid #e5cf8a;border-radius:10px;padding:12px 16px">No daily report yet. Run <code>python manage.py daily_research</code> (or wait for the daily Celery job).</p>
+{% endif %}
+
+<h2>Review queue</h2>
+{% if review_queue %}
+<table><thead><tr><th>Title</th><th>Lang</th><th>Status</th><th>Updated</th><th></th></tr></thead><tbody>
+{% for t in review_queue %}<tr><td>{{ t.title }}</td><td>{{ t.language|upper }}</td><td><span class="pill {{ t.status }}">{{ t.status }}</span></td><td>{{ t.updated_at|date:"d M Y" }}</td><td><a class="btn ghost" href="/studio/articles/{{ t.article_id }}/">Open</a></td></tr>{% endfor %}
+</tbody></table>
+{% else %}<p style="color:var(--muted)">Nothing awaiting review.</p>{% endif %}
+
+<h2 style="margin-top:28px">Update required</h2>
+{% if update_required %}
+<table><thead><tr><th>Title</th><th>Lang</th><th></th></tr></thead><tbody>
+{% for t in update_required %}<tr><td>{{ t.title }}</td><td>{{ t.language|upper }}</td><td><a class="btn ghost" href="/studio/articles/{{ t.article_id }}/">Open</a></td></tr>{% endfor %}
+</tbody></table>
+{% else %}<p style="color:var(--muted)">Nothing flagged. (Weekly outdated-content sweep flags these.)</p>{% endif %}
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px">
+  <div>
+    <h2>Topic opportunities</h2>
+    {% if ideas %}<table><thead><tr><th>Topic</th><th>Score</th></tr></thead><tbody>
+    {% for i in ideas %}<tr><td>{{ i.title }} <small style="color:var(--muted)">({{ i.source }})</small></td><td>{{ i.score }}</td></tr>{% endfor %}
+    </tbody></table>{% else %}<p style="color:var(--muted)">No TopicIdeas yet — add via Django admin or a future GSC import.</p>{% endif %}
+    <p><a class="btn green" href="/studio/articles/new/">+ New article</a></p>
+  </div>
+  <div>
+    <h2>Recent AI jobs</h2>
+    {% if recent_jobs %}<table><thead><tr><th>Kind</th><th>Lang</th><th>Provider</th><th>Status</th></tr></thead><tbody>
+    {% for j in recent_jobs %}<tr><td>{{ j.kind }}</td><td>{{ j.language|upper }}</td><td>{{ j.provider }}</td><td>{{ j.status }}</td></tr>{% endfor %}
+    </tbody></table>{% else %}<p style="color:var(--muted)">No AI jobs yet.</p>{% endif %}
+    <h2 style="margin-top:20px">Recent audit</h2>
+    {% if recent_audits %}<ul style="color:var(--muted);font-size:14px">{% for a in recent_audits %}<li>{{ a.created_at|date:"d M H:i" }} — {{ a.action }} {{ a.object_repr }}</li>{% endfor %}</ul>{% else %}<p style="color:var(--muted)">No audit entries yet.</p>{% endif %}
+  </div>
+</div>
+{% endblock %}

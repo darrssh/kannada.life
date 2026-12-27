@@ -1,0 +1,52 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: deployment/docker/Dockerfile
+    env_file: .env
+    environment:
+      DJANGO_DEBUG: "False"
+      DATABASE_URL: postgres://kannada:kannada@db:5432/kannada_life
+      CELERY_BROKER_URL: redis://redis:6379/0
+    depends_on: [db, redis]
+    volumes:
+      - ./media:/app/media
+
+  worker:
+    build:
+      context: .
+      dockerfile: deployment/docker/Dockerfile
+    env_file: .env
+    environment:
+      DJANGO_DEBUG: "False"
+      DATABASE_URL: postgres://kannada:kannada@db:5432/kannada_life
+      CELERY_BROKER_URL: redis://redis:6379/0
+    depends_on: [db, redis]
+    command: celery -A config worker -l info
+
+  beat:
+    build:
+      context: .
+      dockerfile: deployment/docker/Dockerfile
+    env_file: .env
+    environment:
+      DJANGO_DEBUG: "False"
+      DATABASE_URL: postgres://kannada:kannada@db:5432/kannada_life
+      CELERY_BROKER_URL: redis://redis:6379/0
+    depends_on: [db, redis]
+    command: celery -A config beat -l info --schedule=/tmp/celerybeat-schedule
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: kannada_life
+      POSTGRES_USER: kannada
+      POSTGRES_PASSWORD: kannada
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+
+volumes:
+  pgdata:

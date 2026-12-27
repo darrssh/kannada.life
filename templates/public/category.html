@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap" style="padding-top:28px">
+  <nav class="crumb"><a href="/{{ lang }}/">{{ ui.home }}</a> › {% if lang == "kn" %}{{ category.name_kn }}{% elif lang == "hi" %}{{ category.name_hi }}{% else %}{{ category.name_en }}{% endif %}</nav>
+  <h1 style="font-size:32px;margin:0 0 8px">{{ category.icon }} {% if lang == "kn" %}{{ category.name_kn }}{% elif lang == "hi" %}{{ category.name_hi }}{% else %}{{ category.name_en }}{% endif %}</h1>
+  {% if items %}
+  <div class="grid">
+    {% for t in items %}
+    <a class="card" href="/{{ lang }}/{{ t.slug }}/"><h3>{{ t.title }}</h3><p>{{ t.summary|truncatechars:140 }}</p>
+      {% if t.job_last_date %}<span class="badge">{{ ui.deadline }}: {{ t.job_last_date }}</span>{% endif %}
+      {% if t.last_verified_at %}<br><small style="color:var(--muted)">{{ ui.last_verified }}: {{ t.last_verified_at|date:"d M Y" }}</small>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="secsub">{% if lang == "kn" %}ಈ ವಿಭಾಗದಲ್ಲಿ ಲೇಖನಗಳು ಶೀಘ್ರದಲ್ಲೇ ಪ್ರಕಟಗೊಳ್ಳುತ್ತವೆ.{% elif lang == "hi" %}इस श्रेणी में लेख जल्द ही प्रकाशित होंगे।{% else %}Articles in this category will be published soon.{% endif %}</p>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,83 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<p><a href="/studio/">← Dashboard</a> · <a href="/studio/articles/{{ article.pk }}/edit/">Edit article</a></p>
+<h1 style="margin-top:4px">{{ article.topic }}</h1>
+<p style="color:var(--muted)">{{ article.category }} · {% if article.is_job %}JOB{% else %}guide{% endif %} · tags: {{ article.tags|default:"—" }}</p>
+
+<h2>Translations (approval is per-language)</h2>
+{% if translations %}
+<table><thead><tr><th>Lang</th><th>Title</th><th>Status</th><th>Slug</th><th>Actions</th></tr></thead><tbody>
+{% for t in translations %}
+<tr>
+  <td><span class="pill">{{ t.language|upper }}</span></td>
+  <td>{{ t.title }}</td>
+  <td><span class="pill {{ t.status }}">{{ t.status }}</span></td>
+  <td><code>{{ t.slug }}</code></td>
+  <td style="white-space:nowrap">
+    <form method="post" action="/studio/translations/{{ t.pk }}/review/" style="display:inline">
+      {% csrf_token %}<input type="hidden" name="decision" value="approve"><button class="btn green" type="submit">Approve</button>
+    </form>
+    <form method="post" action="/studio/translations/{{ t.pk }}/review/" style="display:inline">
+      {% csrf_token %}<input type="hidden" name="decision" value="changes"><button class="btn ghost" type="submit">Request changes</button>
+    </form>
+    <form method="post" action="/studio/translations/{{ t.pk }}/review/" style="display:inline">
+      {% csrf_token %}<input type="hidden" name="decision" value="publish"><button class="btn orange" type="submit">Publish now</button>
+    </form>
+    <a class="btn ghost" href="/studio/translations/{{ t.pk }}/revisions/">Revisions</a>
+    {% if t.status == "published" %}<a href="/{{ t.language }}/{{ t.slug }}/" target="_blank">View ↗</a>{% endif %}
+  </td>
+</tr>
+{% endfor %}
+</tbody></table>
+{% else %}<p style="color:var(--muted)">No translations yet. Generate an AI draft or add one below.</p>{% endif %}
+
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0">
+  <form method="post" action="/studio/articles/{{ article.pk }}/ai/">{% csrf_token %}
+    <input type="hidden" name="language" value="kn"><button class="btn" type="submit">🤖 Generate KN draft (→ DRAFT)</button>
+  </form>
+  <form method="post" action="/studio/articles/{{ article.pk }}/ai/">{% csrf_token %}
+    <input type="hidden" name="language" value="en"><button class="btn" type="submit">🤖 Generate EN draft</button>
+  </form>
+  <form method="post" action="/studio/articles/{{ article.pk }}/ai/">{% csrf_token %}
+    <input type="hidden" name="language" value="hi"><button class="btn" type="submit">🤖 Generate HI draft</button>
+  </form>
+</div>
+
+<h2 style="margin-top:28px">Edit a translation</h2>
+{% for t in translations %}
+<details style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:12px">
+  <summary style="font-weight:700">Edit {{ t.language|upper }} — {{ t.title }}</summary>
+  <form method="post" action="/studio/translations/{{ t.pk }}/edit/" style="margin-top:14px">{% csrf_token %}
+    {% if translation_form.errors %}{% endif %}
+    {% include "studio/_translation_fields.html" with form=translation_form instance=t %}
+    <button class="btn orange" type="submit">Save {{ t.language|upper }}</button>
+  </form>
+  <form method="post" action="/studio/translations/{{ t.pk }}/snapshot/" style="display:inline;margin-left:8px">{% csrf_token %}
+    <input type="text" name="note" placeholder="Revision note" style="width:auto;padding:7px 10px">
+    <button class="btn ghost" type="submit">Snapshot revision</button>
+  </form>
+</details>
+{% endfor %}
+
+<h2 style="margin-top:28px">Add translation manually</h2>
+<form method="post" action="/studio/articles/{{ article.pk }}/translations/" style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px">
+  {% csrf_token %}{% include "studio/_translation_fields.html" with form=translation_form %}
+  <button class="btn green" type="submit">Add translation (starts DRAFT)</button>
+</form>
+
+<h2 style="margin-top:28px">Official sources {% if not sources %}<span class="pill update_required">required before approval</span>{% endif %}</h2>
+{% if sources %}<ul>{% for s in sources %}<li><a href="{{ s.url }}">{{ s.publisher }}</a> {% if s.notification_no %}· {{ s.notification_no }}{% endif %} · checked {{ s.checked_at|date:"d M Y" }}</li>{% endfor %}</ul>{% else %}<p style="color:var(--muted)">None yet.</p>{% endif %}
+<form method="post" action="/studio/articles/{{ article.pk }}/sources/" style="background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;max-width:640px">
+  {% csrf_token %}
+  <div class="row"><label>URL</label>{{ source_form.url }}</div>
+  <div class="row"><label>Publisher</label>{{ source_form.publisher }}</div>
+  <div class="row"><label>Source date</label>{{ source_form.source_date }}</div>
+  <div class="row"><label>Notification / GO no.</label>{{ source_form.notification_no }}</div>
+  <button class="btn" type="submit">Add source</button>
+</form>
+
+{% if updates %}
+<h2 style="margin-top:28px">News updates</h2>
+<ul>{% for u in updates %}<li>{{ u.published_at|date:"d M Y" }} — <a href="/{{ u.language }}/news/{{ u.slug }}/">{{ u.title }}</a></li>{% endfor %}</ul>
+{% endif %}
+{% endblock %}

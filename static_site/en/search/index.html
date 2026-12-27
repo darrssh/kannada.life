@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search — kannada.life</title><meta name="robots" content="noindex,follow">
+<link rel="stylesheet" href="/static/css/site.css"></head><body>
+<header class="topbar"><div class="wrap"><a class="logo" href="/en/">kannada<span>.life</span></a></div></header>
+<main class="wrap" style="padding-top:28px;max-width:820px">
+<form id="f" style="display:flex;gap:8px;margin-bottom:22px">
+<input type="search" name="q" id="q" placeholder="Search…" style="flex:1;padding:13px 15px;border:2px solid #14202b;border-radius:12px">
+<button class="btn orange" type="submit">Search</button></form>
+<div id="results" class="grid"></div><p id="none" style="color:var(--muted)"></p></main>
+<script>
+var LANG="en";
+var box=document.getElementById('results'), none=document.getElementById('none');
+function run(){
+  var q=(new URLSearchParams(location.search).get('q')||'').toLowerCase().trim();
+  document.getElementById('q').value=q;
+  if(!q) return;
+  fetch('/'+LANG+'/search-index.json').then(function(r){return r.json();}).then(function(items){
+    var hits=items.filter(function(it){ return (it.title+' '+it.summary+' '+it.slug).toLowerCase().indexOf(q)>-1; });
+    if(!hits.length){ none.textContent='No results. Try a popular guide from the homepage.'; return; }
+    box.innerHTML=hits.map(function(it){return '<a class="card" href="/'+LANG+'/'+it.slug+'/"><h3>'+it.title+'</h3><p>'+it.summary+'</p></a>';}).join('');
+  });
+}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();location.search='?q='+encodeURIComponent(document.getElementById('q').value);});
+run();
+</script></body></html>

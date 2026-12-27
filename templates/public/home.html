@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block hero %}
+<div class="hero"><div class="wrap">
+  <h1>{{ ui.hero_title }}</h1>
+  <p>{{ ui.hero_sub }}</p>
+  <form class="searchbox" action="/{{ lang }}/search/" method="get" role="search">
+    <input type="search" name="q" placeholder="{{ ui.search_placeholder }}" aria-label="{{ ui.search }}">
+    <button type="submit">{{ ui.search }}</button>
+  </form>
+  <div class="chips"><span style="color:var(--muted)">{{ ui.popular_searches }}:</span>
+    {% for s in searches %}<a href="/{{ lang }}/search/?q={{ s|urlencode }}">{{ s }}</a>{% endfor %}
+  </div>
+</div></div>
+{% endblock %}
+{% block content %}
+<div class="wrap">
+  {% if popular %}
+  <section>
+    <h2 class="sec">{{ ui.popular }}</h2>
+    <div class="grid">
+      {% for t in popular %}
+      <a class="card" href="/{{ lang }}/{{ t.slug }}/">
+        <span class="cat">{{ t.article.category.name_en }}</span>
+        <h3>{{ t.title }}</h3>
+        <p>{{ t.summary|truncatechars:130 }}</p>
+        {% if t.job_last_date %}<span class="badge">{{ ui.deadline }}: {{ t.job_last_date }}</span>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if jobs %}
+  <section>
+    <h2 class="sec">{{ ui.jobs_this_week }}</h2>
+    <p class="secsub"><a href="/{{ lang }}/jobs/">{{ ui.all_jobs }} →</a></p>
+    <div class="grid">
+      {% for t in jobs %}
+      <a class="card" href="/{{ lang }}/{{ t.slug }}/">
+        <span class="cat">{{ t.job_department|default:"Jobs" }}</span>
+        <h3>{{ t.title }}</h3>
+        <p>{{ t.job_posts }} · {{ t.job_qualification }}</p>
+        {% if t.job_last_date %}<span class="badge">{{ ui.deadline }}: {{ t.job_last_date }}</span>{% endif %}
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section>
+    <h2 class="sec">{{ ui.categories }}</h2>
+    <div class="catgrid" style="margin-top:14px">
+      {% for c in nav_categories %}
+      <a class="catchip" href="/{{ lang }}/{{ c.slug }}/"><span class="ic">{{ c.icon }}</span><span>{% if lang == "kn" %}{{ c.name_kn }}{% elif lang == "hi" %}{{ c.name_hi }}{% else %}{{ c.name_en }}{% endif %}</span></a>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% if updates %}
+  <section>
+    <h2 class="sec">{{ ui.latest_updates }}</h2>
+    <p class="secsub"><a href="/{{ lang }}/news/">{{ ui.news }} →</a></p>
+    <div class="updates">
+      {% for u in updates %}
+      <div class="upd"><time>{{ u.published_at|date:"d M Y" }}</time><h3><a href="/{{ lang }}/news/{{ u.slug }}/">{{ u.title }}</a></h3><p style="margin:0;color:var(--muted)">{{ u.summary }}</p></div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <div class="subscribe">
+    <h2>{{ ui.subscribe_title }}</h2>
+    <p>{{ ui.subscribe_text }}</p>
+    <form method="post" action="/{{ lang }}/subscribe/">
+      {% csrf_token %}
+      {{ subscribe_form.topic_slug }}
+      <input type="email" name="email" required placeholder="you@example.com" aria-label="Email">
+      <input type="hidden" name="language" value="{{ lang }}">
+      <button type="submit">{% if lang == "kn" %}ಚಂದಾ ಪಡೆಯಿರಿ{% elif lang == "hi" %}सदस्यता लें{% else %}Subscribe{% endif %}</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

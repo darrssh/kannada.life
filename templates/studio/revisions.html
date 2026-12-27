@@ -1,0 +1,10 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<p><a href="/studio/articles/{{ t.article_id }}/">← Article</a></p>
+<h1>Revisions — {{ t.title }} [{{ t.language|upper }}]</h1>
+{% if revisions %}
+<table><thead><tr><th>When</th><th>By</th><th>Note</th><th>Status in snapshot</th></tr></thead><tbody>
+{% for r in revisions %}<tr><td>{{ r.created_at|date:"d M Y H:i" }}</td><td>{{ r.created_by|default:"—" }}</td><td>{{ r.note }}</td><td>{{ r.snapshot.status }}</td></tr>{% endfor %}
+</tbody></table>
+{% else %}<p style="color:var(--muted)">No snapshots yet. Use “Snapshot revision” on the article page before major edits.</p>{% endif %}
+{% endblock %}

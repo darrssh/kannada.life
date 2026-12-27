@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap" style="padding-top:28px">
+  <h1 style="font-size:32px;margin:0 0 18px">📰 {{ ui.news }}</h1>
+  <div class="updates">
+    {% for u in updates %}
+    <div class="upd">
+      <time>{{ u.published_at|date:"d M Y" }}</time>
+      <h3><a href="/{{ lang }}/news/{{ u.slug }}/">{{ u.title }}</a></h3>
+      <p style="margin:0;color:var(--muted)">{{ u.summary }}</p>
+    </div>
+    {% empty %}
+    <p class="secsub">{% if lang == "kn" %}ಇನ್ನೂ ಅಪ್‌ಡೇಟ್‌ಗಳಿಲ್ಲ.{% elif lang == "hi" %}अभी कोई अपडेट नहीं।{% else %}No updates yet.{% endif %}</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

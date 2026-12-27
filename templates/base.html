@@ -1,0 +1,79 @@
+{% load static %}<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if meta_title %}{{ meta_title }}{% else %}kannada.life — {{ ui.tagline }}{% endif %}</title>
+<meta name="description" content="{{ meta_description|default:ui.hero_sub }}">
+{% if robots_noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+<link rel="canonical" href="{{ site_url }}/{{ lang }}{{ path_without_lang }}">
+{% for l in langs %}<link rel="alternate" hreflang="{{ l }}" href="{{ site_url }}/{{ l }}{{ path_without_lang }}">{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ site_url }}/kn{{ path_without_lang }}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ meta_title|default:ui.site_name }}">
+<meta property="og:description" content="{{ meta_description|default:ui.hero_sub }}">
+<meta property="og:url" content="{{ site_url }}/{{ lang }}{{ path_without_lang }}">
+<meta property="og:locale" content="{{ lang }}">
+<meta name="twitter:card" content="summary">
+{% if gsc_verification %}<meta name="google-site-verification" content="{{ gsc_verification }}">{% endif %}
+{% if adsense_publisher_id and adsense_publisher_id != "pub-XXXXXXXXXXXXXXXX" %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense_publisher_id }}" crossorigin="anonymous"></script>{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/site.css' %}">
+<link rel="alternate" type="application/rss+xml" title="kannada.life RSS" href="/{{ lang }}/rss/">
+{% block head_extra %}{% endblock %}
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="/{{ lang }}/">kannada<span>.life</span></a>
+    <span class="tagline">{{ ui.tagline }}</span>
+    <nav class="nav">
+      <a href="/{{ lang }}/schemes/">{% if lang == "kn" %}ಯೋಜನೆಗಳು{% elif lang == "hi" %}योजनाएँ{% else %}Schemes{% endif %}</a>
+      <a href="/{{ lang }}/jobs/">{{ ui.jobs }}</a>
+      <a href="/{{ lang }}/news/">{{ ui.news }}</a>
+      <a href="/{{ lang }}/help/">{% if lang == "kn" %}ಸಹಾಯ{% elif lang == "hi" %}सहायता{% else %}Help{% endif %}</a>
+      <span class="langs">
+        {% for l in langs %}<a href="/{{ l }}{{ path_without_lang }}" class="{% if l == lang %}active{% endif %}" hreflang="{{ l }}">{% if l == "kn" %}ಕನ್ನಡ{% elif l == "hi" %}हिन्दी{% else %}English{% endif %}</a>{% endfor %}
+      </span>
+    </nav>
+  </div>
+</header>
+
+{% block hero %}{% endblock %}
+
+<main>{% block content %}{% endblock %}</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footgrid">
+      <div>
+        <strong style="color:#fff">kannada.life</strong>
+        <span>{{ ui.trust_line }}</span>
+        <a href="mailto:{{ contact_email }}">{{ contact_email }}</a>
+      </div>
+      <div>
+        <strong style="color:#fff">{{ ui.categories }}</strong>
+        {% for c in nav_categories %}<a href="/{{ lang }}/{{ c.slug }}/">{% if lang == "kn" %}{{ c.name_kn }}{% elif lang == "hi" %}{{ c.name_hi }}{% else %}{{ c.name_en }}{% endif %}</a>{% endfor %}
+      </div>
+      <div>
+        <strong style="color:#fff">{% if lang == "kn" %}ಕಂಪನಿ{% elif lang == "hi" %}कंपनी{% else %}Company{% endif %}</strong>
+        <a href="/{{ lang }}/about/">{% if lang == "kn" %}ನಮ್ಮ ಬಗ್ಗೆ{% elif lang == "hi" %}हमारे बारे में{% else %}About{% endif %}</a>
+        <a href="/{{ lang }}/editorial-policy/">{% if lang == "kn" %}ಸಂಪಾದಕೀಯ ನೀತಿ{% elif lang == "hi" %}संपादकीय नीति{% else %}Editorial Policy{% endif %}</a>
+        <a href="/{{ lang }}/privacy-policy/">{% if lang == "kn" %}ಗೌಪ್ಯತೆ{% elif lang == "hi" %}गोपनीयता{% else %}Privacy{% endif %}</a>
+        <a href="/{{ lang }}/terms/">{% if lang == "kn" %}ನಿಯಮಗಳು{% elif lang == "hi" %}शर्तें{% else %}Terms{% endif %}</a>
+        <a href="/{{ lang }}/disclaimer/">{% if lang == "kn" %}ಹಕ್ಕು ನಿರಾಕರಣೆ{% elif lang == "hi" %}अस्वीकरण{% else %}Disclaimer{% endif %}</a>
+        <a href="/{{ lang }}/contact/">{% if lang == "kn" %}ಸಂಪರ್ಕಿಸಿ{% elif lang == "hi" %}संपर्क करें{% else %}Contact{% endif %}</a>
+      </div>
+    </div>
+    <small>© {% now "Y" %} kannada.life — {% if lang == "kn" %}ಸ್ವತಂತ್ರ ಮಾಹಿತಿ ವೆಬ್‌ಸೈಟ್. ಸರ್ಕಾರದೊಂದಿಗೆ ಸಂಬಂಧವಿಲ್ಲ.{% elif lang == "hi" %}स्वतंत्र सूचना वेबसाइट। सरकार से संबद्ध नहीं।{% else %}Independent information website. Not affiliated with the government.{% endif %}</small>
+  </div>
+</footer>
+<script src="{% static 'js/site.js' %}" defer></script>
+{% if ga_measurement_id and ga_measurement_id != "G-XXXXXXXXXX" %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ ga_measurement_id }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ ga_measurement_id }}');</script>
+{% endif %}
+{% block body_extra %}{% endblock %}
+</body>
+</html>

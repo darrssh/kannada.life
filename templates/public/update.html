@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="articlewrap">
+  <nav class="crumb"><a href="/{{ lang }}/">{{ ui.home }}</a> › <a href="/{{ lang }}/news/">{{ ui.news }}</a></nav>
+  <time style="color:var(--muted)">{{ post.published_at|date:"d M Y" }}</time>
+  <h1>{{ post.title }}</h1>
+  {% if post.summary %}<div class="answerbox">{{ post.summary }}</div>{% endif %}
+  {% if post.body %}<div class="bodytext">{{ post.body|safe }}</div>{% endif %}
+  {% if post.source_url %}<p><strong>{{ ui.sources }}:</strong> <a href="{{ post.source_url }}" rel="nofollow noopener" target="_blank">{{ post.source_url }}</a></p>{% endif %}
+  {% if guide %}<p style="margin-top:22px"><a class="btn orange" href="/{{ lang }}/{{ guide.slug }}/">{{ ui.read_guide }} →</a></p>{% endif %}
+  <div class="disclaimer">{{ ui.disclaimer }}</div>
+</article>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Editorial Studio — kannada.life{% endblock %}</title>
+<link rel="stylesheet" href="{% static 'css/site.css' %}"></head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="logo" href="/studio/">Editorial <span>Studio</span></a>
+  <span class="tagline">kannada.life · staff only</span>
+  <nav class="nav">
+    <a href="/studio/">Dashboard</a><a href="/studio/articles/new/">New article</a>
+    <a href="/admin/">Django admin</a><a href="/kn/">Public site</a>
+    {% if user.is_authenticated %}<span style="color:#c9d4dd">{{ user.username }}</span>
+    <form method="post" action="/studio/logout/" style="display:inline">{% csrf_token %}<button class="btn ghost" type="submit" style="padding:4px 12px">Logout</button></form>{% endif %}
+  </nav>
+</div></header>
+<main class="wrap studio" style="padding:24px 18px 40px">
+  {% if messages %}{% for m in messages %}<p style="background:#fdf6e3;border:1px solid #e5cf8a;border-radius:10px;padding:12px 16px">{{ m }}</p>{% endfor %}{% endif %}
+  {% block content %}{% endblock %}
+</main>
+</body></html>

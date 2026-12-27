@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% block head_extra %}
+{% if schema_json %}<script type="application/ld+json">{{ schema_json|safe }}</script>{% endif %}
+{% if faq_schema_json %}<script type="application/ld+json">{{ faq_schema_json|safe }}</script>{% endif %}
+{% endblock %}
+{% block content %}
+<article class="articlewrap">
+  <nav class="crumb"><a href="/{{ lang }}/">{{ ui.home }}</a> › <a href="/{{ lang }}/{{ t.article.category.slug }}/">{% if lang == "kn" %}{{ t.article.category.name_kn }}{% elif lang == "hi" %}{{ t.article.category.name_hi }}{% else %}{{ t.article.category.name_en }}{% endif %}</a></nav>
+  <h1>{{ t.title }}</h1>
+
+  {% if t.summary %}<div class="answerbox">{{ t.summary }}</div>{% endif %}
+
+  <div class="byline">
+    {% if t.article.author %}{{ ui.by }} {{ t.article.author.name }}{% if t.article.author.credentials %} ({{ t.article.author.credentials }}){% endif %} · {% endif %}
+    {% if t.reviewed_by %}{{ ui.reviewed_by }} {{ t.reviewed_by.get_full_name|default:t.reviewed_by.username }} · {% endif %}
+    {% if t.last_verified_at %}{{ ui.last_verified }}: {{ t.last_verified_at|date:"d M Y" }}{% endif %}
+  </div>
+
+  {% if updates %}
+  <div class="checklist" style="margin-bottom:18px">
+    <strong>{{ ui.latest_updates }}</strong>
+    <ul style="margin:8px 0 0">{% for u in updates %}<li><a href="/{{ lang }}/news/{{ u.slug }}/">{{ u.title }}</a> <small>({{ u.published_at|date:"d M Y" }})</small></li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+
+  {% if t.official_url %}
+  <a class="official" href="{{ t.official_url }}" rel="nofollow noopener" target="_blank">
+    {{ t.official_label|default:ui.official_cta_default }} ↗
+    <small>{{ t.official_url }}</small>
+  </a>
+  {% endif %}
+
+  {% if adsense_publisher_id and adsense_publisher_id != "pub-XXXXXXXXXXXXXXXX" %}
+  <div class="adslot">{% if lang == "kn" %}ಜಾಹೀರಾತು{% elif lang == "hi" %}विज्ञापन{% else %}Advertisement{% endif %}</div>
+  {% endif %}
+
+  {% if t.body %}<div class="bodytext">{{ t.body|safe }}</div>{% endif %}
+
+  {% if t.steps %}
+  <h2 style="margin-top:32px">{{ ui.steps }}</h2>
+  <div class="bodytext"><ol>
+    {% for s in t.steps %}<li><strong>{{ s.heading }}</strong>{% if s.text %} — {{ s.text }}{% endif %}</li>{% endfor %}
+  </ol></div>
+  {% endif %}
+
+  {% if t.eligibility %}
+  <h2 style="margin-top:32px">{{ ui.eligibility }}</h2>
+  <table><tbody>
+    {% for e in t.eligibility %}<tr><th style="width:40%">{{ e.label }}</th><td>{{ e.value }}</td></tr>{% endfor %}
+  </tbody></table>
+  {% endif %}
+
+  {% if t.documents %}
+  <h2 style="margin-top:32px">{{ ui.documents_needed }}</h2>
+  <div class="checklist">
+    {% for d in t.documents %}<label><input type="checkbox" data-key="{{ t.slug }}-{{ forloop.counter }}"> {{ d }}</label>{% endfor %}
+  </div>
+  {% endif %}
+
+  {% if t.faqs %}
+  <h2 style="margin-top:32px">{{ ui.faq }}</h2>
+  <div class="faq">
+    {% for f in t.faqs %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </div>
+  {% endif %}
+
+  {% if sources %}
+  <div class="sources">
+    <strong>{{ ui.sources }}</strong>
+    <ul style="margin:8px 0 0">
+      {% for s in sources %}<li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.publisher }}</a>{% if s.notification_no %} · {{ s.notification_no }}{% endif %} · {{ ui.last_verified }}: {{ s.checked_at|date:"d M Y" }}</li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  {% if alternates %}
+  <p style="margin-top:20px">{{ ui.also_in }}: {% for a in alternates %}<a href="/{{ a.language }}/{{ a.slug }}/" hreflang="{{ a.language }}">{{ a.language|upper }}</a> {% endfor %}</p>
+  {% endif %}
+
+  <div class="disclaimer">{{ ui.disclaimer }}</div>
+
+  <div class="subscribe">
+    <h2>{{ ui.subscribe_title }}</h2>
+    <p>{{ ui.subscribe_text }}</p>
+    <form method="post" action="/{{ lang }}/subscribe/">
+      {% csrf_token %}{{ subscribe_form.topic_slug }}
+      <input type="email" name="email" required placeholder="you@example.com">
+      <input type="hidden" name="language" value="{{ lang }}">
+      <button type="submit">{% if lang == "kn" %}ಅಪ್‌ಡೇಟ್ ಪಡೆಯಿರಿ{% elif lang == "hi" %}अपडेट पाएँ{% else %}Get updates{% endif %}</button>
+    </form>
+  </div>
+
+  {% if related %}
+  <h2>{{ ui.related }}</h2>
+  <div class="grid">
+    {% for r in related %}
+    <a class="card" href="/{{ lang }}/{{ r.slug }}/"><h3>{{ r.title }}</h3><p>{{ r.summary|truncatechars:120 }}</p></a>
+    {% endfor %}
+  </div>
+  {% endif %}
+</article>
+{% endblock %}

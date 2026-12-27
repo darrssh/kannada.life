@@ -1,0 +1,20 @@
+{% load studio_tags %}
+{% if instance %}
+  {% with vals=instance|field_values %}
+  <div class="row"><label>Language</label><select name="language"><option value="kn" {% if vals.language == "kn" %}selected{% endif %}>Kannada</option><option value="en" {% if vals.language == "en" %}selected{% endif %}>English</option><option value="hi" {% if vals.language == "hi" %}selected{% endif %}>Hindi</option></select></div>
+  <div class="row"><label>Title</label><input type="text" name="title" value="{{ vals.title|escape }}" required></div>
+  <div class="row"><label>Slug (same across languages)</label><input type="text" name="slug" value="{{ vals.slug }}" required></div>
+  <div class="row"><label>Summary / direct answer</label><textarea name="summary" rows="3">{{ vals.summary }}</textarea></div>
+  <div class="row"><label>Meta title</label><input type="text" name="meta_title" value="{{ vals.meta_title|escape }}"></div>
+  <div class="row"><label>Meta description</label><textarea name="meta_description" rows="2">{{ vals.meta_description }}</textarea></div>
+  <div class="row"><label>Body HTML</label><textarea name="body" rows="12">{{ vals.body }}</textarea></div>
+  <div class="row"><label>Official URL</label><input type="url" name="official_url" value="{{ vals.official_url }}"></div>
+  <div class="row"><label>Official button label</label><input type="text" name="official_label" value="{{ vals.official_label|escape }}"></div>
+  <div class="row"><label>Status</label><select name="status">
+    {% for v,l in status_choices %}<option value="{{ v }}" {% if vals.status == v %}selected{% endif %}>{{ l }}</option>{% endfor %}</select></div>
+  <div class="row"><label>Publish at</label><input type="datetime-local" name="publish_at" value="{{ vals.publish_at }}"></div>
+  <div class="row"><label>Next review date</label><input type="date" name="next_review_at" value="{{ vals.next_review_at }}"></div>
+  {% endwith %}
+{% else %}
+  {% for field in form %}<div class="row"><label>{{ field.label }}</label>{{ field }}{% if field.help_text %}<small style="color:var(--muted)">{{ field.help_text }}</small>{% endif %}{{ field.errors }}</div>{% endfor %}
+{% endif %}

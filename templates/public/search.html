@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap" style="padding-top:28px;max-width:820px">
+  <form class="searchbox" action="/{{ lang }}/search/" method="get" role="search" style="margin-bottom:22px">
+    <input type="search" name="q" value="{{ q }}" placeholder="{{ ui.search_placeholder }}">
+    <button type="submit">{{ ui.search }}</button>
+  </form>
+  {% if q %}
+    {% if results %}
+    <div class="grid">
+      {% for t in results %}
+      <a class="card" href="/{{ lang }}/{{ t.slug }}/"><span class="cat">{{ t.article.category.slug }}</span><h3>{{ t.title }}</h3><p>{{ t.summary|truncatechars:130 }}</p></a>
+      {% endfor %}
+    </div>
+    {% else %}<p class="secsub">{{ ui.no_results }}</p>{% endif %}
+  {% endif %}
+</div>
+{% endblock %}

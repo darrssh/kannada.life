@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap" style="padding-top:28px">
+  <h1 style="font-size:32px;margin:0 0 8px">💼 {{ ui.jobs }}</h1>
+  <form method="get" style="display:flex;gap:8px;max-width:520px;margin:14px 0 22px">
+    <input type="text" name="qualification" value="{{ qualification }}" placeholder="{% if lang == "kn" %}ಅರ್ಹತೆ ಹುಡುಕಿ (ಉದಾ: SSLC, Degree){% elif lang == "hi" %}योग्यता खोजें (जैसे: SSLC, Degree){% else %}Search by qualification (e.g. SSLC, Degree){% endif %}">
+    <button class="btn orange" type="submit">{{ ui.search }}</button>
+  </form>
+  {% if items %}
+  <div class="grid">
+    {% for t in items %}
+    <a class="card" href="/{{ lang }}/{{ t.slug }}/">
+      <span class="cat">{{ t.job_department }}</span>
+      <h3>{{ t.title }}</h3>
+      <p>{{ t.job_posts }} · {{ t.job_qualification }}</p>
+      {% if t.job_last_date %}<span class="badge">⏰ {{ ui.deadline }}: {{ t.job_last_date }}</span>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+  {% else %}
+  <p class="secsub">{% if lang == "kn" %}ಈಗ ಸಕ್ರಿಯ ಅಧಿಸೂಚನೆಗಳಿಲ್ಲ. ಎಚ್ಚರಿಕೆಗಾಗಿ ಚಂದಾ ಪಡೆಯಿರಿ.{% elif lang == "hi" %}अभी कोई सक्रिय अधिसूचना नहीं है।{% else %}No active notifications right now. Subscribe for alerts.{% endif %}</p>
+  {% endif %}
+</div>
+{% endblock %}
