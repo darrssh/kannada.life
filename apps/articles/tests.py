@@ -47,6 +47,14 @@ class KannadaLifeTestCase(TestCase):
         self.assertContains(r, 'rel="canonical"')
         self.assertContains(r, "Seva Sindhu")
 
+    def test_hreflang_only_published_alternates(self):
+        # KN-only article must NOT advertise en/hi hreflang to 404 URLs.
+        r = self.client.get("/kn/gruha-lakshmi-status/")
+        body = r.content.decode("utf-8")
+        self.assertIn('hreflang="kn"', body)
+        self.assertNotIn('hreflang="en"', body)
+        self.assertNotIn('hreflang="hi"', body)
+
     def test_untranslated_language_page_404(self):
         # EN translation does not exist yet -> 404, never an empty page.
         r = self.client.get("/en/gruha-lakshmi-status/")

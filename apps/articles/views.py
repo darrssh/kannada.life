@@ -1,5 +1,6 @@
 import json
 
+from django.conf import settings
 from django.db.models import Q
 from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
@@ -110,6 +111,13 @@ def article_view(request, lang, slug):
         {
             "t": t,
             "alternates": alternates,
+            "hreflang_urls": [
+                (x.language, f"{settings.SITE_URL}/{x.language}/{x.slug}/") for x in [t] + list(alternates)
+            ],
+            "lang_switcher": [
+                (lc, f"/{lc}/{next((x.slug for x in [t] + list(alternates) if x.language == lc), '')}/" if any(x.language == lc for x in [t] + list(alternates)) else f"/{lc}/")
+                for lc in ("kn", "en", "hi")
+            ],
             "related": list(t.related()),
             "sources": list(t.article.sources.all()),
             "updates": list(t.article.updates.filter(language=lang, is_published=True).order_by("-published_at")[:3]),
@@ -155,7 +163,14 @@ def update_view(request, lang, slug):
     return render(
         request,
         "public/update.html",
-        {"post": post, "guide": guide, "meta_title": post.title, "meta_description": post.summary},
+        {
+            "post": post,
+            "guide": guide,
+            "meta_title": post.title,
+            "meta_description": post.summary,
+            "hreflang_urls": [(lang, f"{settings.SITE_URL}/{lang}/news/{post.slug}/")],
+            "lang_switcher": [(lc, f"/{lc}/news/{post.slug}/" if lc == lang else f"/{lc}/") for lc in ("kn", "en", "hi")],
+        },
     )
 
 

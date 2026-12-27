@@ -7,7 +7,7 @@
 <meta name="description" content="{{ meta_description|default:ui.hero_sub }}">
 {% if robots_noindex %}<meta name="robots" content="noindex,follow">{% endif %}
 <link rel="canonical" href="{{ site_url }}/{{ lang }}{{ path_without_lang }}">
-{% for l in langs %}<link rel="alternate" hreflang="{{ l }}" href="{{ site_url }}/{{ l }}{{ path_without_lang }}">{% endfor %}
+{% if hreflang_urls %}{% for hl,hu in hreflang_urls %}<link rel="alternate" hreflang="{{ hl }}" href="{{ hu }}">{% endfor %}{% else %}{% for l in langs %}<link rel="alternate" hreflang="{{ l }}" href="{{ site_url }}/{{ l }}{{ path_without_lang }}">{% endfor %}{% endif %}
 <link rel="alternate" hreflang="x-default" href="{{ site_url }}/kn{{ path_without_lang }}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{{ meta_title|default:ui.site_name }}">
@@ -34,7 +34,7 @@
       <a href="/{{ lang }}/news/">{{ ui.news }}</a>
       <a href="/{{ lang }}/help/">{% if lang == "kn" %}ಸಹಾಯ{% elif lang == "hi" %}सहायता{% else %}Help{% endif %}</a>
       <span class="langs">
-        {% for l in langs %}<a href="/{{ l }}{{ path_without_lang }}" class="{% if l == lang %}active{% endif %}" hreflang="{{ l }}">{% if l == "kn" %}ಕನ್ನಡ{% elif l == "hi" %}हिन्दी{% else %}English{% endif %}</a>{% endfor %}
+        {% if lang_switcher %}{% for code,url in lang_switcher %}<a href="{{ url }}" class="{% if code == lang %}active{% endif %}">{% if code == "kn" %}ಕನ್ನಡ{% elif code == "hi" %}हिन्दी{% else %}English{% endif %}</a>{% endfor %}{% else %}{% for l in langs %}<a href="/{{ l }}{{ path_without_lang }}" class="{% if l == lang %}active{% endif %}">{% if l == "kn" %}ಕನ್ನಡ{% elif l == "hi" %}हिन्दी{% else %}English{% endif %}</a>{% endfor %}{% endif %}
       </span>
     </nav>
   </div>
