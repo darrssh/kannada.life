@@ -15,6 +15,9 @@
 <meta property="og:url" content="https://news.kannada.life/kn/banking/">
 <meta property="og:locale" content="kn">
 <meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://news.kannada.life/static/images/og-default.png">
+<meta name="twitter:image" content="https://news.kannada.life/static/images/og-default.png">
+<link rel="icon" type="image/png" href="/static/images/favicon.png">
 
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +27,7 @@
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap">
     <a class="logo" href="/kn/">kannada<span>.life</span></a>
@@ -42,7 +46,7 @@
 
 
 
-<main>
+<main id="main">
 <div class="wrap" style="padding-top:28px">
   <nav class="crumb"><a href="/kn/">ಮುಖಪುಟ</a> › ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಹಣಕಾಸು</nav>
   <h1 style="font-size:32px;margin:0 0 8px">🏦 ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಹಣಕಾಸು</h1>
@@ -51,7 +55,7 @@
     
     <a class="card" href="/kn/upi-payment-failed/"><h3>UPI ಪೇಮೆಂಟ್ ಫೇಲ್ ಆದರೆ ಏನು ಮಾಡಬೇಕು?</h3><p>UPI ಪಾವತಿ ವಿಫಲ ಆದರೆ ಹಣ ಹಿಂತಿರುಗುವಿಕೆ, ದೂರು ಮಾರ್ಗ ಮತ್ತು ಸುರಕ್ಷತಾ ಕ್ರಮಗಳು — NPCI/RBI ಮಾಹಿತಿಯೊಂದಿಗೆ.</p>
       
-      <br><small style="color:var(--muted)">ಕೊನೆಯ ಪರಿಶೀಲನೆ: 26 ಡಿಸೆಂಬರ್ 2026</small>
+      <br><small style="color:var(--muted)">ಕೊನೆಯ ಪರಿಶೀಲನೆ: 27 ಡಿಸೆಂಬರ್ 2026</small>
     </a>
     
   </div>
@@ -85,6 +89,12 @@
   </div>
 </footer>
 <script src="/static/js/site.js" defer></script>
+<script>
+(function(){try{var vid=localStorage.getItem('kl_vid');if(!vid){vid='v'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('kl_vid',vid);}
+var payload=JSON.stringify({path:location.pathname,lang:document.documentElement.lang,referrer:document.referrer||'',visitor_id:vid});
+if(navigator.sendBeacon){navigator.sendBeacon('https://api.kannada.life/api/track/',new Blob([payload],{type:'application/json'}));}
+else{fetch('https://api.kannada.life/api/track/',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true});}}catch(e){}})();
+</script>
 
 
 

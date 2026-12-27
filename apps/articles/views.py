@@ -5,6 +5,7 @@ from django.db.models import Q
 from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
+from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_POST
 
 from apps.subscriptions.forms import SubscribeForm
@@ -207,6 +208,44 @@ def static_view(request, lang, slug):
         "public/static.html",
         {"page_key": key, "page_title": _title, "meta_title": f"{_title} — kannada.life"},
     )
+
+
+@csrf_exempt
+@require_POST
+def track_view(request):
+    """First-party pageview beacon from the static (GitHub Pages) frontend.
+    POST /api/track/ {path, lang, referrer, visitor_id} — creates a PageView
+    so live-site traffic shows up in daily_research even without GA4."""
+    import hashlib
+    import re
+
+    try:
+        data = json.loads(request.body.decode("utf-8") or "{}")
+    except Exception:
+        return JsonResponse({"ok": False}, status=400)
+    path = str(data.get("path") or "")[:300]
+    lang = str(data.get("lang") or "kn")[:2]
+    if lang not in ("kn", "en", "hi") or not path.startswith("/"):
+        return JsonResponse({"ok": False}, status=400)
+    vid = re.sub(r"[^A-Za-z0-9_-]", "", str(data.get("visitor_id") or ""))[:64] or "anon"
+    from django.utils import timezone as _tz
+
+    from .models import PageView
+
+    raw = f"{vid}|{_tz.localdate().isoformat()}|{settings.SECRET_KEY}"
+    slug = ""
+    segs = [p for p in path.split("/") if p]
+    # Strip possible subpath prefix (/kannada.life/kn/...) when extracting slug
+    if segs and segs[0] not in ("kn", "en", "hi"):
+        segs = segs[1:]
+    if len(segs) >= 2 and segs[1] not in {"jobs", "news", "help", "about", "contact"}:
+        slug = segs[1]
+    PageView.objects.create(
+        language=lang, path=path, article_slug=slug,
+        referrer=str(data.get("referrer") or "")[:300],
+        visitor_hash=hashlib.sha256(raw.encode()).hexdigest()[:64],
+    )
+    return JsonResponse({"ok": True})
 
 
 @require_POST

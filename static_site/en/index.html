@@ -15,6 +15,9 @@
 <meta property="og:url" content="https://news.kannada.life/en/">
 <meta property="og:locale" content="en">
 <meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://news.kannada.life/static/images/og-default.png">
+<meta name="twitter:image" content="https://news.kannada.life/static/images/og-default.png">
+<link rel="icon" type="image/png" href="/static/images/favicon.png">
 
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +27,7 @@
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap">
     <a class="logo" href="/en/">kannada<span>.life</span></a>
@@ -54,8 +58,50 @@
 </div></div>
 
 
-<main>
+<main id="main">
 <div class="wrap">
+  
+  <section>
+    <h2 class="sec">Popular guides</h2>
+    <div class="grid">
+      
+      <a class="card" href="/en/gruha-lakshmi-status/">
+        <span class="cat">Government Schemes</span>
+        <h3>How to Check Gruha Lakshmi Scheme Payment Status</h3>
+        <p>Check whether your Gruha Lakshmi payment has reached your bank account using the official Seva Sindhu portal. This guide shows th…</p>
+        
+      </a>
+      
+      <a class="card" href="/en/seva-sindhu-apply/">
+        <span class="cat">Govt Services</span>
+        <h3>How to Apply on the Seva Sindhu Portal</h3>
+        <p>Seva Sindhu is Karnataka&#x27;s single portal for many government services — certificates, licences and applications. Create one accou…</p>
+        
+      </a>
+      
+      <a class="card" href="/en/pm-kisan-status/">
+        <span class="cat">Agriculture</span>
+        <h3>How to Check PM-KISAN Payment Status</h3>
+        <p>Check your PM-KISAN instalment status on the official portal using your registration or mobile number. If a payment is stuck, the…</p>
+        
+      </a>
+      
+      <a class="card" href="/en/ssp-scholarship-apply/">
+        <span class="cat">Education</span>
+        <h3>How to Apply for the SSP Scholarship (Karnataka)</h3>
+        <p>Apply for Karnataka&#x27;s SSP scholarship online: prepare your certificates, submit the application on the SSP portal, and make sure …</p>
+        
+      </a>
+      
+      <a class="card" href="/en/digilocker-guide/">
+        <span class="cat">Technology</span>
+        <h3>How to Use DigiLocker — Full Guide</h3>
+        <p>DigiLocker lets you store government-issued digital documents securely on your phone. Create an account with your mobile number, …</p>
+        
+      </a>
+      
+    </div>
+  </section>
   
 
   
@@ -91,7 +137,7 @@
     <h2>Get updates</h2>
     <p>Receive new notifications and deadline reminders by email. No spam — unsubscribe anytime.</p>
     <form method="post" data-cl-subscribe="https://api.kannada.life/api/subscribe/" action="#">
-      <input type="hidden" name="csrfmiddlewaretoken" value="XdqvOCtM2pAql33G5eHPlnkr7K5rrhYIjKdZ8cWgJapoaXRtkBIHQ4CRQvWqrFi3">
+      <input type="hidden" name="csrfmiddlewaretoken" value="HIPZwq1f9oCdweqhQOZquRVEDo3QWvZmAsuzm5ym3JK8OVRpGBHwiWIaFeSZLRfF">
       <input type="hidden" name="topic_slug" id="id_topic_slug">
       <input type="email" name="email" required placeholder="you@example.com" aria-label="Email">
       <input type="hidden" name="language" value="en">
@@ -127,6 +173,12 @@
   </div>
 </footer>
 <script src="/static/js/site.js" defer></script>
+<script>
+(function(){try{var vid=localStorage.getItem('kl_vid');if(!vid){vid='v'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('kl_vid',vid);}
+var payload=JSON.stringify({path:location.pathname,lang:document.documentElement.lang,referrer:document.referrer||'',visitor_id:vid});
+if(navigator.sendBeacon){navigator.sendBeacon('https://api.kannada.life/api/track/',new Blob([payload],{type:'application/json'}));}
+else{fetch('https://api.kannada.life/api/track/',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true});}}catch(e){}})();
+</script>
 
 
 

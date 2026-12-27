@@ -31,7 +31,12 @@
   {% endif %}
 
   {% if adsense_publisher_id and adsense_publisher_id != "pub-XXXXXXXXXXXXXXXX" %}
-  <div class="adslot">{% if lang == "kn" %}ಜಾಹೀರಾತು{% elif lang == "hi" %}विज्ञापन{% else %}Advertisement{% endif %}</div>
+    {% if adsense_slot_id %}
+    <ins class="adsbygoogle" style="display:block" data-ad-client="{{ adsense_publisher_id }}" data-ad-slot="{{ adsense_slot_id }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    {% else %}
+    <div class="adslot">{% if lang == "kn" %}ಜಾಹೀರಾತು{% elif lang == "hi" %}विज्ञापन{% else %}Advertisement{% endif %}</div>
+    {% endif %}
   {% endif %}
 
   {% if t.body %}<div class="bodytext">{{ t.body|safe }}</div>{% endif %}

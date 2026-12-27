@@ -121,6 +121,7 @@ LOGOUT_REDIRECT_URL = "/kn/"
 # --- kannada.life product config (set in .env, never hardcode real values) ---
 SITE_URL = env("SITE_URL", "https://kannada.life").rstrip("/")
 ADSENSE_PUBLISHER_ID = env("ADSENSE_PUBLISHER_ID", "")  # e.g. pub-XXXXXXXXXXXXXXXX
+ADSENSE_SLOT_ID = env("ADSENSE_SLOT_ID", "")  # optional in-article ad unit slot; Auto Ads applies if blank
 GA_MEASUREMENT_ID = env("GA_MEASUREMENT_ID", "")  # e.g. G-XXXXXXXXXX
 GSC_VERIFICATION = env("GSC_VERIFICATION", "")
 CONTACT_EMAIL = env("CONTACT_EMAIL", "news@kannada.life")

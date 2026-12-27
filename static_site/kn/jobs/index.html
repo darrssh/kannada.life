@@ -15,6 +15,9 @@
 <meta property="og:url" content="https://news.kannada.life/kn/jobs/">
 <meta property="og:locale" content="kn">
 <meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://news.kannada.life/static/images/og-default.png">
+<meta name="twitter:image" content="https://news.kannada.life/static/images/og-default.png">
+<link rel="icon" type="image/png" href="/static/images/favicon.png">
 
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +27,7 @@
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap">
     <a class="logo" href="/kn/">kannada<span>.life</span></a>
@@ -42,7 +46,7 @@
 
 
 
-<main>
+<main id="main">
 <div class="wrap" style="padding-top:28px">
   <h1 style="font-size:32px;margin:0 0 8px">💼 ಉದ್ಯೋಗಗಳು</h1>
   <form method="get" style="display:flex;gap:8px;max-width:520px;margin:14px 0 22px">
@@ -71,6 +75,13 @@
       <h3>ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ನೇಮಕಾತಿ – ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ</h3>
       <p>ಅಧಿಸೂಚನೆಯ ಪ್ರಕಾರ · ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಅರ್ಹತೆ</p>
       
+    </a>
+    
+    <a class="card" href="/kn/karnataka-pu-lecturer-recruitment-2026/">
+      <span class="cat">PU Lecturer — Karnataka</span>
+      <h3>ಕರ್ನಾಟಕ PU Lecturer ನೇಮಕಾತಿ 2026 – ಕೊನೆಯ ದಿನಾಂಕ ಮತ್ತು ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ</h3>
+      <p>814 (ವರದಿಯ ಪ್ರಕಾರ) · ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಅರ್ಹತೆ</p>
+      <span class="badge">⏰ ಕೊನೆಯ ದಿನಾಂಕ: 31 ಡಿಸೆಂಬರ್ 2026</span>
     </a>
     
   </div>
@@ -104,6 +115,12 @@
   </div>
 </footer>
 <script src="/static/js/site.js" defer></script>
+<script>
+(function(){try{var vid=localStorage.getItem('kl_vid');if(!vid){vid='v'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('kl_vid',vid);}
+var payload=JSON.stringify({path:location.pathname,lang:document.documentElement.lang,referrer:document.referrer||'',visitor_id:vid});
+if(navigator.sendBeacon){navigator.sendBeacon('https://api.kannada.life/api/track/',new Blob([payload],{type:'application/json'}));}
+else{fetch('https://api.kannada.life/api/track/',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true});}}catch(e){}})();
+</script>
 
 
 

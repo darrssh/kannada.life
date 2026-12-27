@@ -15,6 +15,9 @@
 <meta property="og:url" content="https://news.kannada.life/hi/">
 <meta property="og:locale" content="hi">
 <meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://news.kannada.life/static/images/og-default.png">
+<meta name="twitter:image" content="https://news.kannada.life/static/images/og-default.png">
+<link rel="icon" type="image/png" href="/static/images/favicon.png">
 
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +27,7 @@
 
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap">
     <a class="logo" href="/hi/">kannada<span>.life</span></a>
@@ -54,8 +58,29 @@
 </div></div>
 
 
-<main>
+<main id="main">
 <div class="wrap">
+  
+  <section>
+    <h2 class="sec">लोकप्रिय मार्गदर्शिकाएँ</h2>
+    <div class="grid">
+      
+      <a class="card" href="/hi/gruha-lakshmi-status/">
+        <span class="cat">Government Schemes</span>
+        <h3>गृहलक्ष्मी योजना भुगतान स्थिति कैसे जांचें</h3>
+        <p>आधिकारिक सेवा सिंधु पोर्टल पर गृहलक्ष्मी भुगतान की स्थिति जांचें। यह गाइड स्थिति जांच, पात्रता सूची, सामान्य अस्वीकृति कारण और समाधान सरल…</p>
+        
+      </a>
+      
+      <a class="card" href="/hi/pm-kisan-status/">
+        <span class="cat">Agriculture</span>
+        <h3>PM-KISAN भुगतान स्थिति कैसे जांचें</h3>
+        <p>आधिकारिक पोर्टल पर पंजीकरण/मोबाइल नंबर से PM-KISAN किस्त स्थिति जांचें। भुगतान अटका हो तो स्थिति पृष्ठ पर कारण दिखता है — आमतौर पर e-K…</p>
+        
+      </a>
+      
+    </div>
+  </section>
   
 
   
@@ -91,7 +116,7 @@
     <h2>अपडेट पाएँ</h2>
     <p>नई सूचनाएँ और अंतिम तिथि की चेतावनियाँ अपने ईमेल पर पाएँ। स्पैम नहीं — कभी भी सदस्यता रद्द करें।</p>
     <form method="post" data-cl-subscribe="https://api.kannada.life/api/subscribe/" action="#">
-      <input type="hidden" name="csrfmiddlewaretoken" value="CLM7pOtpagSrcCe0TQ9LEJfinfA7TsrvYizBJoWTR1Hp1w2N8daD9qxI60r6TQLQ">
+      <input type="hidden" name="csrfmiddlewaretoken" value="l0pvADNxBIKloixJkAYZW69SRRz7xshteK45qikEv3SgGZYRanG5KbWoTHogmOxM">
       <input type="hidden" name="topic_slug" id="id_topic_slug">
       <input type="email" name="email" required placeholder="you@example.com" aria-label="Email">
       <input type="hidden" name="language" value="hi">
@@ -127,6 +152,12 @@
   </div>
 </footer>
 <script src="/static/js/site.js" defer></script>
+<script>
+(function(){try{var vid=localStorage.getItem('kl_vid');if(!vid){vid='v'+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('kl_vid',vid);}
+var payload=JSON.stringify({path:location.pathname,lang:document.documentElement.lang,referrer:document.referrer||'',visitor_id:vid});
+if(navigator.sendBeacon){navigator.sendBeacon('https://api.kannada.life/api/track/',new Blob([payload],{type:'application/json'}));}
+else{fetch('https://api.kannada.life/api/track/',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true});}}catch(e){}})();
+</script>
 
 
 

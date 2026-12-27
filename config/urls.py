@@ -3,7 +3,7 @@ from django.contrib.auth import views as auth_views
 from django.http import HttpResponseRedirect, JsonResponse
 from django.urls import include, path, re_path
 
-from apps.articles.views import ads_txt_view, robots_view, sitemap_view
+from apps.articles.views import ads_txt_view, robots_view, sitemap_view, track_view
 from apps.subscriptions.views import api_subscribe
 
 LANG = r"(?P<lang>kn|en|hi)"
@@ -22,6 +22,7 @@ urlpatterns = [
     path("studio/", include("apps.editorial.urls")),
     # JSON subscribe for static (GitHub Pages) frontend -> this backend
     path("api/subscribe/", api_subscribe, name="api-subscribe"),
+    path("api/track/", track_view, name="api-track"),
     # REST API (React dashboard talks here; public read endpoints are published-only)
     path("api/", include("apps.editorial.api_urls")),
     # Subscription confirm/unsubscribe/done under /<lang>/subscribe/...

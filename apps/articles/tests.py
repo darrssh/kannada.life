@@ -236,6 +236,25 @@ class KannadaLifeTestCase(TestCase):
         page = self.client.get(f"/kn/news/{ni.converted_update.slug}/")
         self.assertEqual(page.status_code, 200)
 
+    def test_track_beacon_creates_pageview(self):
+        import json as _json
+
+        r = self.client.post(
+            "/api/track/",
+            data=_json.dumps({"path": "/kn/gruha-lakshmi-status/", "lang": "kn", "referrer": "https://www.google.com/", "visitor_id": "vtest123"}),
+            content_type="application/json",
+            HTTP_ORIGIN="https://news.kannada.life",
+        )
+        self.assertEqual(r.status_code, 200)
+        self.assertTrue(PageView.objects.filter(article_slug="gruha-lakshmi-status", language="kn").exists())
+
+    def test_ads_txt_with_publisher_id(self):
+        from django.test import override_settings
+
+        with override_settings(ADSENSE_PUBLISHER_ID="pub-1234567890123456"):
+            r = self.client.get("/ads.txt")
+            self.assertContains(r, "google.com, pub-1234567890123456, DIRECT")
+
     def test_jobs_page_and_news_page_render(self):
         self.assertEqual(self.client.get("/kn/jobs/").status_code, 200)
         self.assertEqual(self.client.get("/kn/news/").status_code, 200)

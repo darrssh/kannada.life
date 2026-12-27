@@ -16,6 +16,8 @@ def site_context(request):
         "lang_names": LANG_NAMES,
         "nav_categories": list(Category.objects.all()[:10]),
         "adsense_publisher_id": settings.ADSENSE_PUBLISHER_ID,
+        "adsense_slot_id": getattr(settings, "ADSENSE_SLOT_ID", ""),
+        "public_backend_url": getattr(settings, "PUBLIC_BACKEND_URL", ""),
         "ga_measurement_id": settings.GA_MEASUREMENT_ID,
         "gsc_verification": settings.GSC_VERIFICATION,
         "site_url": settings.SITE_URL,
