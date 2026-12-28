@@ -1,6 +1,6 @@
 name: Deploy frontend to GitHub Pages
 
-# kannada.life frontend -> GitHub Pages (retry 2)
+# kannada.life frontend -> GitHub Pages (retry 3: transient artifact-API failure on run 13)
 # The generated static_site/ folder is committed to the repo, so Pages
 # deployment is just an upload of that folder (no build needed in CI).
 # Re-export locally before committing content changes:
