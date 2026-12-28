@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block hero %}
-<div class="hero"><div class="wrap hero-grid">
+<div class="hero"><div class="wrap"><div class="hero-sheet hero-grid">
   <div>
   <h1>{{ ui.hero_title }}</h1>
   <p>{{ ui.hero_sub }}</p>
@@ -12,8 +12,8 @@
     {% for s in searches %}<a href="/{{ lang }}/search/?q={{ s|urlencode }}">{{ s }}</a>{% endfor %}
   </div>
   </div>
-  <figure class="heroimg"><img src="/static/images/guides/hero-family.svg" alt="{% if lang == "kn" %}ಫೋನ್‌ನಲ್ಲಿ ಮಾಹಿತಿ ಪರಿಶೀಲಿಸುತ್ತಿರುವ ಕುಟುಂಬ{% elif lang == "hi" %}फ़ोन पर जानकारी देखते परिवार{% else %}A family checking information together on a phone{% endif %}" width="800" height="520"></figure>
-</div></div>
+  <figure class="heroimg"><img src="/static/images/guides/hero-family.jpg" alt="{% if lang == "kn" %}ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮೊಬೈಲ್‌ನಲ್ಲಿ ಮಾತನಾಡುತ್ತಾ ನಡೆಯುತ್ತಿರುವ ಮಹಿಳೆ{% elif lang == "hi" %}बेंगलुरु में मोबाइल पर बात करती महिला{% else %}Woman walking and talking on her mobile phone in Bengaluru{% endif %}" width="1200" height="955"><figcaption>{% if lang == "kn" %}ಛಾಯಾಚಿತ್ರ:{% elif lang == "hi" %}फ़ोटो:{% else %}Photo:{% endif %} <a href="https://commons.wikimedia.org/wiki/File:Bangalore_woman_on_phone_November_2011_-6-3.jpg" rel="nofollow noopener" target="_blank">Victorgrigas / Wikimedia Commons (CC BY-SA 3.0)</a></figcaption></figure>
+</div></div></div>
 {% endblock %}
 {% block content %}
 <div class="wrap">

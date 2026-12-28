@@ -61,7 +61,7 @@ SEARCH_PAGE = """<!DOCTYPE html><html lang="__LANG__"><head><meta charset="utf-8
 <header class="topbar"><div class="wrap"><a class="logo" href="/__LANG__/">kannada<span>.life</span></a><nav class="nav"><a href="/__LANG__/schemes/">Schemes</a><a href="/__LANG__/jobs/">Jobs</a><a href="/__LANG__/news/">News</a><a href="/__LANG__/help/">Help</a><span class="langs"><a href="/kn/search/">ಕನ್ನಡ</a><a href="/en/search/">English</a><a href="/hi/search/">हिन्दी</a></span></nav></div></header>
 <main class="wrap" style="padding-top:28px;max-width:820px">
 <form id="f" style="display:flex;gap:8px;margin-bottom:22px">
-<input type="search" name="q" id="q" placeholder="Search…" style="flex:1;padding:13px 15px;border:2px solid #14202b;border-radius:12px">
+<input type="search" name="q" id="q" placeholder="Search…" style="flex:1;padding:13px 15px;border:2px solid #1c1917;border-radius:4px">
 <button class="btn orange" type="submit">Search</button></form>
 <div id="results" class="grid"></div><p id="none" style="color:var(--muted)"></p></main>
 <footer><div class="wrap"><small>kannada.life — independent information website. Not affiliated with the government. Always confirm on the official portal.</small></div></footer>
@@ -171,7 +171,28 @@ class Command(BaseCommand):
         # Root redirect page
         (out / "index.html").write_text(
             '<!DOCTYPE html><html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/kn/">'
-            '<title>kannada.life</title></head><body><a href="/kn/">ಕನ್ನಡ</a> · <a href="/en/">English</a> · <a href="/hi/">हिन्दी</a></body></html>',
+            '<title>kannada.life</title></head>'
+            '<body style="background:#f4efe3;font-family:Georgia,serif;text-align:center;padding-top:22vh;color:#1c1917">'
+            '<p style="font-size:22px">kannada.life</p>'
+            '<p><a href="/kn/">ಕನ್ನಡ</a> · <a href="/en/">English</a> · <a href="/hi/">हिन्दी</a></p></body></html>',
+            encoding="utf-8",
+        )
+
+        # Themed 404 (GitHub Pages serves /404.html for unknown paths)
+        (out / "404.html").write_text(
+            '<!DOCTYPE html><html lang="kn"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            '<meta name="theme-color" content="#f4efe3">'
+            '<title>ಪುಟ ಸಿಕ್ಕಲಿಲ್ಲ — kannada.life</title><meta name="robots" content="noindex">'
+            '<link rel="stylesheet" href="/static/css/site.css"></head><body>'
+            '<header class="topbar"><div class="wrap"><a class="logo" href="/kn/">kannada<span>.life</span></a>'
+            '<nav class="nav"><a href="/kn/schemes/">ಯೋಜನೆಗಳು</a><a href="/kn/jobs/">ಉದ್ಯೋಗಗಳು</a>'
+            '<a href="/kn/news/">ಸುದ್ದಿ</a><span class="langs"><a href="/kn/">ಕನ್ನಡ</a><a href="/en/">English</a><a href="/hi/">हिन्दी</a></span></nav></div></header>'
+            '<main><article class="articlewrap"><h1>404 — ಪುಟ ಸಿಕ್ಕಲಿಲ್ಲ</h1>'
+            '<p>ಕ್ಷಮಿಸಿ, ನೀವು ಹುಡುಕುತ್ತಿರುವ ಪುಟ ಸಿಗಲಿಲ್ಲ. ಮುಖಪುಟದಿಂದ ಹುಡುಕಬಹುದು ಅಥವಾ ಕೆಳಗಿನ ವಿಭಾಗಗಳನ್ನು ನೋಡಬಹುದು.</p>'
+            '<p><a class="btn orange" href="/kn/">ಮುಖಪುಟಕ್ಕೆ ಹೋಗಿ</a> '
+            '<a class="btn ghost" href="/kn/news/">ಇತ್ತೀಚಿನ ಅಪ್‌ಡೇಟ್‌ಗಳು</a></p>'
+            '</article></main></body></html>',
             encoding="utf-8",
         )
 

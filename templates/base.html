@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f4efe3">
 <title>{% if meta_title %}{{ meta_title }}{% else %}kannada.life — {{ ui.tagline }}{% endif %}</title>
 <meta name="description" content="{{ meta_description|default:ui.hero_sub }}">
 {% if robots_noindex %}<meta name="robots" content="noindex,follow">{% endif %}
@@ -22,7 +22,7 @@
 {% if gsc_verification %}<meta name="google-site-verification" content="{{ gsc_verification }}">{% endif %}
 {% if adsense_publisher_id and adsense_publisher_id != "pub-XXXXXXXXXXXXXXXX" %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense_publisher_id }}" crossorigin="anonymous"></script>{% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700;800&family=Noto+Serif+Kannada:wght@600;700;800&family=Playfair+Display:wght@700;800;900&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/site.css' %}">
 <link rel="alternate" type="application/rss+xml" title="kannada.life RSS" href="/{{ lang }}/rss/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"kannada.life","url":"{{ site_url }}/{{ lang }}/","inLanguage":"{{ lang }}","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"{{ site_url }}/{{ lang }}/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
@@ -34,6 +34,7 @@
   <div class="wrap">
     <a class="logo" href="/{{ lang }}/">kannada<span>.life</span></a>
     <span class="tagline">{{ ui.tagline }}</span>
+    <span class="dateline">{% now "l, d F Y" %}</span>
     <nav class="nav">
       <a href="/{{ lang }}/schemes/">{% if lang == "kn" %}ಯೋಜನೆಗಳು{% elif lang == "hi" %}योजनाएँ{% else %}Schemes{% endif %}</a>
       <a href="/{{ lang }}/jobs/">{{ ui.jobs }}</a>
@@ -52,6 +53,7 @@
 
 <footer>
   <div class="wrap">
+    <div class="footbrand"><strong>kannada<span>.life</span></strong><small>{{ ui.tagline }}</small></div>
     <div class="footgrid">
       <div>
         <strong class="foothead">kannada.life</strong>
