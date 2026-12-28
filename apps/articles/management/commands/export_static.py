@@ -1,8 +1,11 @@
 """Export the public site to static HTML for GitHub Pages hosting.
 
 Backend (Django: Studio, subscriptions API, analytics, AI) still runs on the
-device/server. The static frontend calls it only for subscribe
-(PUBLIC_BACKEND_URL/api/subscribe/) — everything else is pre-rendered HTML.
+device/server. Subscribe forms post to a free form endpoint
+(SUBSCRIBE_FORM_ENDPOINT, default FormSubmit AJAX to CONTACT_EMAIL) — the
+dead api.kannada.life backend is NOT called from the static site, and the
+first-party analytics beacon script is stripped from exported pages.
+Everything else is pre-rendered HTML.
 
 Usage:  python manage.py export_static [--out static_site]
 Then commit static_site/ and deploy via the GitHub Pages workflow.
@@ -19,17 +22,35 @@ from apps.articles.models import ArticleTranslation, Category, Status, UpdatePos
 
 SUBSCRIBE_JS = """
 <script>
-document.querySelectorAll('form[data-cl-subscribe]').forEach(function(form){
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var data = {};
-    form.querySelectorAll('input[name]').forEach(function(i){ data[i.name] = i.value; });
-    fetch(form.dataset.clSubscribe, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data)})
-      .then(function(r){ return r.json(); })
-      .then(function(){ form.insertAdjacentHTML('afterend','<p><strong>Done! Please check your email and confirm.</strong></p>'); form.reset(); })
-      .catch(function(){ form.insertAdjacentHTML('afterend','<p>Could not subscribe right now. Please try again later.</p>'); });
+(function(){
+  var M={
+    kn:{ok:'ಸಲ್ಲಿಸಲಾಗಿದೆ! ಚಂದಾ ಪಡೆದಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು.',err:'ಕ್ಷಮಿಸಿ, ಈಗ ಸಲ್ಲಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.'},
+    hi:{ok:'हो गया! सदस्यता के लिए धन्यवाद।',err:'क्षमा करें, अभी भेजा नहीं जा सका। कृपया फिर कोशिश करें।'},
+    en:{ok:'Done! Thanks for subscribing — updates will come to this email.',err:'Sorry, could not subscribe right now. Please try again later.'}
+  };
+  var lang=document.documentElement.lang||'en';
+  var msg=M[lang]||M.en;
+  document.querySelectorAll('form[data-cl-subscribe]').forEach(function(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var data={_subject:'kannada.life subscribe ('+lang+')', _template:'table'};
+      form.querySelectorAll('input[name]').forEach(function(i){
+        if(i.name==='csrfmiddlewaretoken'||i.name==='_next') return;
+        if(i.name==='topic_slug'&&!i.value) return;
+        data[i.name]=i.value;
+      });
+      function show(text,cls){ var p=form.parentNode.querySelector('.submsg'); if(!p){ p=document.createElement('p'); form.parentNode.insertBefore(p, form.nextSibling); } p.className='submsg '+cls; p.textContent=text; }
+      fetch(form.dataset.clSubscribe, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(data)})
+        .then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ return {ok:r.ok, j:j}; }); })
+        .then(function(res){
+          var success=res.ok && (res.j.success===true || res.j.success==='true');
+          if(success){ show(msg.ok,''); form.reset(); }
+          else { show(msg.err,'err'); }
+        })
+        .catch(function(){ show(msg.err,'err'); });
+    });
   });
-});
+})();
 </script>
 </body>"""
 
@@ -84,6 +105,9 @@ class Command(BaseCommand):
             shutil.rmtree(out)
         out.mkdir(parents=True)
         backend = settings.PUBLIC_BACKEND_URL
+        subscribe_endpoint = getattr(settings, "SUBSCRIBE_FORM_ENDPOINT", "")
+        # Classic (no-JS) form endpoint: FormSubmit AJAX URL minus the /ajax/ segment.
+        subscribe_classic = subscribe_endpoint.replace("/ajax/", "/") if "/ajax/" in subscribe_endpoint else subscribe_endpoint
         client = Client(raise_request_exception=False)
 
         paths = []
@@ -107,10 +131,25 @@ class Command(BaseCommand):
                 continue
             html = resp.content.decode("utf-8")
             lang = path.strip("/").split("/")[0]
-            # Subscribe forms -> backend JSON API (GitHub Pages cannot POST to Django routes)
+            # Subscribe forms -> free form endpoint (FormSubmit AJAX + classic
+            # no-JS fallback + _next redirect home). The api.kannada.life
+            # backend does not exist in DNS, so it must never be baked in.
             html = html.replace(
-                f'action="/{lang}/subscribe/"',
-                f'data-cl-subscribe="{backend}/api/subscribe/" action="#"',
+                f'action="/{lang}/subscribe/">',
+                f'data-cl-subscribe="{subscribe_endpoint}" action="{subscribe_classic}">'
+                f'<input type="hidden" name="_next" value="{settings.SITE_URL}/{lang}/">',
+            )
+            # Drop Django CSRF hidden inputs: meaningless on a static page and
+            # their per-export randomness churns every committed HTML file.
+            import re as _re
+
+            html = _re.sub(r'<input type="hidden" name="csrfmiddlewaretoken"[^>]*>', "", html)
+            # Strip the first-party analytics beacon (posts to the dead backend).
+            html = _re.sub(
+                r"<script>\s*\(function\(\)\{try\{var vid=localStorage.*?</script>",
+                "",
+                html,
+                flags=_re.DOTALL,
             )
             # RSS links -> exported xml files
             html = html.replace(f'href="/{lang}/rss/"', f'href="/{lang}/rss.xml"')
@@ -183,4 +222,4 @@ class Command(BaseCommand):
         (out / "CNAME").write_text(host + "\n", encoding="utf-8")
         (out / ".nojekyll").write_text("", encoding="utf-8")
 
-        self.stdout.write(self.style.SUCCESS(f"Exported {saved} pages to {out} (backend API: {backend})"))
+        self.stdout.write(self.style.SUCCESS(f"Exported {saved} pages to {out} (subscribe: {subscribe_endpoint})"))

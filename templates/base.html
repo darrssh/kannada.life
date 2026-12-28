@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
 <title>{% if meta_title %}{{ meta_title }}{% else %}kannada.life — {{ ui.tagline }}{% endif %}</title>
 <meta name="description" content="{{ meta_description|default:ui.hero_sub }}">
 {% if robots_noindex %}<meta name="robots" content="noindex,follow">{% endif %}
@@ -53,7 +54,7 @@
   <div class="wrap">
     <div class="footgrid">
       <div>
-        <strong style="color:#fff">kannada.life</strong>
+        <strong class="foothead">kannada.life</strong>
         <span>{{ ui.trust_line }}</span>
         <a href="mailto:{{ contact_email }}">{{ contact_email }}</a>
       </div>
@@ -62,7 +63,7 @@
         {% for c in nav_categories %}<a href="/{{ lang }}/{{ c.slug }}/">{% if lang == "kn" %}{{ c.name_kn }}{% elif lang == "hi" %}{{ c.name_hi }}{% else %}{{ c.name_en }}{% endif %}</a>{% endfor %}
       </div>
       <div>
-        <strong style="color:#fff">{% if lang == "kn" %}ಕಂಪನಿ{% elif lang == "hi" %}कंपनी{% else %}Company{% endif %}</strong>
+        <strong class="foothead">{% if lang == "kn" %}ಕಂಪನಿ{% elif lang == "hi" %}कंपनी{% else %}Company{% endif %}</strong>
         <a href="/{{ lang }}/about/">{% if lang == "kn" %}ನಮ್ಮ ಬಗ್ಗೆ{% elif lang == "hi" %}हमारे बारे में{% else %}About{% endif %}</a>
         <a href="/{{ lang }}/editorial-policy/">{% if lang == "kn" %}ಸಂಪಾದಕೀಯ ನೀತಿ{% elif lang == "hi" %}संपादकीय नीति{% else %}Editorial Policy{% endif %}</a>
         <a href="/{{ lang }}/privacy-policy/">{% if lang == "kn" %}ಗೌಪ್ಯತೆ{% elif lang == "hi" %}गोपनीयता{% else %}Privacy{% endif %}</a>

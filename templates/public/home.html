@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block hero %}
-<div class="hero"><div class="wrap">
+<div class="hero"><div class="wrap hero-grid">
+  <div>
   <h1>{{ ui.hero_title }}</h1>
   <p>{{ ui.hero_sub }}</p>
   <form class="searchbox" action="/{{ lang }}/search/" method="get" role="search">
@@ -10,6 +11,8 @@
   <div class="chips"><span style="color:var(--muted)">{{ ui.popular_searches }}:</span>
     {% for s in searches %}<a href="/{{ lang }}/search/?q={{ s|urlencode }}">{{ s }}</a>{% endfor %}
   </div>
+  </div>
+  <figure class="heroimg"><img src="/static/images/guides/hero-family.svg" alt="{% if lang == "kn" %}ಫೋನ್‌ನಲ್ಲಿ ಮಾಹಿತಿ ಪರಿಶೀಲಿಸುತ್ತಿರುವ ಕುಟುಂಬ{% elif lang == "hi" %}फ़ोन पर जानकारी देखते परिवार{% else %}A family checking information together on a phone{% endif %}" width="800" height="520"></figure>
 </div></div>
 {% endblock %}
 {% block content %}
@@ -61,8 +64,8 @@
     <h2 class="sec">{{ ui.latest_updates }}</h2>
     <p class="secsub"><a href="/{{ lang }}/news/">{{ ui.news }} →</a></p>
     <div class="updates">
-      {% for u in updates %}
-      <div class="upd"><time>{{ u.published_at|date:"d M Y" }}</time><h3><a href="/{{ lang }}/news/{{ u.slug }}/">{{ u.title }}</a></h3><p style="margin:0;color:var(--muted)">{{ u.summary }}</p></div>
+      {% now "Y-m-d" as today_str %}{% for u in updates %}
+      <div class="upd"><time>{{ u.published_at|date:"d M Y" }}</time>{% if u.published_at|date:"Y-m-d" == today_str %}<span class="newpill">NEW</span>{% endif %}<h3><a href="/{{ lang }}/news/{{ u.slug }}/">{{ u.title }}</a></h3><p style="margin:0;color:var(--muted)">{{ u.summary }}</p></div>
       {% endfor %}
     </div>
   </section>

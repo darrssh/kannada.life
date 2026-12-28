@@ -141,6 +141,13 @@ CORS_ALLOWED_ORIGINS = [o.strip() for o in env("CORS_ALLOWED_ORIGINS", "https://
 CSRF_TRUSTED_ORIGINS = [o.strip() for o in env("CSRF_TRUSTED_ORIGINS", "https://kannada.life,https://api.kannada.life").split(",") if o.strip()]
 # Public base URL of this backend as seen by the static frontend (for form posts)
 PUBLIC_BACKEND_URL = env("PUBLIC_BACKEND_URL", "https://api.kannada.life").rstrip("/")
+# Free-form subscribe endpoint for the static (GitHub Pages) frontend.
+# Default: FormSubmit AJAX to CONTACT_EMAIL — submissions land in that inbox
+# (first submission triggers a one-time activation email to click).
+# Override with SUBSCRIBE_FORM_ENDPOINT (e.g. a Formspree/Web3Forms URL) later.
+SUBSCRIBE_FORM_ENDPOINT = env(
+    "SUBSCRIBE_FORM_ENDPOINT", f"https://formsubmit.co/ajax/{CONTACT_EMAIL}"
+).rstrip("/")
 # Path prefix of the static export ("" at domain apex; "/kannada.life" on <user>.github.io/<repo>/)
 STATIC_BASE_PATH = env("STATIC_BASE_PATH", "").rstrip("/")
 

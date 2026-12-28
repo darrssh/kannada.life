@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Lecturer preparing lessons with books">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#fdf2f8"/></linearGradient></defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect x="90" y="90" width="300" height="190" rx="14" fill="#1e3a5f"/>
+  <rect x="108" y="108" width="264" height="154" rx="8" fill="#334155"/>
+  <path d="M140 150h120M140 190h180M140 230h150" stroke="#7dd3fc" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  <circle cx="655" cy="110" r="42" fill="#fde68a"/>
+  <ellipse cx="400" cy="545" rx="440" ry="95" fill="#c7d2fe"/>
+  <!-- teacher -->
+  <circle cx="470" cy="215" r="32" fill="#c68642"/>
+  <path d="M438 208a32 32 0 0 1 64 0l0 12h-64z" fill="#111827"/>
+  <path d="M428 260h84l16 160h-116z" fill="#7c3aed"/>
+  <path d="M470 260v140" stroke="#ede9fe" stroke-width="8"/>
+  <path d="M428 266q-36 22-34 58" fill="none" stroke="#c68642" stroke-width="12" stroke-linecap="round"/>
+  <path d="M512 266q40 10 52 40" fill="none" stroke="#c68642" stroke-width="12" stroke-linecap="round"/>
+  <!-- book stack -->
+  <rect x="545" y="400" width="150" height="26" rx="7" fill="#db2777"/>
+  <rect x="558" y="372" width="128" height="26" rx="7" fill="#059669"/>
+  <rect x="573" y="344" width="102" height="26" rx="7" fill="#2563eb"/>
+  <rect x="590" y="316" width="72" height="26" rx="7" fill="#f59e0b"/>
+</svg>

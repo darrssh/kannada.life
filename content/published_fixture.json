@@ -1,0 +1,3780 @@
+[
+{
+ "model": "articles.category",
+ "pk": 5,
+ "fields": {
+  "slug": "agriculture",
+  "icon": "🌾",
+  "order": 0,
+  "name_kn": "ರೈತರಿಗೆ",
+  "name_en": "Agriculture",
+  "name_hi": "कृषि"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 7,
+ "fields": {
+  "slug": "banking",
+  "icon": "🏦",
+  "order": 0,
+  "name_kn": "ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಹಣಕಾಸು",
+  "name_en": "Banking & Finance",
+  "name_hi": "बैंकिंग"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 4,
+ "fields": {
+  "slug": "education",
+  "icon": "🎓",
+  "order": 0,
+  "name_kn": "ಶಿಕ್ಷಣ",
+  "name_en": "Education",
+  "name_hi": "शिक्षा"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 8,
+ "fields": {
+  "slug": "health",
+  "icon": "❤️",
+  "order": 0,
+  "name_kn": "ಆರೋಗ್ಯ",
+  "name_en": "Health",
+  "name_hi": "स्वास्थ्य"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 3,
+ "fields": {
+  "slug": "jobs",
+  "icon": "💼",
+  "order": 0,
+  "name_kn": "ಉದ್ಯೋಗಗಳು",
+  "name_en": "Jobs",
+  "name_hi": "नौकरियाँ"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 1,
+ "fields": {
+  "slug": "schemes",
+  "icon": "🏛️",
+  "order": 0,
+  "name_kn": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+  "name_en": "Government Schemes",
+  "name_hi": "सरकारी योजनाएँ"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 2,
+ "fields": {
+  "slug": "services",
+  "icon": "🧾",
+  "order": 0,
+  "name_kn": "ಸರ್ಕಾರಿ ಸೇವೆಗಳು",
+  "name_en": "Govt Services",
+  "name_hi": "सरकारी सेवाएँ"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 9,
+ "fields": {
+  "slug": "technology",
+  "icon": "📱",
+  "order": 0,
+  "name_kn": "ತಂತ್ರಜ್ಞಾನ",
+  "name_en": "Technology",
+  "name_hi": "प्रौद्योगिकी"
+ }
+},
+{
+ "model": "articles.category",
+ "pk": 6,
+ "fields": {
+  "slug": "women-child",
+  "icon": "👩‍👧",
+  "order": 0,
+  "name_kn": "ಮಹಿಳೆ ಮತ್ತು ಮಕ್ಕಳು",
+  "name_en": "Women & Child",
+  "name_hi": "महिला एवं बाल"
+ }
+},
+{
+ "model": "articles.author",
+ "pk": 1,
+ "fields": {
+  "user": null,
+  "name": "kannada.life Editorial Team",
+  "bio": "Editorial team of kannada.life",
+  "credentials": ""
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 1,
+ "fields": {
+  "category": 1,
+  "author": 1,
+  "topic": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆ ಸ್ಟೇಟಸ್ ಪರಿಶೀಲಿಸುವ ವಿಧಾನ",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.578Z",
+  "updated_at": "2026-12-25T18:59:05.586Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 2,
+ "fields": {
+  "category": 2,
+  "author": 1,
+  "topic": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.646Z",
+  "updated_at": "2026-12-25T18:59:05.656Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 3,
+ "fields": {
+  "category": 2,
+  "author": 1,
+  "topic": "ಹೊಸ ರೇಷನ್ ಕಾರ್ಡ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.711Z",
+  "updated_at": "2026-12-25T18:59:05.722Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 4,
+ "fields": {
+  "category": 2,
+  "author": 1,
+  "topic": "ರೇಷನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಹೆಸರು ತಿದ್ದುಪಡಿ ಮಾಡುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.751Z",
+  "updated_at": "2026-12-25T18:59:05.759Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 5,
+ "fields": {
+  "category": 2,
+  "author": 1,
+  "topic": "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.787Z",
+  "updated_at": "2026-12-25T18:59:05.792Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 6,
+ "fields": {
+  "category": 5,
+  "author": 1,
+  "topic": "PM-KISAN ಹಣದ ಸ್ಟೇಟಸ್ ಪರಿಶೀಲಿಸುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.818Z",
+  "updated_at": "2026-12-25T18:59:05.826Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 7,
+ "fields": {
+  "category": 2,
+  "author": 1,
+  "topic": "ಆಧಾರ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಮೊಬೈಲ್ ನಂಬರ್ ಅಪ್‌ಡೇಟ್ ಮಾಡುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.881Z",
+  "updated_at": "2026-12-25T18:59:05.888Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 8,
+ "fields": {
+  "category": 3,
+  "author": 1,
+  "topic": "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಉದ್ಯೋಗ ಅಧಿಸೂಚನೆಗಳನ್ನು ಎಲ್ಲಿ ನೋಡುವುದು?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.914Z",
+  "updated_at": "2026-12-25T18:59:05.920Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 9,
+ "fields": {
+  "category": 3,
+  "author": 1,
+  "topic": "KPSC ಪರೀಕ್ಷೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ",
+  "is_job": true,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.942Z",
+  "updated_at": "2026-12-25T18:59:05.952Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 10,
+ "fields": {
+  "category": 3,
+  "author": 1,
+  "topic": "ಕರ್ನಾಟಕ PDO ನೇಮಕಾತಿ – ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ",
+  "is_job": true,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:05.976Z",
+  "updated_at": "2026-12-25T18:59:05.986Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 11,
+ "fields": {
+  "category": 3,
+  "author": 1,
+  "topic": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ನೇಮಕಾತಿ – ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ",
+  "is_job": true,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.016Z",
+  "updated_at": "2026-12-25T18:59:06.021Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 12,
+ "fields": {
+  "category": 4,
+  "author": 1,
+  "topic": "SSP ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.055Z",
+  "updated_at": "2026-12-25T18:59:06.063Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 13,
+ "fields": {
+  "category": 4,
+  "author": 1,
+  "topic": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿ ರಿನ್ಯೂ ಮಾಡುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.115Z",
+  "updated_at": "2026-12-25T18:59:06.123Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 14,
+ "fields": {
+  "category": 4,
+  "author": 1,
+  "topic": "KEA CET ಕೌನ್ಸೆಲಿಂಗ್ ಪ್ರಕ್ರಿಯೆ",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.146Z",
+  "updated_at": "2026-12-25T18:59:06.153Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 15,
+ "fields": {
+  "category": 9,
+  "author": 1,
+  "topic": "ಮೊಬೈಲ್‌ನಲ್ಲಿ PDF ಫೈಲ್ ಸೈಜ್ ಕಡಿಮೆ ಮಾಡುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.176Z",
+  "updated_at": "2026-12-25T18:59:06.184Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 16,
+ "fields": {
+  "category": 9,
+  "author": 1,
+  "topic": "Excel ಫೈಲ್ ಅನ್ನು PDF ಆಗಿ ಪರಿವರ್ತಿಸುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.207Z",
+  "updated_at": "2026-12-25T18:59:06.212Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 17,
+ "fields": {
+  "category": 9,
+  "author": 1,
+  "topic": "ಆಧಾರ್ ಕಾರ್ಡ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.239Z",
+  "updated_at": "2026-12-25T18:59:06.248Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 18,
+ "fields": {
+  "category": 9,
+  "author": 1,
+  "topic": "DigiLocker ಬಳಸುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.273Z",
+  "updated_at": "2026-12-25T18:59:06.280Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 19,
+ "fields": {
+  "category": 9,
+  "author": 1,
+  "topic": "WhatsApp ಖಾತೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡುವುದು ಹೇಗೆ?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.336Z",
+  "updated_at": "2026-12-25T18:59:06.342Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 20,
+ "fields": {
+  "category": 7,
+  "author": 1,
+  "topic": "UPI ಪೇಮೆಂಟ್ ಫೇಲ್ ಆದರೆ ಏನು ಮಾಡಬೇಕು?",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-25T18:59:06.369Z",
+  "updated_at": "2026-12-25T18:59:06.373Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 21,
+ "fields": {
+  "category": 3,
+  "author": 1,
+  "topic": "Karnataka PU Lecturer Recruitment 2026",
+  "is_job": true,
+  "tags": "",
+  "created_at": "2026-12-27T16:35:10.126Z",
+  "updated_at": "2026-12-27T16:35:10.132Z"
+ }
+},
+{
+ "model": "articles.article",
+ "pk": 22,
+ "fields": {
+  "category": 4,
+  "author": 1,
+  "topic": "Karnataka free student bus pass scheme",
+  "is_job": false,
+  "tags": "",
+  "created_at": "2026-12-27T16:35:10.167Z",
+  "updated_at": "2026-12-27T16:35:10.169Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 31,
+ "fields": {
+  "article": 21,
+  "language": "kn",
+  "title": "ಕರ್ನಾಟಕ PU Lecturer ನೇಮಕಾತಿ 2026 – ಕೊನೆಯ ದಿನಾಂಕ ಮತ್ತು ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ",
+  "slug": "karnataka-pu-lecturer-recruitment-2026",
+  "summary": "PU Lecturer ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಜಿ ಅವಧಿ ಡಿಸೆಂಬರ್ 31 ರವರೆಗೆ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ; ಒಟ್ಟು 814 ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ವರದಿ ಇದೆ. ಅರ್ಹತೆ, ಶುಲ್ಕ ಮತ್ತು ಅಧಿಕೃತ ಅರ್ಜಿ ಲಿಂಕ್ ಅನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+  "meta_title": "PU Lecturer ನೇಮಕಾತಿ 2026 | kannada.life",
+  "meta_description": "PU Lecturer ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಜಿ ಅವಧಿ ಡಿಸೆಂಬರ್ 31 ರವರೆಗೆ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ; ಒಟ್ಟು 814 ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ವರದಿ ಇದೆ. ಅರ್ಹತೆ, ಶುಲ್ಕ ಮತ್ತು ಅಧಿಕೃತ ಅರ್ಜಿ ಲಿಂಕ್…",
+  "body": "<p>PU Lecturer ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಜಿ ಅವಧಿ ಡಿಸೆಂಬರ್ 31 ರವರೆಗೆ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ; ಒಟ್ಟು 814 ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ವರದಿ ಇದೆ. ಅರ್ಹತೆ, ಶುಲ್ಕ ಮತ್ತು ಅಧಿಕೃತ ಅರ್ಜಿ ಲಿಂಕ್ ಅನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>PU Lecturer ನೇಮಕಾತಿ 2026, Karnataka PU lecturer recruitment last date ಮತ್ತು PU lecturer apply online ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಕೊನೆಯ ದಿನಾಂಕ ಮತ್ತು ಹುದ್ದೆಗಳ ಸಂಖ್ಯೆಯನ್ನು ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಅಧಿಸೂಚನೆ ಓದಿ",
+    "text": "ಹುದ್ದೆ, ಅರ್ಹತೆ, ವಯೋಮಿತಿ ಮತ್ತು ಶುಲ್ಕವನ್ನು ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳು ಸಿದ್ಧಮಾಡಿ",
+    "text": "ವಿದ್ಯಾರ್ಹತಾ ಪ್ರಮಾಣಪತ್ರಗಳು ಮತ್ತು ಅಗತ್ಯ ಗುರುತಿನ ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧವಾಗಿರಲಿ."
+   },
+   {
+    "heading": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+    "text": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಿದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾತ್ರ ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "heading": "ಸ್ವೀಕೃತಿ ಉಳಿಸಿಕೊಳ್ಳಿ",
+    "text": "ಅರ್ಜಿ ಸಂಖ್ಯೆ ಮತ್ತು ಪಾವತಿ ವಿವರವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ."
+   }
+  ],
+  "documents": [
+   "ವಿದ್ಯಾರ್ಹತಾ ಪ್ರಮಾಣಪತ್ರಗಳು",
+   "ಗುರುತಿನ ಪತ್ರ",
+   "ಫೋಟೋ ಮತ್ತು ಸಹಿ (ಸೂಚನೆಯ ಪ್ರಕಾರ)"
+  ],
+  "eligibility": [
+   {
+    "label": "ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆ",
+    "value": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಅರ್ಹತೆ — ಅಧಿಕೃತ ಸೂಚನೆ ನೋಡಿ"
+   },
+   {
+    "label": "ವಯೋಮಿತಿ",
+    "value": "ವರ್ಗವಾರು ವಯೋಮಿತಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ"
+   },
+   {
+    "label": "ಹುದ್ದೆಗಳು",
+    "value": "814 (ವರದಿಯ ಪ್ರಕಾರ — ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ)"
+   },
+   {
+    "label": "ಕೊನೆಯ ದಿನಾಂಕ",
+    "value": "31 ಡಿಸೆಂಬರ್ 2026 (ವರದಿಯ ಪ್ರಕಾರ — ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ)"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಕೊನೆಯ ದಿನಾಂಕ ಯಾವಾಗ?",
+    "a": "ಡಿಸೆಂಬರ್ 31 ಎಂದು ವರದಿಯಾಗಿದೆ. ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ದಿನಾಂಕವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "q": "ಒಟ್ಟು ಹುದ್ದೆಗಳು ಎಷ್ಟು?",
+    "a": "814 ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ವರದಿಯಾಗಿದೆ. ಅಧಿಕೃತ ಸಂಖ್ಯೆಯನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೋಡಿ."
+   },
+   {
+    "q": "ಅರ್ಜಿ ಎಲ್ಲಿ ಸಲ್ಲಿಸಬೇಕು?",
+    "a": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಸೂಚಿಸಿದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾತ್ರ. ನಕಲಿ ಲಿಂಕ್‌ಗಳನ್ನು ನಂಬಬೇಡಿ."
+   }
+  ],
+  "official_url": "",
+  "official_label": "",
+  "job_department": "PU Lecturer — Karnataka",
+  "job_posts": "814 (ವರದಿಯ ಪ್ರಕಾರ)",
+  "job_qualification": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಅರ್ಹತೆ",
+  "job_apply_start": null,
+  "job_last_date": "2026-12-31",
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:35:10.118Z",
+  "last_verified_at": "2026-12-27T16:35:10.118Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-27T16:35:10.136Z",
+  "updated_at": "2026-12-27T17:44:14.178Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 32,
+ "fields": {
+  "article": 22,
+  "language": "kn",
+  "title": "ಕರ್ನಾಟಕ ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಯೋಜನೆ – ವಿವರಗಳು ಮತ್ತು ಪರಿಶೀಲನೆ",
+  "slug": "karnataka-student-free-bus-pass",
+  "summary": "ಕರ್ನಾಟಕದಲ್ಲಿ ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಯೋಜನೆಯಲ್ಲಿ 10.5 ಲಕ್ಷ ಫಲಾನುಭವಿಗಳಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜಿಗೆ ಅನ್ವಯವಾಗುವ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿವರಗಳನ್ನು ಶಾಲೆ ಮತ್ತು ಸಾರಿಗೆ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+  "meta_title": "ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ | kannada.life",
+  "meta_description": "ಕರ್ನಾಟಕದಲ್ಲಿ ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಯೋಜನೆಯಲ್ಲಿ 10.5 ಲಕ್ಷ ಫಲಾನುಭವಿಗಳಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜಿಗೆ ಅನ್ವಯವಾಗುವ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿವರಗಳನ್ನು ಶಾಲೆ…",
+  "body": "<p>ಕರ್ನಾಟಕದಲ್ಲಿ ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಯೋಜನೆಯಲ್ಲಿ 10.5 ಲಕ್ಷ ಫಲಾನುಭವಿಗಳಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜಿಗೆ ಅನ್ವಯವಾಗುವ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿವರಗಳನ್ನು ಶಾಲೆ ಮತ್ತು ಸಾರಿಗೆ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.</p>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್, free student bus pass Karnataka ಮತ್ತು ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಅರ್ಜಿ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಉಪಯುಕ್ತ. ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜಿನ ಮೂಲಕ ಅರ್ಹತೆ ಮತ್ತು ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಶಾಲೆ/ಕಾಲೇಜಿನಲ್ಲಿ ವಿಚಾರಿಸಿ",
+    "text": "ನಿಮ್ಮ ಸಂಸ್ಥೆಯಲ್ಲಿ ಪಾಸ್ ವಿತರಣೆ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಕೇಳಿ ತಿಳಿದುಕೊಳ್ಳಿ."
+   },
+   {
+    "heading": "ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಸಾರಿಗೆ ಇಲಾಖೆಯ/ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಸೂಚನೆಯಲ್ಲಿ ಅರ್ಹತೆ ನೋಡಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳು ಸಿದ್ಧಮಾಡಿ",
+    "text": "ಶಾಲೆ ಗುರುತಿನ ಪತ್ರ ಮತ್ತು ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಜೊತೆಗೆ ತನ್ನಿ."
+   },
+   {
+    "heading": "ಪಾಸ್ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಸಿಕ್ಕಿದ ನಂತರ ಹೆಸರು/ವಿವರಗಳು ಸರಿಯಾಗಿವೆಯೇ ನೋಡಿ."
+   }
+  ],
+  "documents": [
+   "ಶಾಲೆ/ಕಾಲೇಜು ಗುರುತಿನ ಪತ್ರ",
+   "ಫೋಟೋ (ಅಗತ್ಯವಿದ್ದರೆ)"
+  ],
+  "eligibility": [
+   {
+    "label": "ವಿದ್ಯಾರ್ಥಿ ಸ್ಥಿತಿ",
+    "value": "ಶಾಲೆ/ಕಾಲೇಜಿನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವುದು"
+   },
+   {
+    "label": "ಅರ್ಹತಾ ವರ್ಗ",
+    "value": "ಯೋಜನೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಿದ ವರ್ಗಗಳು"
+   },
+   {
+    "label": "ಸಂಸ್ಥೆ ದೃಢೀಕರಣ",
+    "value": "ಶಾಲೆ/ಕಾಲೇಜಿನ ಮೂಲಕ ವಿವರ ಪಡೆಯಿರಿ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಯಾರಿಗೆ ಈ ಸೌಲಭ್ಯ?",
+    "a": "ಯೋಜನೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಿದ ವರ್ಗದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ. ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜಿನ ಮೂಲಕ ವಿವರ ಪಡೆಯಿರಿ."
+   },
+   {
+    "q": "ಅರ್ಜಿ ಎಲ್ಲಿ ಸಲ್ಲಿಸಬೇಕು?",
+    "a": "ಶಾಲೆ/ಕಾಲೇಜು ಅಥವಾ ಸೂಚಿಸಿದ ಅಧಿಕೃತ ಕಚೇರಿಯಲ್ಲಿ. ಅಧಿಸೂಚನೆಯೇ ಮಾರ್ಗದರ್ಶಿ."
+   },
+   {
+    "q": "10.5 ಲಕ್ಷ ಎಂದರೇನು?",
+    "a": "ಯೋಜನೆಯಲ್ಲಿ ಫಲಾನುಭವಿಗಳ ಸಂಖ್ಯೆಯ ಬಗ್ಗೆ ವರದಿಯಾಗಿರುವ ಮಾಹಿತಿ ಇದು."
+   }
+  ],
+  "official_url": "",
+  "official_label": "",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:35:10.118Z",
+  "last_verified_at": "2026-12-27T16:35:10.118Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-27T16:35:10.176Z",
+  "updated_at": "2026-12-27T17:44:14.165Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 2,
+ "fields": {
+  "article": 1,
+  "language": "en",
+  "title": "How to Check Gruha Lakshmi Scheme Payment Status",
+  "slug": "gruha-lakshmi-status",
+  "summary": "Check whether your Gruha Lakshmi payment has reached your bank account using the official Seva Sindhu portal. This guide shows the status check, an eligibility checklist, common rejection reasons and how to fix them — always confirm the latest instalment dates on the official portal.",
+  "meta_title": "How to Check Gruha Lakshmi Scheme Payment Status | kannada.life",
+  "meta_description": "Check whether your Gruha Lakshmi payment has reached your bank account using the official Seva Sindhu portal. This guide shows the status check, an eligibility…",
+  "body": "<p>Check whether your Gruha Lakshmi payment has reached your bank account using the official Seva Sindhu portal. This guide shows the status check, an eligibility checklist, common rejection reasons and how to fix them — always confirm the latest instalment dates on the official portal.</p>",
+  "steps": [
+   {
+    "heading": "Open the official portal",
+    "text": "Go to Seva Sindhu and open the Gruha Lakshmi service."
+   },
+   {
+    "heading": "Enter your details",
+    "text": "Enter your application number or registered mobile number."
+   },
+   {
+    "heading": "Read your status",
+    "text": "Check the payment status and any reason shown on screen."
+   },
+   {
+    "heading": "If a reason is shown",
+    "text": "Fix the specific issue (e-KYC, bank details, mobile number) and check again."
+   },
+   {
+    "heading": "Verify in your bank account",
+    "text": "Confirm the credit in your passbook or banking app; portal and bank timings can differ slightly."
+   }
+  ],
+  "documents": [
+   "Application number",
+   "Registered mobile number",
+   "Aadhaar card"
+  ],
+  "eligibility": [
+   {
+    "label": "Eligible women",
+    "value": "Women beneficiaries meeting the current scheme criteria — confirm criteria on the official portal"
+   },
+   {
+    "label": "e-KYC",
+    "value": "e-KYC/verification as required by the department must be complete"
+   },
+   {
+    "label": "Bank account",
+    "value": "Correct bank account and IFSC details in the applicant's name"
+   },
+   {
+    "label": "Mobile number",
+    "value": "Registered mobile number must be active for status updates"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Payment has not arrived — how do I find the reason?",
+    "a": "Open your application status on the official portal and read the reason shown. Common reasons: pending e-KYC, bank-detail mismatch, wrong mobile number. If the reason is unclear, visit your gram panchayat or taluk Women & Child Development office with your application number."
+   },
+   {
+    "q": "When will the next instalment come?",
+    "a": "Instalment dates are announced only on the official portal/department notice. Do not trust WhatsApp-forwarded dates."
+   },
+   {
+    "q": "How do I know the money actually arrived?",
+    "a": "Check your bank passbook/app. An SMS may arrive late — the portal status is the authority."
+   },
+   {
+    "q": "What if my payment was rejected?",
+    "a": "Read the rejection reason on the portal, correct that specific detail (mobile, bank, e-KYC), then re-check status. Do not file a duplicate application without checking."
+   }
+  ],
+  "official_url": "https://sevasindhu.karnataka.gov.in/",
+  "official_label": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:29:06.682Z",
+  "last_verified_at": "2026-12-27T16:29:06.682Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-25T18:59:05.618Z",
+  "updated_at": "2026-12-27T17:44:14.232Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 5,
+ "fields": {
+  "article": 2,
+  "language": "en",
+  "title": "How to Apply on the Seva Sindhu Portal",
+  "slug": "seva-sindhu-apply",
+  "summary": "Seva Sindhu is Karnataka's single portal for many government services — certificates, licences and applications. Create one account, apply online, and track every application with its number.",
+  "meta_title": "How to Apply on the Seva Sindhu Portal | kannada.life",
+  "meta_description": "Seva Sindhu is Karnataka's single portal for many government services — certificates, licences and applications. Create one account, apply online, and track…",
+  "body": "<p>Seva Sindhu is Karnataka's single portal for many government services — certificates, licences and applications. Create one account, apply online, and track every application with its number.</p>",
+  "steps": [
+   {
+    "heading": "Create an account",
+    "text": "Register with your mobile number and verify the OTP."
+   },
+   {
+    "heading": "Choose the service",
+    "text": "Select the department and the exact service you need."
+   },
+   {
+    "heading": "Fill the form carefully",
+    "text": "Enter details exactly as on your documents and upload clear scans."
+   },
+   {
+    "heading": "Pay and submit",
+    "text": "Pay the fee shown on the portal and save the acknowledgment."
+   },
+   {
+    "heading": "Track your application",
+    "text": "Use Track Application with your application number anytime."
+   }
+  ],
+  "documents": [
+   "Mobile number",
+   "Aadhaar details",
+   "Document copies as required by the service"
+  ],
+  "eligibility": [
+   {
+    "label": "Login",
+    "value": "Active mobile number with OTP verification"
+   },
+   {
+    "label": "Documents",
+    "value": "Documents required vary by service — the portal lists them"
+   },
+   {
+    "label": "Fee",
+    "value": "Service-wise fee shown on the portal before payment"
+   },
+   {
+    "label": "Eligibility",
+    "value": "Criteria differ per service — read them before applying"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What do I need to open an account?",
+    "a": "An active mobile number is enough to register; verify with the OTP sent to it."
+   },
+   {
+    "q": "Where do I track my application?",
+    "a": "In Track Application on the portal, using your application number."
+   },
+   {
+    "q": "How do I pay the fee?",
+    "a": "Payment options are shown on the portal. Save the receipt and application number."
+   },
+   {
+    "q": "Can I apply at a CSC centre instead?",
+    "a": "Many services can also be filed at CSC/Karnataka One centres. Confirm the fee and document list there first."
+   }
+  ],
+  "official_url": "https://sevasindhu.karnataka.gov.in/",
+  "official_label": "ಸೇವಾ ಸಿಂಧುಗೆ ಹೋಗಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:29:06.682Z",
+  "last_verified_at": "2026-12-27T16:29:06.682Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-25T18:59:05.683Z",
+  "updated_at": "2026-12-27T17:44:14.226Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 11,
+ "fields": {
+  "article": 6,
+  "language": "en",
+  "title": "How to Check PM-KISAN Payment Status",
+  "slug": "pm-kisan-status",
+  "summary": "Check your PM-KISAN instalment status on the official portal using your registration or mobile number. If a payment is stuck, the status page itself shows the reason — usually e-KYC or bank/Aadhaar mismatch.",
+  "meta_title": "How to Check PM-KISAN Payment Status | kannada.life",
+  "meta_description": "Check your PM-KISAN instalment status on the official portal using your registration or mobile number. If a payment is stuck, the status page itself shows the…",
+  "body": "<p>Check your PM-KISAN instalment status on the official portal using your registration or mobile number. If a payment is stuck, the status page itself shows the reason — usually e-KYC or bank/Aadhaar mismatch.</p>",
+  "steps": [
+   {
+    "heading": "Open the official portal",
+    "text": "On pmkisan.gov.in choose Beneficiary Status."
+   },
+   {
+    "heading": "Enter your details",
+    "text": "Enter your registration number or mobile number and the captcha."
+   },
+   {
+    "heading": "Read the status",
+    "text": "Check instalment credit status and any reason shown."
+   },
+   {
+    "heading": "If e-KYC is pending",
+    "text": "Complete e-KYC on the portal (OTP to your registered mobile)."
+   },
+   {
+    "heading": "Verify in bank",
+    "text": "Confirm the credit in your account statement."
+   }
+  ],
+  "documents": [
+   "Registration number",
+   "Registered mobile number"
+  ],
+  "eligibility": [
+   {
+    "label": "Farmer criteria",
+    "value": "Eligible landholding farmer families as per scheme criteria — confirm on the portal"
+   },
+   {
+    "label": "e-KYC",
+    "value": "e-KYC must be completed"
+   },
+   {
+    "label": "Bank account",
+    "value": "Correct Aadhaar-linked bank details"
+   },
+   {
+    "label": "Land verification",
+    "value": "Land-record verification where required must be complete"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "My instalment has not arrived. What first?",
+    "a": "Open Beneficiary Status and read the reason. If e-KYC is pending, complete it on the portal and check again after some time."
+   },
+   {
+    "q": "Can I do e-KYC online?",
+    "a": "Yes, when the e-KYC option is available on the portal, using OTP on your registered mobile."
+   },
+   {
+    "q": "Which bank account receives the money?",
+    "a": "The Aadhaar-linked bank account from your registration. Follow portal instructions to correct bank details."
+   },
+   {
+    "q": "The status page is not loading. What now?",
+    "a": "Wait a while, re-check the number you entered, and try again."
+   }
+  ],
+  "official_url": "https://pmkisan.gov.in/",
+  "official_label": "PM-KISAN ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ನೋಡಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:29:06.682Z",
+  "last_verified_at": "2026-12-27T16:29:06.682Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-25T18:59:05.852Z",
+  "updated_at": "2026-12-27T17:44:14.213Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 19,
+ "fields": {
+  "article": 12,
+  "language": "en",
+  "title": "How to Apply for the SSP Scholarship (Karnataka)",
+  "slug": "ssp-scholarship-apply",
+  "summary": "Apply for Karnataka's SSP scholarship online: prepare your certificates, submit the application on the SSP portal, and make sure your college approves it — an application without college approval does not move forward.",
+  "meta_title": "How to Apply for the SSP Scholarship (Karnataka) | kannada.life",
+  "meta_description": "Apply for Karnataka's SSP scholarship online: prepare your certificates, submit the application on the SSP portal, and make sure your college approves it — an…",
+  "body": "<p>Apply for Karnataka's SSP scholarship online: prepare your certificates, submit the application on the SSP portal, and make sure your college approves it — an application without college approval does not move forward.</p>",
+  "steps": [
+   {
+    "heading": "Check eligibility",
+    "text": "Read the scheme-wise criteria on the SSP portal."
+   },
+   {
+    "heading": "Prepare documents",
+    "text": "Keep your RD/certificate numbers and previous-year marks card ready."
+   },
+   {
+    "heading": "Submit the application",
+    "text": "Fill the form on the SSP portal and save the acknowledgment."
+   },
+   {
+    "heading": "Confirm college approval",
+    "text": "Check with your college that approval is completed."
+   },
+   {
+    "heading": "Track corrections",
+    "text": "Respond to any correction message on the portal within the given window."
+   }
+  ],
+  "documents": [
+   "Aadhaar card",
+   "Caste and income certificates",
+   "Previous-year marks card",
+   "Bank account details"
+  ],
+  "eligibility": [
+   {
+    "label": "Student status",
+    "value": "Studying in a recognised institution"
+   },
+   {
+    "label": "Caste/income",
+    "value": "Caste and income certificates as per the scheme"
+   },
+   {
+    "label": "Marks",
+    "value": "Previous-year marks — minimum criteria vary by scheme"
+   },
+   {
+    "label": "RD number",
+    "value": "Certificate/RD numbers where required"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the last date to apply?",
+    "a": "It is announced on the SSP portal. Enable alerts so you do not miss it."
+   },
+   {
+    "q": "My college has not approved yet. What should I do?",
+    "a": "Ask your college office to check the application status; approval is a separate step after you submit."
+   },
+   {
+    "q": "When will the scholarship amount be credited?",
+    "a": "After the approval process completes, to your bank account. Track status on the portal."
+   },
+   {
+    "q": "Can I apply for two schemes?",
+    "a": "Scheme rules on the portal govern this; generally duplicate benefits for the same purpose are not allowed."
+   }
+  ],
+  "official_url": "https://ssp.postmatric.karnataka.gov.in/",
+  "official_label": "SSP ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:29:06.682Z",
+  "last_verified_at": "2026-12-27T16:29:06.682Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-25T18:59:06.083Z",
+  "updated_at": "2026-12-27T17:44:14.205Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 27,
+ "fields": {
+  "article": 18,
+  "language": "en",
+  "title": "How to Use DigiLocker — Full Guide",
+  "slug": "digilocker-guide",
+  "summary": "DigiLocker lets you store government-issued digital documents securely on your phone. Create an account with your mobile number, fetch issued documents, and upload your own copies as backup.",
+  "meta_title": "How to Use DigiLocker — Full Guide | kannada.life",
+  "meta_description": "DigiLocker lets you store government-issued digital documents securely on your phone. Create an account with your mobile number, fetch issued documents, and…",
+  "body": "<p>DigiLocker lets you store government-issued digital documents securely on your phone. Create an account with your mobile number, fetch issued documents, and upload your own copies as backup.</p>",
+  "steps": [
+   {
+    "heading": "Create your account",
+    "text": "Register with your mobile number and verify the OTP."
+   },
+   {
+    "heading": "Check Issued Documents",
+    "text": "Documents issued by departments appear here after issuance."
+   },
+   {
+    "heading": "Upload your copies",
+    "text": "Use Uploaded Documents for your own scans as backup."
+   },
+   {
+    "heading": "Share carefully",
+    "text": "Share a document only when a service genuinely needs it."
+   },
+   {
+    "heading": "Keep the original safe",
+    "text": "DigiLocker is a backup — keep physical originals safe too."
+   }
+  ],
+  "documents": [
+   "Mobile number"
+  ],
+  "eligibility": [
+   {
+    "label": "Mobile number",
+    "value": "Active mobile number for OTP verification"
+   },
+   {
+    "label": "Account",
+    "value": "One account per person"
+   },
+   {
+    "label": "Documents",
+    "value": "Issued documents appear after the issuing body sends them"
+   },
+   {
+    "label": "Security",
+    "value": "Strong password; never share OTP"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Are DigiLocker documents valid?",
+    "a": "Digitally issued documents are legally recognised. Still confirm with the receiving institution's instructions."
+   },
+   {
+    "q": "What do I need to start?",
+    "a": "A mobile number with OTP verification is enough to create the account."
+   },
+   {
+    "q": "A document is missing. Why?",
+    "a": "It appears under Issued Documents only after the issuing organisation sends it there."
+   },
+   {
+    "q": "I forgot my password. What now?",
+    "a": "Use Forgot Password and reset it with the OTP on your registered mobile."
+   }
+  ],
+  "official_url": "https://www.digilocker.gov.in/",
+  "official_label": "DigiLocker ತೆರೆಯಿರಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:29:06.682Z",
+  "last_verified_at": "2026-12-27T16:29:06.682Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-25T18:59:06.306Z",
+  "updated_at": "2026-12-27T17:44:14.205Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 3,
+ "fields": {
+  "article": 1,
+  "language": "hi",
+  "title": "गृहलक्ष्मी योजना भुगतान स्थिति कैसे जांचें",
+  "slug": "gruha-lakshmi-status",
+  "summary": "आधिकारिक सेवा सिंधु पोर्टल पर गृहलक्ष्मी भुगतान की स्थिति जांचें। यह गाइड स्थिति जांच, पात्रता सूची, सामान्य अस्वीकृति कारण और समाधान सरल भाषा में बताती है — नवीनतम किस्त तिथि हमेशा आधिकारिक पोर्टल पर पुष्टि करें।",
+  "meta_title": "गृहलक्ष्मी योजना भुगतान स्थिति कैसे जांचें | kannada.life",
+  "meta_description": "आधिकारिक सेवा सिंधु पोर्टल पर गृहलक्ष्मी भुगतान की स्थिति जांचें। यह गाइड स्थिति जांच, पात्रता सूची, सामान्य अस्वीकृति कारण और समाधान सरल भाषा में बताती है —…",
+  "body": "<p>आधिकारिक सेवा सिंधु पोर्टल पर गृहलक्ष्मी भुगतान की स्थिति जांचें। यह गाइड स्थिति जांच, पात्रता सूची, सामान्य अस्वीकृति कारण और समाधान सरल भाषा में बताती है — नवीनतम किस्त तिथि हमेशा आधिकारिक पोर्टल पर पुष्टि करें।</p>",
+  "steps": [
+   {
+    "heading": "आधिकारिक पोर्टल खोलें",
+    "text": "सेवा सिंधु पर गृहलक्ष्मी सेवा चुनें।"
+   },
+   {
+    "heading": "विवरण दर्ज करें",
+    "text": "आवेदन संख्या या पंजीकृत मोबाइल नंबर डालें।"
+   },
+   {
+    "heading": "स्थिति देखें",
+    "text": "भुगतान स्थिति और कारण पढ़ें।"
+   },
+   {
+    "heading": "कारण मिला तो सुधारें",
+    "text": "e-KYC, बैंक विवरण या मोबाइल सुधारकर फिर जांचें।"
+   },
+   {
+    "heading": "बैंक में पुष्टि करें",
+    "text": "पासबुक/ऐप में जमा राशि देखें।"
+   }
+  ],
+  "documents": [
+   "आवेदन संख्या",
+   "पंजीकृत मोबाइल नंबर",
+   "आधार कार्ड"
+  ],
+  "eligibility": [
+   {
+    "label": "पात्र महिलाएं",
+    "value": "योजना मानदंड पूरी करने वाली — वर्तमान मानदंड पोर्टल पर देखें"
+   },
+   {
+    "label": "e-KYC",
+    "value": "आवश्यक e-KYC/सत्यापन पूर्ण होना चाहिए"
+   },
+   {
+    "label": "बैंक खाता",
+    "value": "आवेदिका के नाम सही खाता और IFSC"
+   },
+   {
+    "label": "मोबाइल",
+    "value": "पंजीकृत मोबाइल सक्रिय रहे"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "पैसा नहीं आया, कारण कैसे पता चले?",
+    "a": "पोर्टल पर स्थिति और कारण पढ़ें। सामान्य कारण: e-KYC बाकी, बैंक विवरण मेल न खाना, गलत मोबाइल। स्पष्ट न हो तो आवेदन संख्या लेकर ग्राम पंचायत/तालुक कार्यालय संपर्क करें।"
+   },
+   {
+    "q": "अगली किस्त कब आएगी?",
+    "a": "तिथियां केवल आधिकारिक पोर्टल पर घोषित होती हैं। WhatsApp फॉरवर्ड पर भरोसा न करें।"
+   },
+   {
+    "q": "e-KYC कैसे करें?",
+    "a": "पोर्टल पर विकल्प हो तो वहां, अन्यथा संबंधित कार्यालय में आधार OTP/बायोमेट्रिक से करें।"
+   },
+   {
+    "q": "मोबाइल बदलना हो तो?",
+    "a": "पहले आधार में मोबाइल अपडेट करें, फिर योजना रिकॉर्ड में सुधार के लिए कार्यालय संपर्क करें।"
+   }
+  ],
+  "official_url": "https://sevasindhu.karnataka.gov.in/",
+  "official_label": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:29:06.682Z",
+  "last_verified_at": "2026-12-27T16:29:06.682Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-25T18:59:05.633Z",
+  "updated_at": "2026-12-27T17:44:14.192Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 12,
+ "fields": {
+  "article": 6,
+  "language": "hi",
+  "title": "PM-KISAN भुगतान स्थिति कैसे जांचें",
+  "slug": "pm-kisan-status",
+  "summary": "आधिकारिक पोर्टल पर पंजीकरण/मोबाइल नंबर से PM-KISAN किस्त स्थिति जांचें। भुगतान अटका हो तो स्थिति पृष्ठ पर कारण दिखता है — आमतौर पर e-KYC या बैंक-आधार मेल की समस्या।",
+  "meta_title": "PM-KISAN भुगतान स्थिति कैसे जांचें | kannada.life",
+  "meta_description": "आधिकारिक पोर्टल पर पंजीकरण/मोबाइल नंबर से PM-KISAN किस्त स्थिति जांचें। भुगतान अटका हो तो स्थिति पृष्ठ पर कारण दिखता है — आमतौर पर e-KYC या बैंक-आधार मेल की…",
+  "body": "<p>आधिकारिक पोर्टल पर पंजीकरण/मोबाइल नंबर से PM-KISAN किस्त स्थिति जांचें। भुगतान अटका हो तो स्थिति पृष्ठ पर कारण दिखता है — आमतौर पर e-KYC या बैंक-आधार मेल की समस्या।</p>",
+  "steps": [
+   {
+    "heading": "पोर्टल खोलें",
+    "text": "pmkisan.gov.in पर Beneficiary Status चुनें।"
+   },
+   {
+    "heading": "विवरण डालें",
+    "text": "पंजीकरण संख्या या मोबाइल और कैप्चा डालें।"
+   },
+   {
+    "heading": "स्थिति पढ़ें",
+    "text": "किस्त स्थिति और कारण देखें।"
+   },
+   {
+    "heading": "e-KYC बाकी हो तो",
+    "text": "पोर्टल पर OTP से e-KYC पूर्ण करें।"
+   },
+   {
+    "heading": "बैंक में जांचें",
+    "text": "खाते में जमा पुष्टि करें।"
+   }
+  ],
+  "documents": [
+   "पंजीकरण संख्या",
+   "पंजीकृत मोबाइल नंबर"
+  ],
+  "eligibility": [
+   {
+    "label": "किसान मानदंड",
+    "value": "योजना अनुसार पात्र किसान परिवार — पोर्टल पर देखें"
+   },
+   {
+    "label": "e-KYC",
+    "value": "e-KYC पूर्ण होना चाहिए"
+   },
+   {
+    "label": "बैंक खाता",
+    "value": "आधार-लिंक सही बैंक विवरण"
+   },
+   {
+    "label": "भूमि सत्यापन",
+    "value": "आवश्यक भूमि सत्यापन पूर्ण"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "किस्त नहीं आई, पहले क्या करें?",
+    "a": "स्थिति पृष्ठ पर कारण पढ़ें। e-KYC बाकी हो तो पोर्टल पर पूर्ण कर फिर जांचें।"
+   },
+   {
+    "q": "e-KYC ऑनलाइन होगा?",
+    "a": "पोर्टल पर विकल्प उपलब्ध होने पर पंजीकृत मोबाइल OTP से होगा।"
+   },
+   {
+    "q": "पैसा किस खाते में आएगा?",
+    "a": "पंजीकरण के आधार-लिंक बैंक खाते में। सुधार के लिए पोर्टल निर्देश देखें।"
+   },
+   {
+    "q": "पृष्ठ लोड न हो तो?",
+    "a": "थोड़ा रुककर संख्या जांचकर फिर प्रयास करें।"
+   }
+  ],
+  "official_url": "https://pmkisan.gov.in/",
+  "official_label": "PM-KISAN ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ನೋಡಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-27T16:29:06.682Z",
+  "last_verified_at": "2026-12-27T16:29:06.682Z",
+  "next_review_at": null,
+  "reviewed_by": [
+   "admin"
+  ],
+  "created_at": "2026-12-25T18:59:05.861Z",
+  "updated_at": "2026-12-27T17:44:14.182Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 1,
+ "fields": {
+  "article": 1,
+  "language": "kn",
+  "title": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆ ಸ್ಟೇಟಸ್ ಪರಿಶೀಲಿಸುವ ವಿಧಾನ",
+  "slug": "gruha-lakshmi-status",
+  "summary": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆಯ ಹಣ ನಿಮ್ಮ ಖಾತೆಗೆ ಬಂದಿದೆಯೇ ಎಂದು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ನಿಮ್ಮ ಅರ್ಜಿ ಸ್ಥಿತಿ ಮತ್ತು ಪಾವತಿ ವಿವರಗಳನ್ನು ಈ ಮಾರ್ಗದರ್ಶಿ ಹಂತ ಹಂತವಾಗಿ ತೋರಿಸುತ್ತದೆ. ಯಾವುದೇ ಹೊಸ ಕಂತಿನ ದಿನಾಂಕ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+  "meta_title": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆ ಸ್ಟೇಟಸ್ ಪರಿಶೀಲಿಸುವ ವಿಧಾನ | kannada.life",
+  "meta_description": "ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆಯ ಹಣ ನಿಮ್ಮ ಖಾತೆಗೆ ಬಂದಿದೆಯೇ ಎಂದು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ನಿಮ್ಮ ಅರ್ಜಿ ಸ್ಥಿತಿ ಮತ್ತು ಪಾವತಿ ವಿವರಗಳನ್ನು ಈ ಮಾರ್ಗದರ್ಶಿ ಹಂತ ಹಂತವಾಗಿ ತೋರಿಸುತ್ತದೆ.…",
+  "body": "<p>ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆಯ ಹಣ ನಿಮ್ಮ ಖಾತೆಗೆ ಬಂದಿದೆಯೇ ಎಂದು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ನಿಮ್ಮ ಅರ್ಜಿ ಸ್ಥಿತಿ ಮತ್ತು ಪಾವತಿ ವಿವರಗಳನ್ನು ಈ ಮಾರ್ಗದರ್ಶಿ ಹಂತ ಹಂತವಾಗಿ ತೋರಿಸುತ್ತದೆ. ಯಾವುದೇ ಹೊಸ ಕಂತಿನ ದಿನಾಂಕ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://sevasindhu.karnataka.gov.in/'>Seva Sindhu / Karnataka WCD</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಗೃಹಲಕ್ಷ್ಮಿ ಯೋಜನೆಯಲ್ಲಿ ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥ ಮಹಿಳೆಯರಿಗೆ ನಿಗದಿತ ಮೊತ್ತ ಸರ್ಕಾರದಿಂದ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಆಗುತ್ತದೆ. ಆದರೆ ಅರ್ಜಿ ಅನುಮೋದನೆ, e-KYC ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಸರಿಯಾಗಿದ್ದರೆ ಮಾತ್ರ ಹಣ ಬರುತ್ತದೆ. ಆದ್ದರಿಂದ ಸ್ಥಿತಿಯನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸುವುದು ಅತಿ ಮುಖ್ಯ. ಈ ಪುಟದಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲನೆ, ಅರ್ಹತೆ ಪರಿಶೀಲನೆ ಪಟ್ಟಿ, ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು ಮತ್ತು ಅವುಗಳ ಪರಿಹಾರವನ್ನು ಸರಳವಾಗಿ ನೀಡಲಾಗಿದೆ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಅರ್ಜಿಯಲ್ಲಿ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ತಪ್ಪು ನಮೂದಿಸಿರುವುದು</li><li>ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಹೆಸರಿನಲ್ಲಿ ಅಕ್ಷರ ವ್ಯತ್ಯಾಸ</li><li>e-KYC ಬಾಕಿ ಉಳಿದಿರುವುದು</li><li>ಆಧಾರ್‌ಗೆ ಮೊಬೈಲ್ ಲಿಂಕ್ ಆಗದಿರುವುದು</li><li>ಸ್ಥಿತಿ ತಿರಸ್ಕೃತವಾಗಿರುವ ಕಾರಣವನ್ನು ಓದದೆ ಮತ್ತೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಜನರು ಈ ಮಾಹಿತಿಯನ್ನು ಗೃಹಲಕ್ಷ್ಮಿ ಸ್ಟೇಟಸ್ ಚೆಕ್, Gruha Lakshmi payment status, ಗೃಹಲಕ್ಷ್ಮಿ ಹಣ ಬಂದಿದೆಯೇ, ಗೃಹಲಕ್ಷ್ಮಿ 2000 ರೂಪಾಯಿ ಸ್ಥಿತಿ ಮತ್ತು Gruha Lakshmi application status ಎಂಬ ಹೆಸರುಗಳಲ್ಲಿಯೂ ಹುಡುಕುತ್ತಾರೆ. ನೀವು ಯಾವ ಹೆಸರಿನಲ್ಲಿ ಹುಡುಕಿದರೂ, ಉತ್ತರ ಒಂದೇ: ನಿಮ್ಮ ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸುವುದೇ ಸರಿಯಾದ ಮಾರ್ಗ. ಹಣ ಜಮಾ ಆಗದಿದ್ದರೆ ಅದರ ಕಾರಣವನ್ನು ಓದಿ ಸರಿಪಡಿಸುವುದು ಮುಖ್ಯ.</p>",
+  "steps": [
+   {
+    "heading": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
+    "text": "ಸೇವಾ ಸಿಂಧು ಮುಖಪುಟದಲ್ಲಿ ಗೃಹಲಕ್ಷ್ಮಿ ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+   },
+   {
+    "heading": "ವಿವರ ನಮೂದಿಸಿ",
+    "text": "ನಿಮ್ಮ ಅರ್ಜಿ ಸಂಖ್ಯೆ / ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ."
+   },
+   {
+    "heading": "ಸ್ಥಿತಿ ನೋಡಿ",
+    "text": "ಪಾವತಿ ಸ್ಥಿತಿ ಮತ್ತು ಮುಂದಿನ ಹಂತವನ್ನು ಪರದೆಯ ಮೇಲೆ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "heading": "ಕಾರಣ ಕಂಡರೆ",
+    "text": "ತಿರಸ್ಕಾರ/ದೋಷ ಕಾರಣ ಕಂಡರೆ ಹತ್ತಿರದ ಗ್ರಾಮ ಪಂಚಾಯತ್ ಅಥವಾ ತಾಲೂಕು ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+   },
+   {
+    "heading": "ಖಾತೆ ಹೇಳಿಕೆ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಹಣ ಜಮಾ ಆಗಿರುವುದನ್ನು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್/ಆ್ಯಪ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ — ಪೋರ್ಟಲ್ ಸ್ಥಿತಿ ಮತ್ತು ಜಮಾ ಸಮಯದಲ್ಲಿ ಸ್ವಲ್ಪ ವ್ಯತ್ಯಾಸ ಇರಬಹುದು."
+   },
+   {
+    "heading": "SMS ಗೆ ಕಾಯದಿರಿ",
+    "text": "SMS ತಡವಾಗಿ ಬರಬಹುದು; ಪೋರ್ಟಲ್ ಸ್ಥಿತಿಯೇ ಅಧಿಕೃತ"
+   },
+   {
+    "heading": "ಸ್ವೀಕೃತಿ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಉಳಿಸಿ",
+    "text": "ಸ್ಥಿತಿ ಪುಟದ ಪ್ರತಿಯನ್ನು ಉಳಿಸಿಕೊಂಡರೆ ಕಚೇರಿ ವಿಚಾರಣೆಗೆ ಉಪಯುಕ್ತ"
+   }
+  ],
+  "documents": [
+   "ಅರ್ಜಿ ಸಂಖ್ಯೆ",
+   "ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+   "ಆಧಾರ್ ಕಾರ್ಡ್"
+  ],
+  "eligibility": [
+   {
+    "label": "ಅರ್ಹರು",
+    "value": "ಯೋಜನೆಯ ಮಾನದಂಡ ಪೂರೈಸುವ ಮಹಿಳಾ ಫಲಾನುಭವಿಗಳು — ಪ್ರಸ್ತುತ ಮಾನದಂಡ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ"
+   },
+   {
+    "label": "e-KYC",
+    "value": "ಅರ್ಜಿಯಲ್ಲಿ ನೀಡಿದ ವಿವರಗಳೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆಯಾಗುವ e-KYC / ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳ್ಳಬೇಕು"
+   },
+   {
+    "label": "ಬ್ಯಾಂಕ್ ಖಾತೆ",
+    "value": "ಅರ್ಜಿದಾರೆಯ ಹೆಸರಿನಲ್ಲಿ ಸರಿಯಾದ ಬ್ಯಾಂಕ್ ಖಾತೆ ಮತ್ತು IFSC ವಿವರ"
+   },
+   {
+    "label": "ಮೊಬೈಲ್",
+    "value": "ಸ್ಥಿತಿ ಸಂದೇಶಗಳಿಗೆ ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಸಕ್ರಿಯವಾಗಿರಬೇಕು"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಹಣ ಯಾವಾಗ ಬಂದಿದೆ ಎಂದು ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಅರ್ಜಿಯ ಪಾವತಿ ಸ್ಥಿತಿಯನ್ನು ನೋಡಿ; ಖಚಿತ ದಿನಾಂಕಗಳು ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ಪ್ರಕಟವಾಗುತ್ತವೆ."
+   },
+   {
+    "q": "ಮೊಬೈಲ್ ನಂಬರ್ ಬದಲಾಗಿದ್ದರೆ?",
+    "a": "ನೋಂದಾಯಿತ ನಂಬರ್‌ಗೆ OTP ಬರುತ್ತದೆ; ಬದಲಾಗಿದ್ದರೆ ಸಂಬಂಧಿತ ಕಚೇರಿಯಲ್ಲಿ ನಂಬರ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿಸಿ."
+   },
+   {
+    "q": "ಹಣ ಬಂದಿಲ್ಲ, ಕಾರಣ ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಅರ್ಜಿಯ ಸ್ಥಿತಿ ಮತ್ತು ಕಾರಣ ಸೂಚನೆಯನ್ನು ಓದಿ. ಸಾಮಾನ್ಯ ಕಾರಣಗಳು: e-KYC ಬಾಕಿ, ಬ್ಯಾಂಕ್ ವಿವರ ಹೊಂದಾಣಿಕೆ, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ತಪ್ಪು. ಕಾರಣ ಸ್ಪಷ್ಟವಾಗದಿದ್ದರೆ ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಗ್ರಾಮ ಪಂಚಾಯತ್ ಅಥವಾ ತಾಲೂಕು ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+   },
+   {
+    "q": "ಹೊಸ ಕಂತು ಯಾವಾಗ ಬರುತ್ತದೆ?",
+    "a": "ಕಂತಿನ ದಿನಾಂಕಗಳು ಅಧಿಕೃತ ಪೋರ್ಟಲ್/ಇಲಾಖೆ ಪ್ರಕಟಣೆಯಲ್ಲಿ ಮಾತ್ರ ಪ್ರಕಟವಾಗುತ್ತವೆ. ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಹರಡುವ ದಿನಾಂಕಗಳನ್ನು ನಂಬಬೇಡಿ. kannada.life ನಲ್ಲಿ ವಿಷಯವನ್ನು ಅನುಸರಿಸಿದರೆ ಅಧಿಕೃತ ಘೋಷಣೆ ಬಂದಾಗ ಅಪ್‌ಡೇಟ್ ಸಿಗುತ್ತದೆ."
+   },
+   {
+    "q": "e-KYC ಮಾಡುವುದು ಹೇಗೆ?",
+    "a": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ e-KYC ಆಯ್ಕೆ ಲಭ್ಯವಿದ್ದರೆ ಅಲ್ಲಿ ಪೂರ್ಣಗೊಳಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ ಸಂಬಂಧಿತ ಕಚೇರಿಯಲ್ಲಿ ಆಧಾರ್ OTP/ಬಯೋಮೆಟ್ರಿಕ್ ಮೂಲಕ ಮಾಡಿಸಿ. ಪೂರ್ಣಗೊಂಡ ನಂತರ ಸ್ಥಿತಿಯನ್ನು ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "q": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಬದಲಾಯಿಸಬೇಕಾದರೆ?",
+    "a": "ಮೊದಲು ಆಧಾರ್‌ನಲ್ಲಿ ಮೊಬೈಲ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿಸಿ, ನಂತರ ಯೋಜನೆಯ ದಾಖಲೆಯಲ್ಲಿ ಸಂಖ್ಯೆ ತಿದ್ದುಪಡಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ. ಹಳೆಯ ಸಂಖ್ಯೆಗೇ OTP ಬರುತ್ತಿರುವುದನ್ನು ಗಮನಿಸಿ."
+   }
+  ],
+  "official_url": "https://sevasindhu.karnataka.gov.in/",
+  "official_label": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.606Z",
+  "updated_at": "2026-12-27T17:44:14.232Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 30,
+ "fields": {
+  "article": 20,
+  "language": "kn",
+  "title": "UPI ಪೇಮೆಂಟ್ ಫೇಲ್ ಆದರೆ ಏನು ಮಾಡಬೇಕು?",
+  "slug": "upi-payment-failed",
+  "summary": "UPI ಪಾವತಿ ವಿಫಲ ಆದರೆ ಹಣ ಹಿಂತಿರುಗುವಿಕೆ, ದೂರು ಮಾರ್ಗ ಮತ್ತು ಸುರಕ್ಷತಾ ಕ್ರಮಗಳು — NPCI/RBI ಮಾಹಿತಿಯೊಂದಿಗೆ.",
+  "meta_title": "UPI ಪೇಮೆಂಟ್ ಫೇಲ್ ಆದರೆ ಏನು ಮಾಡಬೇಕು? | kannada.life",
+  "meta_description": "UPI ಪಾವತಿ ವಿಫಲ ಆದರೆ ಹಣ ಹಿಂತಿರುಗುವಿಕೆ, ದೂರು ಮಾರ್ಗ ಮತ್ತು ಸುರಕ್ಷತಾ ಕ್ರಮಗಳು — NPCI/RBI ಮಾಹಿತಿಯೊಂದಿಗೆ.",
+  "body": "<p>UPI ಪಾವತಿ ವಿಫಲ ಆದರೆ ಹಣ ಹಿಂತಿರುಗುವಿಕೆ, ದೂರು ಮಾರ್ಗ ಮತ್ತು ಸುರಕ್ಷತಾ ಕ್ರಮಗಳು — NPCI/RBI ಮಾಹಿತಿಯೊಂದಿಗೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://www.npci.org.in/'>NPCI</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>UPI ಪಾವತಿ ವಿಫಲವಾದಾಗ ಹಣ ಹಿಡಿದುಕೊಳ್ಳುವುದು (pending) ಅಥವಾ ಮರಳಿ ಬರುವುದು ಸಾಮಾನ್ಯ. ತಕ್ಷಣ ಮತ್ತೆ ಪಾವತಿಸದೆ ಮೊದಲು ವಹಿವಾಟಿನ ಸ್ಥಿತಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಹೇಳಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ. ದೂರು ನೀಡುವಾಗ ವಹಿವಾಟು/UTR ಸಂಖ್ಯೆ ಅತಿ ಮುಖ್ಯ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>Pending ನಲ್ಲಿರುವಾಗ ಮತ್ತೆ ಪಾವತಿಸುವುದು</li><li>UTR ಸಂಖ್ಯೆ ಇಲ್ಲದೆ ದೂರು ಕೊಡುವುದು</li><li>OTP/PIN ಹಂಚಿಕೊಳ್ಳುವುದು</li><li>ನಕಲಿ ಗ್ರಾಹಕ ಸೇವಾ ಸಂಖ್ಯೆಗಳಿಗೆ ಕರೆ ಮಾಡುವುದು</li><li>ವಹಿವಾಟು ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸದೆ ಪಾವತಿಸುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>UPI ಪೇಮೆಂಟ್ ಫೇಲ್, UPI payment failed money deducted, UPI ಹಣ ಹಿಂತಿರುಗುವುದು ಮತ್ತು UPI complaint ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಮಾರ್ಗದರ್ಶಿ ಉತ್ತರಿಸುತ್ತದೆ. ಮತ್ತೆ ಪಾವತಿಸುವ ಮೊದಲು ವಹಿವಾಟು ಸ್ಥಿತಿಯನ್ನು ಖಚಿತಪಡಿಸಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
+    "text": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ವಹಿವಾಟು ಸ್ಥಿತಿ ನೋಡಿ; ಹಣ ಕಟ್ ಆಗಿದೆಯೇ ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "heading": "ಕಾಯಿರಿ",
+    "text": "ವಿಫಲ ವಹಿವಾಟಿನ ಹಣ ನಿಯಮದ ಪ್ರಕಾರ ಮರಳಿ ಬರುತ್ತದೆ; NPCI ಸಮಯಾವಧಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಿ."
+   },
+   {
+    "heading": "ದೂರು ಸಲ್ಲಿಸಿ",
+    "text": "ಬ್ಯಾಂಕ್/ಆ್ಯಪ್ ಸಹಾಯವಾಣಿಯಲ್ಲಿ ವಹಿವಾಟು ID ನೀಡಿ ದೂರು ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "heading": "RBI CMS",
+    "text": "ಪರಿಹಾರ ಸಿಗದಿದ್ದರೆ RBI CMS ಪೋರ್ಟಲ್ ಮಾರ್ಗ ಬಳಸಿ."
+   },
+   {
+    "heading": "ಮತ್ತೆ ಪಾವತಿಸುವ ಮೊದಲು ಕಾಯಿರಿ",
+    "text": "Pending ಸ್ಥಿತಿಯಲ್ಲಿದ್ದರೆ ಹಣ ಮರಳಲು ಸಮಯ ಬೇಕಾಗಬಹುದು"
+   },
+   {
+    "heading": "ಹೇಳಿಕೆ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಎರಡೂ ಖಾತೆಗಳ ಹೇಳಿಕೆ ನೋಡಿ"
+   },
+   {
+    "heading": "ದೂರು ಸಂಖ್ಯೆ ಉಳಿಸಿಕೊಳ್ಳಿ",
+    "text": "ದೂರು ID ಮತ್ತು ದಿನಾಂಕವನ್ನು ನೋಟ್ ಮಾಡಿ"
+   }
+  ],
+  "documents": [
+   "ವಹಿವಾಟು ID / UTR ಸಂಖ್ಯೆ"
+  ],
+  "eligibility": [
+   {
+    "label": "ವಹಿವಾಟು ವಿವರ",
+    "value": "UTR/Transaction ID ಮತ್ತು ಸಮಯ"
+   },
+   {
+    "label": "ಬ್ಯಾಂಕ್ ಹೇಳಿಕೆ",
+    "value": "ಹಣ ಕಟ್ ಆಗಿದೆಯೇ ಎಂಬುದು"
+   },
+   {
+    "label": "ಸ್ವೀಕೃತಿದಾರರ ಸ್ಥಿತಿ",
+    "value": "ಹಣ ತಲುಪಿದೆಯೇ ಎಂಬ ಖಚಿತತೆ"
+   },
+   {
+    "label": "ದೂರು ಮಾರ್ಗ",
+    "value": "ಬ್ಯಾಂಕ್/ಆ್ಯಪ್ ಬೆಂಬಲ, ನಂತರ RBI CMS"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಹಣ ಎರಡು ಬಾರಿ ಕಟ್ ಆಗಿದ್ದರೆ?",
+    "a": "ಎರಡೂ ವಹಿವಾಟು IDs‌ನೊಂದಿಗೆ ಬ್ಯಾಂಕಿಗೆ ದೂರು ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "q": "ಹಣ ಯಾವಾಗ ಮರಳಿ ಬರುತ್ತದೆ?",
+    "a": "ವಿಫಲ ವಹಿವಾಟಿನ ಹಣ ನಿಯಮದ ಸಮಯಾವಧಿಯಲ್ಲಿ ಮರಳಿ ಬರುತ್ತದೆ. ಬ್ಯಾಂಕ್ ಹೇಳಿಕೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ; ಮೀರಿದರೆ ದೂರು ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "q": "ಹಣ ಎರಡು ಬಾರಿ ಹೋದರೆ?",
+    "a": "ಎರಡೂ UTR ಸಂಖ್ಯೆಗಳೊಂದಿಗೆ ಬ್ಯಾಂಕಿಗೆ ದೂರು ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "q": "RBI CMS ಗೆ ಯಾವಾಗ ದೂರು?",
+    "a": "ಬ್ಯಾಂಕ್/ಆ್ಯಪ್ ಬೆಂಬಲದಲ್ಲಿ ಪರಿಹಾರ ಸಿಗದಿದ್ದರೆ RBI CMS ಪೋರ್ಟಲ್ ಮಾರ್ಗ ಬಳಸಿ."
+   },
+   {
+    "q": "ನಕಲಿ ಕಸ್ಟಮರ್ ಕೇರ್ ಸಂಖ್ಯೆ ಗುರುತಿಸುವುದು ಹೇಗೆ?",
+    "a": "ಅಧಿಕೃತ ಬ್ಯಾಂಕ್ ವೆಬ್‌ಸೈಟ್/ಆ್ಯಪ್‌ನಲ್ಲಿರುವ ಸಂಖ್ಯೆಗಳನ್ನೇ ಬಳಸಿ. ಸರ್ಚ್ ಜಾಹೀರಾತುಗಳ ಸಂಖ್ಯೆಗಳನ್ನು ನಂಬಬೇಡಿ."
+   }
+  ],
+  "official_url": "https://www.npci.org.in/",
+  "official_label": "NPCI ವೆಬ್‌ಸೈಟ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.387Z",
+  "updated_at": "2026-12-27T17:43:16.474Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 29,
+ "fields": {
+  "article": 19,
+  "language": "kn",
+  "title": "WhatsApp ಖಾತೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡುವುದು ಹೇಗೆ?",
+  "slug": "whatsapp-safety",
+  "summary": "ಎರಡು-ಹಂತದ ಪರಿಶೀಲನೆ, ಫೇಕ್ ಲಿಂಕ್‌ಗಳಿಂದ ರಕ್ಷಣೆ ಮತ್ತು ಖಾತೆ ಸುರಕ್ಷತೆಯ ಅಗತ್ಯ ಕ್ರಮಗಳು.",
+  "meta_title": "WhatsApp ಖಾತೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "ಎರಡು-ಹಂತದ ಪರಿಶೀಲನೆ, ಫೇಕ್ ಲಿಂಕ್‌ಗಳಿಂದ ರಕ್ಷಣೆ ಮತ್ತು ಖಾತೆ ಸುರಕ್ಷತೆಯ ಅಗತ್ಯ ಕ್ರಮಗಳು.",
+  "body": "<p>ಎರಡು-ಹಂತದ ಪರಿಶೀಲನೆ, ಫೇಕ್ ಲಿಂಕ್‌ಗಳಿಂದ ರಕ್ಷಣೆ ಮತ್ತು ಖಾತೆ ಸುರಕ್ಷತೆಯ ಅಗತ್ಯ ಕ್ರಮಗಳು.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://faq.whatsapp.com/'>WhatsApp Help Centre</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>WhatsApp ಮೋಸಗಳು ಹೆಚ್ಚಾಗಿ “ಯೋಜನೆ ಹಣ”, “ಉದ್ಯೋಗ ಕೊಡುಗೆ” ಅಥವಾ ನಕಲಿ ಅಧಿಕೃತ ಲಿಂಕ್‌ಗಳ ರೂಪದಲ್ಲಿ ಬರುತ್ತವೆ. ಯಾವುದೇ OTP, ಬ್ಯಾಂಕ್ ವಿವರ ಅಥವಾ ಪಾವತಿಯನ್ನು ಯಾರಿಗೂ ನೀಡಬೇಡಿ. ಅನುಮಾನ ಬಂದರೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿವರ ಪರಿಶೀಲಿಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>OTP ಹಂಚಿಕೊಳ್ಳುವುದು</li><li>“ಯೋಜನೆ ಹಣ ಬಂದಿದೆ” ಎಂಬ ನಕಲಿ ಲಿಂಕ್ ಕ್ಲಿಕ್ ಮಾಡುವುದು</li><li>ಅಪರಿಚಿತರಿಗೆ ಬ್ಯಾಂಕ್ ವಿವರ ನೀಡುವುದು</li><li>QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಹಣ ಕಳುಹಿಸುವುದು</li><li>ನಕಲಿ ಅಧಿಕೃತ ಸಂದೇಶಗಳನ್ನು ನಂಬುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>WhatsApp ಸುರಕ್ಷತೆ, WhatsApp ಖಾತೆ ಹ್ಯಾಕ್ ತಡೆಯುವುದು, two-step verification ಮತ್ತು OTP ಮೋಸ ಎಚ್ಚರಿಕೆ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಇದು ಉಪಯುಕ್ತ. ಯಾವುದೇ OTP ಅನ್ನು ಹಂಚಿಕೊಳ್ಳದಿರುವುದೇ ಮೊದಲ ರಕ್ಷಣೆ.</p>",
+  "steps": [
+   {
+    "heading": "Two-step verification ಆನ್ ಮಾಡಿ",
+    "text": "Settings → Account → Two-step verification."
+   },
+   {
+    "heading": "OTP ಹಂಚಬೇಡಿ",
+    "text": "ಯಾವುದೇ OTP ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಬೇಡಿ — ಬ್ಯಾಂಕ್/ಸರ್ಕಾರ ಎಂದಿಗೂ ಕೇಳುವುದಿಲ್ಲ."
+   },
+   {
+    "heading": "ಅನುಮಾನಾಸ್ಪದ ಲಿಂಕ್ ತೆರೆಯಬೇಡಿ",
+    "text": "ಯೋಜನೆ/ಹಣದ ಹೆಸರಿನ ಲಿಂಕ್‌ಗಳು ಹೆಚ್ಚಾಗಿ ಮೋಸವಾಗಬಹುದು; ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ವಿವರ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "heading": "ಅನುಮಾನಾಸ್ಪದ ಸಂದೇಶ ಅಳಿಸಿ",
+    "text": "ಬ್ಲಾಕ್/ರಿಪೋರ್ಟ್ ಮಾಡಿ"
+   },
+   {
+    "heading": "ಕುಟುಂಬಕ್ಕೆ ಎಚ್ಚರಿಸಿ",
+    "text": "ಮೋಸದ ವಿಧಾನವನ್ನು ಮನೆಯವರಿಗೂ ತಿಳಿಸಿ"
+   }
+  ],
+  "documents": [
+   "—"
+  ],
+  "eligibility": [
+   {
+    "label": "OTP ಸುರಕ್ಷತೆ",
+    "value": "ಯಾವುದೇ OTP ಹಂಚಬೇಡಿ — ಅಧಿಕಾರಿಗಳು ಕೇಳುವುದಿಲ್ಲ"
+   },
+   {
+    "label": "Two-step PIN",
+    "value": "ಖಾತೆಗೆ ಹೆಚ್ಚುವರಿ PIN ಸೆಟ್ ಮಾಡಿ"
+   },
+   {
+    "label": "ಲಿಂಕ್ ಪರಿಶೀಲನೆ",
+    "value": "ಅಪರಿಚಿತ ಲಿಂಕ್ ತೆರೆಯಬೇಡಿ"
+   },
+   {
+    "label": "ಗೌಪ್ಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "value": "Last seen/Profile ಪ್ರೈವೆಸಿ ಹೊಂದಿಸಿ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಖಾತೆ ಹ್ಯಾಕ್ ಆದಂತೆ ಅನುಮಾನವಾದರೆ?",
+    "a": "WhatsApp ಸಹಾಯ ಕೇಂದ್ರದ ಸೂಚನೆ ಅನುಸರಿಸಿ; ಬೇಗ-two-step PIN ಬದಲಾಯಿಸಿ."
+   },
+   {
+    "q": "OTP ಕೇಳಿದರೆ ಏನು ಮಾಡಬೇಕು?",
+    "a": "OTP ಯಾರಿಗೂ ನೀಡಬೇಡಿ. ಬ್ಯಾಂಕ್/ಸರ್ಕಾರಿ ಅಧಿಕಾರಿಗಳು OTP ಕೇಳುವುದಿಲ್ಲ — ಅದು ಮೋಸ."
+   },
+   {
+    "q": "ಹಣ ಕಳೆದುಹೋದರೆ?",
+    "a": "ತಕ್ಷಣ ಬ್ಯಾಂಕ್‌ಗೆ ಕರೆ ಮಾಡಿ ಖಾತೆ ಸ್ಥಗಿತಗೊಳಿಸಿ, ಸೈಬರ್ ಅಪರಾಧ ಪೋರ್ಟಲ್/ಹೆಲ್ಪ್ಲೈನ್‌ಗೆ ದೂರು ನೀಡಿ."
+   },
+   {
+    "q": "Two-step PIN ಮರೆತರೆ?",
+    "a": "ಇಮೇಲ್ ಮರುಹೊಂದಿಕೆ ಆಯ್ಕೆ Settings ನಲ್ಲಿದೆ. PIN ಅನ್ನು ಗೌಪ್ಯವಾಗಿರಿಸಿ."
+   },
+   {
+    "q": "ನಕಲಿ ಗ್ರೂಪ್ ಸಂದೇಶಗಳನ್ನು ಹೇಗೆ ಗುರುತಿಸುವುದು?",
+    "a": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿವರ ಪರಿಶೀಲಿಸಿ. ಅತಿಯಾದ ಭರವಸೆ/ತುರ್ತು ಭಯ ಹುಟ್ಟಿಸುವ ಸಂದೇಶಗಳು ಅನುಮಾನಾಸ್ಪದ."
+   }
+  ],
+  "official_url": "https://faq.whatsapp.com/",
+  "official_label": "WhatsApp ಸಹಾಯ ಕೇಂದ್ರ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.359Z",
+  "updated_at": "2026-12-27T17:43:16.468Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 26,
+ "fields": {
+  "article": 18,
+  "language": "kn",
+  "title": "DigiLocker ಬಳಸುವುದು ಹೇಗೆ?",
+  "slug": "digilocker-guide",
+  "summary": "DigiLocker ಖಾತೆ ತೆರೆಯುವುದು, ದಾಖಲೆ ಅಪ್‌ಲೋಡ್/ಪಡೆಯುವುದು ಮತ್ತು ಸುರಕ್ಷತಾ ವೈಶಿಷ್ಟ್ಯಗಳ ಸಂಪೂರ್ಣ ಕನ್ನಡ ಮಾರ್ಗದರ್ಶಿ.",
+  "meta_title": "DigiLocker ಬಳಸುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "DigiLocker ಖಾತೆ ತೆರೆಯುವುದು, ದಾಖಲೆ ಅಪ್‌ಲೋಡ್/ಪಡೆಯುವುದು ಮತ್ತು ಸುರಕ್ಷತಾ ವೈಶಿಷ್ಟ್ಯಗಳ ಸಂಪೂರ್ಣ ಕನ್ನಡ ಮಾರ್ಗದರ್ಶಿ.",
+  "body": "<p>DigiLocker ಖಾತೆ ತೆರೆಯುವುದು, ದಾಖಲೆ ಅಪ್‌ಲೋಡ್/ಪಡೆಯುವುದು ಮತ್ತು ಸುರಕ್ಷತಾ ವೈಶಿಷ್ಟ್ಯಗಳ ಸಂಪೂರ್ಣ ಕನ್ನಡ ಮಾರ್ಗದರ್ಶಿ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://www.digilocker.gov.in/'>DigiLocker (Govt of India)</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>DigiLocker ನಲ್ಲಿ ಅಧಿಕೃತ ಸಂಸ್ಥೆಗಳು ನೀಡಿದ ಡಿಜಿಟಲ್ ದಾಖಲೆಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹಿಸಬಹುದು. ಮೂಲ ಕಾಗದದ ದಾಖಲೆಗಳನ್ನು ಕಳೆದುಕೊಂಡಾಗ ಇಲ್ಲಿನ ಪ್ರತಿಗಳು ಅನೇಕ ಸೇವೆಗಳಿಗೆ ಉಪಯುಕ್ತವಾಗುತ್ತವೆ. ಖಾತೆಯನ್ನು ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ರಕ್ಷಿಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>OTP ಹಂಚಿಕೊಳ್ಳುವುದು</li><li>ದುರ್ಬಲ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸುವುದು</li><li>ಅಪರಿಚಿತ ಲಿಂಕ್‌ಗಳ ಮೂಲಕ ಲಾಗಿನ್ ಆಗುವುದು</li><li>ದಾಖಲೆಗಳನ್ನು ಎಲ್ಲರಿಗೂ ಹಂಚಿಕೊಳ್ಳುವುದು</li><li>ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ಬೇರೆಯವರಿಗೆ ನೀಡುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>DigiLocker ಹೇಗೆ ಬಳಸುವುದು, DigiLocker account ಮತ್ತು ಮೊಬೈಲ್‌ನಲ್ಲಿ ದಾಖಲೆಗಳು ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಮಾರ್ಗದರ್ಶಿ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಅಧಿಕೃತ ಡಿಜಿಟಲ್ ದಾಖಲೆಗಳನ್ನು ಒಂದೇ ಕಡೆ ಸುರಕ್ಷಿತವಾಗಿ ಇಡಲು ಇದು ಉತ್ತಮ ಮಾರ್ಗ.</p>",
+  "steps": [
+   {
+    "heading": "ಖಾತೆ ತೆರೆಯಿರಿ",
+    "text": "ಮೊಬೈಲ್/ಆಧಾರ್ OTP ಮೂಲಕ ನೋಂದಾಯಿಸಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳನ್ನು ಪಡೆಯಿರಿ ಅಲ್ಲದೆ ಸೇರಿಸಿ",
+    "text": "Issued Documents ಮತ್ತು Uploaded Documents ವಿಭಾಗ ಬಳಸಿ."
+   },
+   {
+    "heading": "ಹಂಚಿಕೊಳ್ಳಿ",
+    "text": "ಅಗತ್ಯವಿದ್ದಾಗ ಮಾತ್ರ ಲಿಂಕ್/ಫೈಲ್ ಹಂಚಿಕೊಳ್ಳಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ",
+    "text": "Issued Documents ನಲ್ಲಿ ಸರ್ಕಾರಿ ದಾಖಲೆಗಳು ಬಂದಿವೆಯೇ ನೋಡಿ"
+   },
+   {
+    "heading": "ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಮಾತ್ರ ಹಂಚಿಕೊಳ್ಳಿ",
+    "text": "ಹಂಚಿಕೆ ಮೊದಲು ಉದ್ದೇಶ ಖಚಿತಪಡಿಸಿ"
+   },
+   {
+    "heading": "ಬ್ಯಾಕಪ್ ತಿಳಿದಿರಲಿ",
+    "text": "ಮೂಲ ಕಾಗದದ ಪ್ರತಿಗಳನ್ನೂ ಸುರಕ್ಷಿತವಾಗಿ ಇಡಿ"
+   }
+  ],
+  "documents": [
+   "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
+  ],
+  "eligibility": [
+   {
+    "label": "ಮೊಬೈಲ್",
+    "value": "ಖಾತೆಗಾಗಿ ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
+   },
+   {
+    "label": "ಗುರುತು ಪರಿಶೀಲನೆ",
+    "value": "OTP ಮೂಲಕ ಖಾತೆ ಪರಿಶೀಲನೆ"
+   },
+   {
+    "label": "ದಾಖಲೆಗಳು",
+    "value": "Issued ಮತ್ತು Uploaded ದಾಖಲೆಗಳ ವಿಭಾಗಗಳು"
+   },
+   {
+    "label": "ಭದ್ರತೆ",
+    "value": "ಬಲವಾದ ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು OTP ರಕ್ಷಣೆ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "DigiLocker ದಾಖಲೆ ಮಾನ್ಯವೇ?",
+    "a": "ಅಧಿಕೃತ ಸಂಸ್ಥೆಗಳಿಂದ ನೀಡಿದ ದಾಖಲೆಗಳು ಡಿಜಿಟಲ್ ರೂಪದಲ್ಲಿ ಮಾನ್ಯವಾಗುತ್ತವೆ ಎಂದು IT Act ಹೇಳುತ್ತದೆ; ಸಂಸ್ಥೆಯ ಸೂಚನೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "q": "ಖಾತೆ ತೆರೆಯಲು ಏನು ಬೇಕು?",
+    "a": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಮತ್ತು OTP ಪರಿಶೀಲನೆಯೇ ಸಾಕು. ಆಧಾರ್ ಲಿಂಕ್ ಐಚ್ಛಿಕ ಮಾರ್ಗಗಳನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಿ."
+   },
+   {
+    "q": "ದಾಖಲೆ ಕಾಣದಿದ್ದರೆ?",
+    "a": "Issued Documents ವಿಭಾಗವನ್ನು ಪರಿಶೀಲಿಸಿ; ಸಂಸ್ಥೆ ನೀಡಿದ ನಂತರವೇ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ."
+   },
+   {
+    "q": "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತರೆ?",
+    "a": "Forgot Password ಮೂಲಕ ಮೊಬೈಲ್ OTP ಬಳಸಿ ಮರುಹೊಂದಿಸಿ."
+   }
+  ],
+  "official_url": "https://www.digilocker.gov.in/",
+  "official_label": "DigiLocker ತೆರೆಯಿರಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.296Z",
+  "updated_at": "2026-12-27T17:43:16.456Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 25,
+ "fields": {
+  "article": 17,
+  "language": "kn",
+  "title": "ಆಧಾರ್ ಕಾರ್ಡ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದು ಹೇಗೆ?",
+  "slug": "aadhaar-pdf-download",
+  "summary": "myAadhaar ಪೋರ್ಟಲ್‌ನಿಂದ ಆಧಾರ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡುವ ವಿಧಾನ ಮತ್ತು OTP ಸುರಕ್ಷತಾ ಸೂಚನೆಗಳು — UIDAI ಮೂಲದೊಂದಿಗೆ.",
+  "meta_title": "ಆಧಾರ್ ಕಾರ್ಡ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "myAadhaar ಪೋರ್ಟಲ್‌ನಿಂದ ಆಧಾರ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡುವ ವಿಧಾನ ಮತ್ತು OTP ಸುರಕ್ಷತಾ ಸೂಚನೆಗಳು — UIDAI ಮೂಲದೊಂದಿಗೆ.",
+  "body": "<p>myAadhaar ಪೋರ್ಟಲ್‌ನಿಂದ ಆಧಾರ್ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡುವ ವಿಧಾನ ಮತ್ತು OTP ಸುರಕ್ಷತಾ ಸೂಚನೆಗಳು — UIDAI ಮೂಲದೊಂದಿಗೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://myaadhaar.uidai.gov.in/'>UIDAI</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>myAadhaar ಪೋರ್ಟಲ್‌ನಿಂದ ಡೌನ್‌ಲೋಡ್ ಆಗುವ PDF ಪಾಸ್‌ವರ್ಡ್-ರಕ್ಷಿತವಾಗಿರುತ್ತದೆ ಮತ್ತು ಮಾಸ್ಕ್ ಮಾಡಿದ ಆಯ್ಕೆಯೂ ಇರುತ್ತದೆ. OTP ಯನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಬೇಡಿ — UIDAI ಅಧಿಕಾರಿಗಳು OTP ಕೇಳುವುದಿಲ್ಲ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>OTP ಹಂಚಿಕೊಳ್ಳುವುದು</li><li>ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಆಧಾರ್ ವಿವರ ನಮೂದಿಸುವುದು</li><li>ಮಾಸ್ಕ್ ಆಯ್ಕೆಯನ್ನು ಅರಿಯದೆ ಸಂಪೂರ್ಣ ಆಧಾರ್ ಎಲ್ಲೆಡೆ ಕಳುಹಿಸುವುದು</li><li>ನಂಬರ್ ಬೇರೆಯವರಿಗೆ ನೀಡುವುದು</li><li>ಡೌನ್‌ಲೋಡ್ ಫೈಲ್ ಅನ್ನು ಸಾರ್ವಜನಿಕ ಸ್ಥಳದಲ್ಲಿ ಬಿಡುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಆಧಾರ್ ಕಾರ್ಡ್ PDF ಡೌನ್‌ಲೋಡ್, Aadhaar PDF download myAadhaar ಮತ್ತು ಆಧಾರ್ OTP ಡೌನ್‌ಲೋಡ್ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಉಪಯುಕ್ತ. OTP ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.</p>",
+  "steps": [
+   {
+    "heading": "myAadhaar ತೆರೆಯಿರಿ",
+    "text": "Download Aadhaar ಆಯ್ಕೆಮಾಡಿ."
+   },
+   {
+    "heading": "OTP ಪರಿಶೀಲನೆ",
+    "text": "ನೋಂದಾಯಿತ ಮೊಬೈಲ್‌ಗೆ ಬಂದ OTP ನಮೂದಿಸಿ."
+   },
+   {
+    "heading": "PDF ಡೌನ್‌ಲೋಡ್",
+    "text": "ಪಾಸ್‌ವರ್ಡ್-ರಕ್ಷಿತ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (ಪಾಸ್‌ವರ್ಡ್ ನಿಯಮ UIDAI ತಿಳಿಸುತ್ತದೆ)."
+   },
+   {
+    "heading": "myAadhaar ಲಾಗಿನ್ ಆಗಿ",
+    "text": "Download Aadhaar ಆಯ್ಕೆಮಾಡಿ"
+   },
+   {
+    "heading": "OTP ನಮೂದಿಸಿ",
+    "text": "ನೋಂದಾಯಿತ ಮೊಬೈಲ್‌ಗೆ ಬಂದ OTP ಬಳಸಿ"
+   },
+   {
+    "heading": "PDF ಉಳಿಸಿ ಸುರಕ್ಷಿತವಾಗಿ ಇಡಿ",
+    "text": "ಡೌನ್‌ಲೋಡ್ ಫೈಲ್ ಅನ್ನು ಸುರಕ್ಷಿತ ಸ್ಥಳದಲ್ಲಿ ಇರಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+   "ಆಧಾರ್ ಸಂಖ್ಯೆ / VID"
+  ],
+  "eligibility": [
+   {
+    "label": "ಆಧಾರ್ ಸಂಖ್ಯೆ",
+    "value": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಬೇಕಾದ ಆಧಾರ್/VID"
+   },
+   {
+    "label": "ಮೊಬೈಲ್ OTP",
+    "value": "ಆಧಾರ್‌ಗೆ ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
+   },
+   {
+    "label": "ಪಾಸ್‌ವರ್ಡ್",
+    "value": "PDF ಪಾಸ್‌ವರ್ಡ್ ನಿಯಮ UIDAI ತಿಳಿಸುತ್ತದೆ"
+   },
+   {
+    "label": "ಸುರಕ್ಷತೆ",
+    "value": "OTP ಯನ್ನು ಯಾರಿಗೂ ಹಂಚಬೇಡಿ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಮೊಬೈಲ್ ನೋಂದಾಯಿತವಾಗದಿದ್ದರೆ?",
+    "a": "OTP ಬರುವುದಿಲ್ಲ; ಆಧಾರ್ ಕೇಂದ್ರದಲ್ಲಿ ಮೊಬೈಲ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿಸಬೇಕು."
+   },
+   {
+    "q": "PDF ಪಾಸ್‌ವರ್ಡ್ ಏನು?",
+    "a": "UIDAI ಸೂಚನೆಯ ಪ್ರಕಾರ ಹೆಸರಿನ ಮೊದಲ ಅಕ್ಷರಗಳು ಮತ್ತು ಜನ್ಮ ವರ್ಷ ಸಾಮಾನ್ಯವಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ — ಪ್ರಸ್ತುತ ಸೂಚನೆಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಿ."
+   },
+   {
+    "q": "ಮಾಸ್ಕ್ ಮಾಡಿದ ಆಧಾರ್ ಸಾಕೇ?",
+    "a": "ಅನೇಕ ಸೇವೆಗಳಿಗೆ ಮಾಸ್ಕ್ ಪ್ರತಿಯನ್ನು ಬಳಸಬಹುದು. ಸ್ವೀಕರಿಸುವ ಸಂಸ್ಥೆಯ ನಿಯಮ ನೋಡಿ."
+   },
+   {
+    "q": "ಡೌನ್‌ಲೋಡ್ ವಿಫಲವಾದರೆ?",
+    "a": "OTP ಮರುಪ್ರಯತ್ನಿಸಿ; ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಸರಿಯಾಗಿದೆಯೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+   }
+  ],
+  "official_url": "https://myaadhaar.uidai.gov.in/",
+  "official_label": "myAadhaar ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.265Z",
+  "updated_at": "2026-12-27T17:43:16.449Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 24,
+ "fields": {
+  "article": 16,
+  "language": "kn",
+  "title": "Excel ಫೈಲ್ ಅನ್ನು PDF ಆಗಿ ಪರಿವರ್ತಿಸುವುದು ಹೇಗೆ?",
+  "slug": "excel-to-pdf",
+  "summary": "Excel ಶೀಟ್ ಅನ್ನು PDF ಆಗಿ ಉಳಿಸುವುದು: ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತು ಮೊಬೈಲ್ ವಿಧಾನಗಳು, ಪುಟ ಸೆಟ್ಟಿಂಗ್ ಮತ್ತು ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು.",
+  "meta_title": "Excel ಫೈಲ್ ಅನ್ನು PDF ಆಗಿ ಪರಿವರ್ತಿಸುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "Excel ಶೀಟ್ ಅನ್ನು PDF ಆಗಿ ಉಳಿಸುವುದು: ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತು ಮೊಬೈಲ್ ವಿಧಾನಗಳು, ಪುಟ ಸೆಟ್ಟಿಂಗ್ ಮತ್ತು ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು.",
+  "body": "<p>Excel ಶೀಟ್ ಅನ್ನು PDF ಆಗಿ ಉಳಿಸುವುದು: ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತು ಮೊಬೈಲ್ ವಿಧಾನಗಳು, ಪುಟ ಸೆಟ್ಟಿಂಗ್ ಮತ್ತು ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://www.digilocker.gov.in/'>DigiLocker (Govt of India)</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>Excel ಫೈಲ್ ಅನ್ನು PDF ಆಗಿ ಪರಿವರ್ತಿಸುವಾಗ ಕಾಲಮ್‌ಗಳು ಕತ್ತರಿಸುವುದು ಸಾಮಾನ್ಯ ಸಮಸ್ಯೆ. ಉಳಿಸುವ ಮೊದಲು Print Preview ನೋಡಿ ಪುಟದ ಹೊಂದಾಣಿಕೆ ಮಾಡಿದರೆ PDF ನಲ್ಲಿ ಎಲ್ಲಾ ಮಾಹಿತಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುತ್ತದೆ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಕಾಲಮ್ ಕಟ್ ಆಗಿರುವ PDF ಕಳುಹಿಸುವುದು</li><li>ತಪ್ಪು ಶೀಟ್ ಅನ್ನು PDF ಮಾಡುವುದು</li><li>ಗುಪ್ತ ಸಾಲು/ಕಾಲಮ್ PDFನಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುವುದು</li><li>ಬಹಳ ದೊಡ್ಡ ಫೈಲ್ ಗಾತ್ರ ಮಿತಿ ಮೀರುವುದು</li><li>ಉಳಿಸಿದ ನಂತರ ಪರಿಶೀಲಿಸದಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>Excel ಅನ್ನು PDF ಆಗಿ ಪರಿವರ್ತಿಸುವುದು, Excel to PDF converter ಮತ್ತು Excel sheet PDF ಮಾಡುವುದು ಹೇಗೆ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಇದು ಉತ್ತರಿಸುತ್ತದೆ. ಉಳಿಸುವ ಮೊದಲು Print Preview ನೋಡಿದರೆ ಕಾಲಮ್ ಕಟ್ ಆಗುವುದನ್ನು ತಪ್ಪಿಸಬಹುದು.</p>",
+  "steps": [
+   {
+    "heading": "ಪ್ರಿಂಟ್ ಪ್ರಿವ್ಯೂ ನೋಡಿ",
+    "text": "Page Setup ನಲ್ಲಿ ಪುಟ ಗಾತ್ರ/ಆರಿಜಿನೇಷನ್ ಸರಿಪಡಿಸಿ."
+   },
+   {
+    "heading": "PDF ಆಗಿ ಉಳಿಸಿ",
+    "text": "Save As → PDF ಆಯ್ಕೆಮಾಡಿ."
+   },
+   {
+    "heading": "ಪರಿಶೀಲಿಸಿ",
+    "text": "PDF ತೆರೆದು ಎಲ್ಲಾ ಕಾಲಮ್‌ಗಳು ಕಾಣುತ್ತವೆಯೇ ನೋಡಿ."
+   },
+   {
+    "heading": "Print Preview ನೋಡಿ",
+    "text": "ಕತ್ತರಿಸುವ ಕಾಲಮ್‌ಗಳಿದ್ದರೆ ಸರಿಪಡಿಸಿ"
+   },
+   {
+    "heading": "Fit to Page ಬಳಸಿ",
+    "text": "ಅಗತ್ಯವಿದ್ದರೆ ಹೊಂದಿಸಿ ಚಿಕ್ಕದಾಗಿ ಮುದ್ರಿಸಿ"
+   },
+   {
+    "heading": "PDF ಉಳಿಸಿ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಉಳಿಸಿದ ಫೈಲ್ ತೆರೆದು ನೋಡಿ"
+   }
+  ],
+  "documents": [
+   "—"
+  ],
+  "eligibility": [
+   {
+    "label": "ಮೂಲ ಫೈಲ್",
+    "value": "ಸರಿಯಾದ Excel ವರ್ಕ್‌ಶೀಟ್"
+   },
+   {
+    "label": "ಪುಟ ಸೆಟ್ಟಿಂಗ್",
+    "value": "Page Setup ನಲ್ಲಿ ಗಾತ್ರ/ಆರಿಜಿನೇಷನ್"
+   },
+   {
+    "label": "ಪ್ರಿಂಟ್ ಏರಿಯಾ",
+    "value": "ಬೇಕಾದ ಕಾಲಮ್‌ಗಳು ಮಾತ್ರ ಸೇರುವಂತೆ ಹೊಂದಿಸಿ"
+   },
+   {
+    "label": "ಪರಿಶೀಲನೆ",
+    "value": "PDF ತೆರೆದು ಎಲ್ಲಾ ಕಾಣುತ್ತದೆಯೇ ನೋಡಿ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಕಾಲಮ್ ಕಟ್ ಆಗುತ್ತದೆ, ಏನು ಮಾಡುವುದು?",
+    "a": "Landscape ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ Fit to Page ಬಳಸಿ."
+   },
+   {
+    "q": "ಒಂದು ಶೀಟ್ ಮಾತ್ರ PDF ಆಗಬೇಕಾದರೆ?",
+    "a": "Save As PDF ಸಮಯದಲ್ಲಿ Active Sheet ಆಯ್ಕೆ ಬಳಸಿ."
+   },
+   {
+    "q": "PDF ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡುವುದು ಹೇಗೆ?",
+    "a": "ಅನಗತ್ಯ ಫಾರ್ಮ್ಯಾಟಿಂಗ್ ತೆಗೆದುಹಾಕಿ, ಚಿತ್ರಗಳಿದ್ದರೆ ಕುಗ್ಗಿಸಿ."
+   },
+   {
+    "q": "ಮೊಬೈಲ್‌ನಲ್ಲಿ Excel ಅನ್ನು PDF ಮಾಡಬಹುದೇ?",
+    "a": "ಮೊಬೈಲ್ ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲಿ Share/Export ಆಯ್ಕೆ ಮೂಲಕ ಸಾಧ್ಯ. ಉಳಿಸಿದ ನಂತರ ಫೈಲ್ ಪರಿಶೀಲಿಸಿ."
+   }
+  ],
+  "official_url": "https://www.digilocker.gov.in/",
+  "official_label": "DigiLocker",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.230Z",
+  "updated_at": "2026-12-27T17:43:16.444Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 23,
+ "fields": {
+  "article": 15,
+  "language": "kn",
+  "title": "ಮೊಬೈಲ್‌ನಲ್ಲಿ PDF ಫೈಲ್ ಸೈಜ್ ಕಡಿಮೆ ಮಾಡುವುದು ಹೇಗೆ?",
+  "slug": "compress-pdf-mobile",
+  "summary": "ಆನ್‌ಲೈನ್ ಅರ್ಜಿಗಳಿಗಾಗಿ PDF ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡುವ ಸುರಕ್ಷಿತ ವಿಧಾನಗಳು — ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಅಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಅಪಾಯದೊಂದಿಗೆ.",
+  "meta_title": "ಮೊಬೈಲ್‌ನಲ್ಲಿ PDF ಫೈಲ್ ಸೈಜ್ ಕಡಿಮೆ ಮಾಡುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "ಆನ್‌ಲೈನ್ ಅರ್ಜಿಗಳಿಗಾಗಿ PDF ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡುವ ಸುರಕ್ಷಿತ ವಿಧಾನಗಳು — ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಅಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಅಪಾಯದೊಂದಿಗೆ.",
+  "body": "<p>ಆನ್‌ಲೈನ್ ಅರ್ಜಿಗಳಿಗಾಗಿ PDF ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡುವ ಸುರಕ್ಷಿತ ವಿಧಾನಗಳು — ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಅಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಅಪಾಯದೊಂದಿಗೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://www.digilocker.gov.in/'>DigiLocker (Govt of India)</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಅರ್ಜಿ ಪೋರ್ಟಲ್‌ಗಳು ದಾಖಲೆಗಳ ಗಾತ್ರಕ್ಕೆ ಮಿತಿ ವಿಧಿಸುತ್ತವೆ. ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡುವಾಗ ಗುಣಮಟ್ಟ ಮತ್ತು ಓದುವಿಕೆ ಉಳಿಸಿಕೊಳ್ಳುವುದು ಅಗತ್ಯ. ಸೂಕ್ಷ್ಮ ದಾಖಲೆಗಳನ್ನು (ಆಧಾರ್, ಅಂಕಪಟ್ಟಿ) ಅಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು ಸುರಕ್ಷತಾ ಅಪಾಯ — ಸಾಧ್ಯವಾದರೆ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿಯೇ ಕುಗ್ಗಿಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಅಪರಿಚಿತ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಗೆ ಸೂಕ್ಷ್ಮ ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು</li><li>ಗುಣಮಟ್ಟ ಅತಿಯಾಗಿ ಕಡಿಮೆ ಮಾಡಿ ಓದಲಾಗದಂತೆ ಮಾಡುವುದು</li><li>ಪೋರ್ಟಲ್‌ನ ಗಾತ್ರ ಮಿತಿಯನ್ನು ಪರಿಶೀಲಿಸದಿರುವುದು</li><li>ತಪ್ಪು ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು</li><li>ಅಪ್‌ಲೋಡ್ ನಂತರ PDF ಪರಿಶೀಲಿಸದಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>PDF ಸೈಜ್ ಕಡಿಮೆ ಮಾಡುವುದು, PDF compress online mobile, PDF ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡುವ ಆ್ಯಪ್ ಮತ್ತು document size reduce ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಮಾರ್ಗದರ್ಶಿ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಸೂಕ್ಷ್ಮ ದಾಖಲೆಗಳನ್ನು ಅಪರಿಚಿತ ಸೈಟ್‌ಗೆ ಕಳುಹಿಸುವ ಅಪಾಯವನ್ನು ಗಮನಿಸಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಮೂಲ ಫೈಲ್ ಸಿದ್ಧಮಾಡಿ",
+    "text": "ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ PDF ಸ್ಪಷ್ಟವಾಗಿದೆಯೇ ನೋಡಿ."
+   },
+   {
+    "heading": "ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡಿ",
+    "text": "ನಂಬಿಕಸ್ಥ ಸಾಧನ/ಆ್ಯಪ್‌ನಲ್ಲಿ ಕ್ವಾಲಿಟಿ ಬ್ಯಾಲೆನ್ಸ್ ಮಾಡಿ ಕುಗ್ಗಿಸಿ; ಸೂಕ್ಷ್ಮ ದಾಖಲೆಗಳನ್ನು ಅಪರಿಚಿತ ಸೈಟ್‌ಗೆ ಕಳಿಸಬೇಡಿ."
+   },
+   {
+    "heading": "ತೆರೆದು ಪರಿಶೀಲಿಸಿ",
+    "text": "ಕುಗ್ಗಿದ PDF ಓದಲು ಸಾಧ್ಯವಿದೆಯೇ ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "heading": "DigiLocker ಬಳಸಿ",
+    "text": "ಮೂಲ ದಾಖಲೆಯನ್ನು DigiLocker‌ನಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಇಡಬಹುದು."
+   },
+   {
+    "heading": "ಕುಗ್ಗುವ ಮೊದಲು ಪ್ರತಿಯಿಟ್ಟುಕೊಳ್ಳಿ",
+    "text": "ಮೂಲ ಫೈಲ್‌ನ ಬ್ಯಾಕಪ್ ಇರಿಸಿ"
+   },
+   {
+    "heading": "ಕುಗ್ಗಿಸಿದ ನಂತರ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಪ್ರತಿ ಪುಟವನ್ನೂ ತೆರೆದು ಓದಿ ನೋಡಿ"
+   }
+  ],
+  "documents": [
+   "—"
+  ],
+  "eligibility": [
+   {
+    "label": "ಮೂಲ ಫೈಲ್",
+    "value": "ಸ್ಪಷ್ಟ ಸ್ಕ್ಯಾನ್/ಮೂಲ PDF"
+   },
+   {
+    "label": "ಗಾತ್ರ ಮಿತಿ",
+    "value": "ಅರ್ಜಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ ಗರಿಷ್ಠ ಗಾತ್ರ ಸೂಚನೆ"
+   },
+   {
+    "label": "ಸುರಕ್ಷತೆ",
+    "value": "ಸೂಕ್ಷ್ಮ ದಾಖಲೆಗಳಿಗೆ ಅಪರಿಚಿತ ಸೈಟ್ ಬಳಸಬೇಡಿ"
+   },
+   {
+    "label": "ಗುಣಮಟ್ಟ",
+    "value": "ಕುಗ್ಗಿದ ನಂತರವೂ ಓದಲು ಸಾಧ್ಯವಾಗಬೇಕು"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಗಾತ್ರ ಮಿತಿ ಎಷ್ಟು?",
+    "a": "ಅರ್ಜಿ ಪೋರ್ಟಲ್‌ನ ಸೂಚನೆ ನೋಡಿ (ಪ್ರತಿ ಪೋರ್ಟಲ್‌ಗೆ ಬೇರೆ)."
+   },
+   {
+    "q": "PDF ಗಾತ್ರ ಮಿತಿ ಎಷ್ಟು?",
+    "a": "ಪ್ರತಿ ಪೋರ್ಟಲ್/ಸೇವೆಗೆ ಬೇರೆ ಬೇರೆ ಇರುತ್ತದೆ. ಅರ್ಜಿ ಪುಟದಲ್ಲಿನ ಸೂಚನೆಯನ್ನು ನೋಡಿ."
+   },
+   {
+    "q": "ಆನ್‌ಲೈನ್ ಟೂಲ್ ಬಳಸುವುದು ಸುರಕ್ಷಿತವೇ?",
+    "a": "ಸೂಕ್ಷ್ಮ ದಾಖಲೆಗಳಿಗೆ (ಆಧಾರ್, ಮಾರ್ಕ್ಸ್ ಕಾರ್ಡ್) ಅಪರಿಚಿತ ಸೈಟ್ ಸೂಕ್ತವಲ್ಲ. ಸಾಧನದಲ್ಲಿಯೇ ಕುಗ್ಗಿಸುವುದೇ ಸುರಕ್ಷಿತ."
+   },
+   {
+    "q": "ಕುಗ್ಗಿಸಿದ PDF ತಿರಸ್ಕೃತವಾದರೆ?",
+    "a": "ಗುಣಮಟ್ಟ ಹೆಚ್ಚಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ; ಪೋರ್ಟಲ್‌ನ ಫಾರ್ಮ್ಯಾಟ್ ಸೂಚನೆ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "q": "ಮೊಬೈಲ್‌ನಲ್ಲಿ ಸ್ಕ್ಯಾನ್ ಹೇಗೆ ಮಾಡುವುದು?",
+    "a": "ಸ್ಪಷ್ಟ ಬೆಳಕಿನಲ್ಲಿ, ನೇರ ಕೋನದಿಂದ ಫೋಟೋ ತೆಗೆದು PDF ಆಗಿ ಉಳಿಸಿ ಪರಿಶೀಲಿಸಿ."
+   }
+  ],
+  "official_url": "https://www.digilocker.gov.in/",
+  "official_label": "DigiLocker",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.200Z",
+  "updated_at": "2026-12-27T17:43:16.438Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 22,
+ "fields": {
+  "article": 14,
+  "language": "kn",
+  "title": "KEA CET ಕೌನ್ಸೆಲಿಂಗ್ ಪ್ರಕ್ರಿಯೆ",
+  "slug": "kea-cet-counselling",
+  "summary": "KCET ನಂತರ KEA ಕೌನ್ಸೆಲಿಂಗ್: ಆಯ್ಕೆ ಭರ್ತಿ, ಸೀಟ್ ಹಂಚಿಕೆ ಹಂತಗಳು ಮತ್ತು ಅಧಿಕೃತ ವೇಳಾಪಟ್ಟಿ ಪಡೆಯುವ ವಿಧಾನ.",
+  "meta_title": "KEA CET ಕೌನ್ಸೆಲಿಂಗ್ ಪ್ರಕ್ರಿಯೆ | kannada.life",
+  "meta_description": "KCET ನಂತರ KEA ಕೌನ್ಸೆಲಿಂಗ್: ಆಯ್ಕೆ ಭರ್ತಿ, ಸೀಟ್ ಹಂಚಿಕೆ ಹಂತಗಳು ಮತ್ತು ಅಧಿಕೃತ ವೇಳಾಪಟ್ಟಿ ಪಡೆಯುವ ವಿಧಾನ.",
+  "body": "<p>KCET ನಂತರ KEA ಕೌನ್ಸೆಲಿಂಗ್: ಆಯ್ಕೆ ಭರ್ತಿ, ಸೀಟ್ ಹಂಚಿಕೆ ಹಂತಗಳು ಮತ್ತು ಅಧಿಕೃತ ವೇಳಾಪಟ್ಟಿ ಪಡೆಯುವ ವಿಧಾನ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://cetonline.karnataka.gov.in/'>KEA Karnataka</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>KCET ನಂತರ ಕೌನ್ಸೆಲಿಂಗ್‌ನಲ್ಲಿ ನಿಮಗೆ ಸಿಗುವ ಕಾಲೇಜು ನಿಮ್ಮ ಆಯ್ಕೆಗಳ ಕ್ರಮ ಮತ್ತು ಅಂಕಗಳ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುತ್ತದೆ. ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಹಂತಗಳು ಪ್ರತಿ ವರ್ಷ KEA ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಬರುತ್ತವೆ — ಹೊಂದಿಕೊಳ್ಳುವ ದಿನಾಂಕಗಳನ್ನು ಮೊದಲೇ ಗುರುತು ಮಾಡಿಕೊಳ್ಳಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ವೇಳಾಪಟ್ಟಿಯ ದಿನಾಂಕಗಳನ್ನು ತಪ್ಪಿಸಿಕೊಳ್ಳುವುದು</li><li>ದಾಖಲೆ ಪರಿಶೀಲನೆಗೆ ಸಕಾಲದಲ್ಲಿ ಹಾಜರಾಗದಿರುವುದು</li><li>ಆಯ್ಕೆ ಕ್ರಮವನ್ನು ಯೋಚಿಸದೆ ಭರ್ತಿ ಮಾಡುವುದು</li><li>ಹಂಚಿಕೆ ನಂತರ ಶುಲ್ಕ ಕಟ್ಟಲು ತಡ ಮಾಡುವುದು</li><li>ಅಧಿಕೃತವಲ್ಲದ ಮಾಹಿತಿಯನ್ನು ನಂಬುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>KCET ಕೌನ್ಸೆಲಿಂಗ್, KEA CET counselling dates, CET ಆಯ್ಕೆ ಭರ್ತಿ ಮತ್ತು ಸೀಟ್ ಹಂಚಿಕೆ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಉಪಯುಕ್ತ. ವೇಳಾಪಟ್ಟಿ ಪ್ರತಿ ವರ್ಷ ಬದಲಾಗುವುದರಿಂದ KEA ಅಧಿಸೂಚನೆಯನ್ನೇ ನೋಡಿ.</p>",
+  "steps": [
+   {
+    "heading": "ವೇಳಾಪಟ್ಟಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "text": "KEA CET ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕೌನ್ಸೆಲಿಂಗ್ ವೇಳಾಪಟ್ಟಿ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "heading": "ಶುಲ್ಕ/ದಾಖಲೆ ಪರಿಶೀಲನೆ",
+    "text": "ಸೂಚನೆಯ ಪ್ರಕಾರ ಶುಲ್ಕ ಪಾವತಿಸಿ ದಾಖಲೆ ಸಿದ್ಧಮಾಡಿ."
+   },
+   {
+    "heading": "ಆಯ್ಕೆ ಭರ್ತಿ ಮಾಡಿ",
+    "text": "ನಿಮ್ಮ ಆದ್ಯತೆಯ ಕಾಲೇಜು/ಕೋರ್ಸ್‌ಗಳನ್ನು ಕ್ರಮವಾಗಿ ಭರ್ತಿಮಾಡಿ."
+   },
+   {
+    "heading": "ಸೀಟ್ ಹಂಚಿಕೆ ನೋಡಿ",
+    "text": "ಫಲಿತಾಂಶ ನಂತರ ಚallan/ದೃಢೀಕರಣ ಹಂತ ಪೂರ್ತಿಗೊಳಿಸಿ."
+   },
+   {
+    "heading": "ವೇಳಾಪಟ್ಟಿಯನ್ನು ಮೊದಲು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "text": "ಪ್ರತಿ ಹಂತದ ದಿನಾಂಕಗಳನ್ನು ಗುರುತು ಮಾಡಿಕೊಳ್ಳಿ"
+   },
+   {
+    "heading": "ಆಯ್ಕೆಗಳನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಕ್ರಮಗೊಳಿಸಿ",
+    "text": "ನಿಮ್ಮ ನಿಜವಾದ ಆದ್ಯತೆಯ ಕ್ರಮದಲ್ಲಿ ಆಯ್ಕೆಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ"
+   },
+   {
+    "heading": "ಸೀಟ್ ಹಂಚಿಕೆ ನಂತರ ಶುಲ್ಕ/ದೃಢೀಕರಣ",
+    "text": "ಹಂಚಿಕೆಯಾದ ಕಾಲೇಜಿನಲ್ಲಿ ಸೂಚನೆಯ ಪ್ರಕಾರ ಶುಲ್ಕ ಕಟ್ಟಿ ದೃಢೀಕರಿಸಿ"
+   }
+  ],
+  "documents": [
+   "KCET ಅರ್ಜಿ ಸಂಖ್ಯೆ",
+   "ಅಂಕಪಟ್ಟಿಗಳು",
+   "ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (ಅಗತ್ಯವಿದ್ದರೆ)"
+  ],
+  "eligibility": [
+   {
+    "label": "KCET ಅರ್ಹತೆ",
+    "value": "KCET ಪರೀಕ್ಷೆಯಲ್ಲಿ ಅರ್ಹತೆ ಪಡೆದ ಅಭ್ಯರ್ಥಿಗಳು"
+   },
+   {
+    "label": "ದಾಖಲೆ ಪರಿಶೀಲನೆ",
+    "value": "ಮೂಲ ದಾಖಲೆಗಳ ಪರಿಶೀಲನೆ ಹಂತ"
+   },
+   {
+    "label": "ಶುಲ್ಕ",
+    "value": "ಕೌನ್ಸೆಲಿಂಗ್/ಪ್ರವೇಶ ಶುಲ್ಕ — ಅಧಿಸೂಚನೆಯಲ್ಲಿ"
+   },
+   {
+    "label": "ಆಯ್ಕೆ ವಿಧಾನ",
+    "value": "ಆನ್‌ಲೈನ್ ಆಯ್ಕೆ ಭರ್ತಿ (Choice Filling)"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ವೇಳಾಪಟ್ಟಿ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?",
+    "a": "KEA ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ಮಾತ್ರ ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲ."
+   },
+   {
+    "q": "ಕೌನ್ಸೆಲಿಂಗ್ ವೇಳಾಪಟ್ಟಿ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?",
+    "a": "KEA ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ (cetonline/print) ಮಾತ್ರ ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲ. ಅಲ್ಲಿಯೇ ವೇಳಾಪಟ್ಟಿ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ."
+   },
+   {
+    "q": "ಆಯ್ಕೆ ಭರ್ತಿ ನಂತರ ಬದಲಾಯಿಸಬಹುದೇ?",
+    "a": "ಅವಕಾಶ ನೀಡಿದ ಹಂತಗಳಲ್ಲಿ ಮಾತ್ರ ಬದಲಾವಣೆ ಸಾಧ್ಯ. ಸೂಚನೆಗಳನ್ನು ಗಮನಿಸಿ."
+   },
+   {
+    "q": "ಸೀಟ್ ಸಿಕ್ಕರೆ ಏನು ಮಾಡಬೇಕು?",
+    "a": "ನಿಗದಿತ ಅವಧಿಯೊಳಗೆ ಶುಲ್ಕ ಪಾವತಿಸಿ ಕಾಲೇಜಿನಲ್ಲಿ ದಾಖಲೆಗಳೊಂದಿಗೆ ವರದಿ ಮಾಡಿ."
+   },
+   {
+    "q": "ಸೀಟ್ ಸಿಗದಿದ್ದರೆ?",
+    "a": "ಮುಂದಿನ ಹಂತಗಳ (second round) ಸೂಚನೆಗಳನ್ನು KEA ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ನೋಡಿ."
+   }
+  ],
+  "official_url": "https://cetonline.karnataka.gov.in/",
+  "official_label": "KEA CET ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.170Z",
+  "updated_at": "2026-12-27T17:43:16.430Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 21,
+ "fields": {
+  "article": 13,
+  "language": "kn",
+  "title": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿ ರಿನ್ಯೂ ಮಾಡುವುದು ಹೇಗೆ?",
+  "slug": "scholarship-renewal",
+  "summary": "SSP/NSP ವಿದ್ಯಾರ್ಥಿವೇತನವನ್ನು ನವೀಕರಿಸುವ (renewal) ಪ್ರಕ್ರಿಯೆ, ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು ಮತ್ತು ತಿದ್ದುಪಡಿ ವಿಧಾನ.",
+  "meta_title": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿ ರಿನ್ಯೂ ಮಾಡುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "SSP/NSP ವಿದ್ಯಾರ್ಥಿವೇತನವನ್ನು ನವೀಕರಿಸುವ (renewal) ಪ್ರಕ್ರಿಯೆ, ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು ಮತ್ತು ತಿದ್ದುಪಡಿ ವಿಧಾನ.",
+  "body": "<p>SSP/NSP ವಿದ್ಯಾರ್ಥಿವೇತನವನ್ನು ನವೀಕರಿಸುವ (renewal) ಪ್ರಕ್ರಿಯೆ, ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು ಮತ್ತು ತಿದ್ದುಪಡಿ ವಿಧಾನ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://ssp.postmatric.karnataka.gov.in/'>SSP Karnataka</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ವಿದ್ಯಾರ್ಥಿವೇತನ ನವೀಕರಣದಲ್ಲಿ ಹಿಂದಿನ ವರ್ಷದ ಫಲಿತಾಂಶ ಮತ್ತು ಪ್ರಸ್ತುತ ವರ್ಷದ ದಾಖಲೆಗಳು ಬೇಕಾಗುತ್ತವೆ. ತಿದ್ದುಪಡಿ ಸಂದೇಶ ಬಂದರೆ ಸೂಚಿಸಿದ ಅವಧಿಯೊಳಗೆ ತಿದ್ದುಪಡಿ ಮಾಡದಿದ್ದರೆ ನವೀಕರಣ ನಿಲ್ಲಬಹುದು. ಪೋರ್ಟಲ್‌ನ ಸಂದೇಶಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಪರಿಶೀಲಿಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಹೊಸ ಅಂಕಪಟ್ಟಿ ಅಪ್‌ಲೋಡ್ ಮಾಡದಿರುವುದು</li><li>ಕಾಲೇಜು ದೃಢೀಕರಣ ಬಾಕಿ</li><li>ತಿದ್ದುಪಡಿ ಅವಧಿ ಮಿಸ್ ಮಾಡಿಕೊಳ್ಳುವುದು</li><li>ಬ್ಯಾಂಕ್ ವಿವರ ಬದಲಾದರೂ ನವೀಕರಿಸದಿರುವುದು</li><li>ಕೊನೆಯ ದಿನಾಂಕದ ನಂತರ ಸಲ್ಲಿಸುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ವಿದ್ಯಾರ್ಥಿವೇತನ ರಿನ್ಯೂ, scholarship renewal SSP, SSP correction ಮತ್ತು NSP renewal ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಇದು ಉತ್ತರಿಸುತ್ತದೆ. ತಿದ್ದುಪಡಿ ಸಂದೇಶ ಬಂದರೆ ಅವಧಿಯೊಳಗೆ ದಾಖಲೆ ಸಲ್ಲಿಸುವುದು ಅತಿ ಮುಖ್ಯ.</p>",
+  "steps": [
+   {
+    "heading": "ಹಳೆಯ ಅರ್ಜಿ ವಿವರ ತೆರೆಯಿರಿ",
+    "text": "ಲಾಗಿನ್ ಆಗಿ ನಿಮ್ಮ ಅರ್ಜಿಯನ್ನು ವೀಕ್ಷಿಸಿ."
+   },
+   {
+    "heading": "ಪ್ರಸ್ತುತ ವರ್ಷದ ವಿವರ ಭರ್ತಿಮಾಡಿ",
+    "text": "ಹೊಸ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಅಗತ್ಯ ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+   },
+   {
+    "heading": "ಸಲ್ಲಿಸಿ",
+    "text": "ಕಾಲೇಜು ಮಟ್ಟದ ಪರಿಶೀಲನೆಗೆ ವಿತರಿಸುವುದನ್ನು ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "heading": "ಹಿಂದಿನ ಅರ್ಜಿ ವಿವರಗಳನ್ನು ತೆರೆಯಿರಿ",
+    "text": "ಲಾಗಿನ್ ಆಗಿ ಹಿಂದಿನ ವರ್ಷದ ಅರ್ಜಿಯನ್ನು ವೀಕ್ಷಿಸಿ"
+   },
+   {
+    "heading": "ಹೊಸ ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "text": "ಪ್ರಸ್ತುತ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ ಸೇರಿಸಿ"
+   },
+   {
+    "heading": "ಕಾಲೇಜು ದೃಢೀಕರಣ ಖಚಿತಪಡಿಸಿ",
+    "text": "ನವೀಕರಣ ಕೂಡ ಕಾಲೇಜು ಅನುಮೋದನೆಗೆ ಹೋಗುವುದನ್ನು ಖಚಿತಪಡಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ",
+   "ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+  ],
+  "eligibility": [
+   {
+    "label": "ಹಿಂದಿನ ವರ್ಷದ ಯಶಸ್ಸು",
+    "value": "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ — ಕನಿಷ್ಠ ಅಂಕ ಮಾನದಂಡ"
+   },
+   {
+    "label": "ಪ್ರಸ್ತುತ ವ್ಯಾಸಂಗ",
+    "value": "ಪ್ರಸ್ತುತ ವರ್ಷದ ಕಾಲೇಜು ವ್ಯಾಸಂಗ ದೃಢೀಕರಣ"
+   },
+   {
+    "label": "ದಾಖಲೆಗಳು",
+    "value": "ಹೊಸ ಅಂಕಪಟ್ಟಿ, ಜಾತಿ/ಆದಾಯ (ಅಗತ್ಯವಿದ್ದರೆ)"
+   },
+   {
+    "label": "ಬ್ಯಾಂಕ್ ವಿವರ",
+    "value": "ಹಿಂದಿನ ವಿವರಗಳು ಬದಲಾಗದಿದ್ದರೆ ಅದನ್ನೇ ಪರಿಶೀಲಿಸಿ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "Correction ಆಗಬೇಕಾದರೆ?",
+    "a": "ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತಿದ್ದುಪಡಿ ಸಂದೇಶ ಬಂದಾಗ ಸೂಚಿಸಿದ ಅವಧಿಯೊಳಗೆ ತಿದ್ದುಪಡಿ ಮಾಡಿ."
+   },
+   {
+    "q": "ನವೀಕರಣಕ್ಕೆ ಪ್ರತ್ಯೇಕ ಅರ್ಜಿ ಬೇಕೇ?",
+    "a": "SSP ಪೋರ್ಟಲ್‌ನ ನವೀಕರಣ (renewal) ಪ್ರಕ್ರಿಯೆಯ ಸೂಚನೆ ಅನುಸರಿಸಿ. ಹಿಂದಿನ ಅರ್ಜಿ ವಿವರಗಳನ್ನೇ ಬಳಸಲಾಗುತ್ತದೆ."
+   },
+   {
+    "q": "ತಿದ್ದುಪಡಿ ಸಂದೇಶ ಬಂದರೆ?",
+    "a": "ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸೂಚಿಸಿದ ದಾಖಲೆಯನ್ನು ಅವಧಿಯೊಳಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+   },
+   {
+    "q": "ನವೀಕರಣ ತಿರಸ್ಕೃತವಾದರೆ?",
+    "a": "ಕಾರಣವನ್ನು ಓದಿ, ಅಗತ್ಯವಿದ್ದರೆ ಕಾಲೇಜು/ಜಿಲ್ಲಾ ಕಚೇರಿಯಲ್ಲಿ ವಿಚಾರಿಸಿ."
+   },
+   {
+    "q": "ಕೊನೆಯ ದಿನಾಂಕ ಎಲ್ಲಿ ಕಾಣುತ್ತದೆ?",
+    "a": "SSP ಪೋರ್ಟಲ್ ಅಧಿಸೂಚನೆಯಲ್ಲಿ. alert ಗಾಗಿ kannada.life ಚಂದಾ ಪಡೆಯಿರಿ."
+   }
+  ],
+  "official_url": "https://ssp.postmatric.karnataka.gov.in/",
+  "official_label": "SSP ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.140Z",
+  "updated_at": "2026-12-27T17:43:16.423Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 18,
+ "fields": {
+  "article": 12,
+  "language": "kn",
+  "title": "SSP ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ",
+  "slug": "ssp-scholarship-apply",
+  "summary": "ಕರ್ನಾಟಕ SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಹೊಸ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ, ದಾಖಲೆಗಳು ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಖಚಿತಪಡಿಸುವ ವಿಧಾನ.",
+  "meta_title": "SSP ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ | kannada.life",
+  "meta_description": "ಕರ್ನಾಟಕ SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಹೊಸ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ, ದಾಖಲೆಗಳು ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಖಚಿತಪಡಿಸುವ ವಿಧಾನ.",
+  "body": "<p>ಕರ್ನಾಟಕ SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಹೊಸ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ, ದಾಖಲೆಗಳು ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಖಚಿತಪಡಿಸುವ ವಿಧಾನ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://ssp.postmatric.karnataka.gov.in/'>SSP Karnataka</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>SSP ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಕಾಲೇಜಿನಿಂದ ದೃಢೀಕರಣ (college approval) ಹಂತ ಮುಖ್ಯ. ವಿದ್ಯಾರ್ಥಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ನಂತರ ಕಾಲೇಜು ಪರಿಶೀಲನೆ ಮಾಡದಿದ್ದರೆ ಅರ್ಜಿ ಮುಂದಕ್ಕೆ ಹೋಗುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಸಲ್ಲಿಸಿದ ನಂತರ ಕಾಲೇಜಿನಲ್ಲೂ ಸ್ಥಿತಿಯನ್ನು ಖಚಿತಪಡಿಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>RD ಸಂಖ್ಯೆ ತಪ್ಪಾಗಿ ನಮೂದಿಸುವುದು</li><li>ಕಾಲೇಜು ದೃಢೀಕರಣ ಬಾಕಿ ಉಳಿಯುವುದು</li><li>ಬ್ಯಾಂಕ್ ವಿವರ ತಪ್ಪಾಗಿರುವುದು</li><li>ಕೊನೆಯ ದಿನಾಂಕ ಮಿಸ್ ಮಾಡಿಕೊಳ್ಳುವುದು</li><li>ತಿದ್ದುಪಡಿ ಸಂದೇಶವನ್ನು ಗಮನಿಸದಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>SSP ವಿದ್ಯಾರ್ಥಿವೇತನ, SSP scholarship apply online, SSP renewal ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನ ಕೊನೆಯ ದಿನಾಂಕ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಮಾರ್ಗದರ್ಶಿ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಕಾಲೇಜು ದೃಢೀಕರಣ ಹಂತವನ್ನು ಮರೆಯಬೇಡಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ",
+    "text": "SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಯೋಜನೆವಾರು ಮಾನದಂಡ ಓದಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳು ಸಿದ್ಧಮಾಡಿ",
+    "text": "RD ಸಂಖ್ಯೆ ಸೇರಿದಂತೆ ಅಗತ್ಯ ಚೀಟಿ/ಪ್ರಮಾಣಪತ್ರಗಳನ್ನು ತಯಾರಿಸಿ."
+   },
+   {
+    "heading": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+    "text": "SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಫಾರ್ಮ್ ಭರ್ತಿಮಾಡಿ ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "heading": "ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+    "text": "ಅರ್ಜಿ ಸ್ಥಿತಿ ಮತ್ತು ತಿದ್ದುಪಡಿ ಸಂದೇಶಗಳನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಿ."
+   },
+   {
+    "heading": "ಕಾಲೇಜು ದೃಢೀಕರಣವನ್ನು ಖಚಿತಪಡಿಸಿ",
+    "text": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ನಂತರ ಕಾಲೇಜು ಮಟ್ಟದ ಅನುಮೋದನೆ ಆಗಿದೆಯೇ ನೋಡಿ"
+   },
+   {
+    "heading": "ಬ್ಯಾಂಕ್ ವಿವರ ಸರಿಯಾಗಿರಲಿ",
+    "text": "ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರಿನಲ್ಲಿರುವ ಖಾತೆ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+   },
+   {
+    "heading": "ತಿದ್ದುಪಡಿ ಸಂದೇಶಗಳನ್ನು ನೋಡಿ",
+    "text": "ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಬರುವ ಸೂಚನೆಗಳಿಗೆ ಅವಧಿಯೊಳಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ಆಧಾರ್ ಕಾರ್ಡ್",
+   "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+   "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ",
+   "ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ"
+  ],
+  "eligibility": [
+   {
+    "label": "ವಿದ್ಯಾರ್ಥಿ ಸ್ಥಿತಿ",
+    "value": "ಮಾನ್ಯತೆ ಪಡೆದ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಯಲ್ಲಿ ವ್ಯಾಸಂಗ"
+   },
+   {
+    "label": "ಜಾತಿ/ಆದಾಯ",
+    "value": "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು (ಯೋಜನೆವಾರು)"
+   },
+   {
+    "label": "ಹಿಂದಿನ ಅಂಕಗಳು",
+    "value": "ಕಳೆದ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ — ಕನಿಷ್ಠ ಅಂಕ ಮಾನದಂಡ ಯೋಜನೆವಾರು"
+   },
+   {
+    "label": "RD ಸಂಖ್ಯೆ",
+    "value": "ಅಗತ್ಯವಿದ್ದರೆ RD/ಪ್ರಮಾಣಪತ್ರ ಸಂಖ್ಯೆ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಕೊನೆಯ ದಿನಾಂಕ ಎಲ್ಲಿದೆ?",
+    "a": "SSP ಪೋರ್ಟಲ್‌ನ ಅಧಿಸೂಚನೆ ವಿಭಾಗದಲ್ಲೇ ಪ್ರಕಟವಾಗುತ್ತದೆ — ಇಲ್ಲವಾದರೆ kannada.life alert ಗೆ ಚಂದಾ ಪಡೆಯಿರಿ."
+   },
+   {
+    "q": "SSP ಅರ್ಜಿಗೆ ಕೊನೆಯ ದಿನಾಂಕ ಯಾವಾಗ?",
+    "a": "SSP ಪೋರ್ಟಲ್‌ನ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಪ್ರಕಟವಾಗುತ್ತದೆ. kannada.life alert ಸಕ್ರಿಯಗೊಳಿಸಿದರೆ ಎಚ್ಚರಿಕೆ ಸಿಗುತ್ತದೆ."
+   },
+   {
+    "q": "ಕಾಲೇಜು ದೃಢೀಕರಣ ಆಗದಿದ್ದರೆ?",
+    "a": "ಕಾಲೇಜು ಕಛೇರಿಯಲ್ಲಿ ಅರ್ಜಿ ಸ್ಥಿತಿಯನ್ನು ವಿಚಾರಿಸಿ. ದೃಢೀಕರಣ ಪೂರ್ಣಗೊಂಡ ನಂತರ ಪೋರ್ಟಲ್ ಸ್ಥಿತಿ ಬದಲಾಗುತ್ತದೆ."
+   },
+   {
+    "q": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಯಾವಾಗ ಬರುತ್ತದೆ?",
+    "a": "ಅನುಮೋದನೆ ಪ್ರಕ್ರಿಯೆ ಪೂರ್ಣಗೊಂಡ ನಂತರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಆಗುತ್ತದೆ. ಸ್ಥಿತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ."
+   },
+   {
+    "q": "ಒಂದೇ ವಿದ್ಯಾರ್ಥಿಗೆ ಎರಡು ಯೋಜನೆಗಳಿಗೆ ಅರ್ಜಿ ಹಾಕಬಹುದೇ?",
+    "a": "ಯೋಜನಾವಾರು ನಿಯಮಗಳನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಿ. ಸಾಮಾನ್ಯವಾಗಿ ಒಂದೇ ಉದ್ದೇಶಕ್ಕೆ ಎರಡು ಸೌಲಭ್ಯ ಲಭ್ಯವಿರುವುದಿಲ್ಲ."
+   }
+  ],
+  "official_url": "https://ssp.postmatric.karnataka.gov.in/",
+  "official_label": "SSP ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.078Z",
+  "updated_at": "2026-12-27T17:43:16.416Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 17,
+ "fields": {
+  "article": 11,
+  "language": "kn",
+  "title": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ನೇಮಕಾತಿ – ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ",
+  "slug": "karnataka-police-recruitment",
+  "summary": "ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್/PSI ನೇಮಕಾತಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕುರಿತು ಅಧಿಕೃತ ಮಾಹಿತಿ, ಅರ್ಹತೆ ಪರಿಶೀಲನೆ ಮತ್ತು ದೈಹಿಕ ಮಾನದಂಡದ ಮೂಲ.",
+  "meta_title": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ನೇಮಕಾತಿ – ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ | kannada.life",
+  "meta_description": "ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್/PSI ನೇಮಕಾತಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕುರಿತು ಅಧಿಕೃತ ಮಾಹಿತಿ, ಅರ್ಹತೆ ಪರಿಶೀಲನೆ ಮತ್ತು ದೈಹಿಕ ಮಾನದಂಡದ ಮೂಲ.",
+  "body": "<p>ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್/PSI ನೇಮಕಾತಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕುರಿತು ಅಧಿಕೃತ ಮಾಹಿತಿ, ಅರ್ಹತೆ ಪರಿಶೀಲನೆ ಮತ್ತು ದೈಹಿಕ ಮಾನದಂಡದ ಮೂಲ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://ksp.karnataka.gov.in/'>Karnataka State Police</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಪೊಲೀಸ್ ನೇಮಕಾತಿಯಲ್ಲಿ ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆಯ ಜೊತೆಗೆ ದೈಹಿಕ ಮಾನದಂಡ ಮತ್ತು ಪರೀಕ್ಷೆಗಳು ಮುಖ್ಯವಾಗಿರುತ್ತವೆ. ಮಾನದಂಡಗಳು ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ನೀಡಲಾಗುತ್ತದೆ — ಅರ್ಜಿಯ ಮೊದಲು ನಿಮ್ಮ ಎತ್ತರ/ತೂಕ/ಶಾರೀರಿಕ ಸಿದ್ಧತೆಯನ್ನು ಅದರೊಂದಿಗೆ ಹೋಲಿಸಿ ನೋಡಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಮಾನದಂಡ ಪೂರೈಸದಿದ್ದರೂ ಅರ್ಜಿ ಹಾಕುವುದು</li><li>ತಪ್ಪು ಹುದ್ದೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು</li><li>ದಾಖಲೆಗಳಲ್ಲಿ ತಪ್ಪು ವಿವರ</li><li>ಕೊನೆಯ ದಿನಾಂಕ ತಪ್ಪಿಸಿಕೊಳ್ಳುವುದು</li><li>ನಕಲಿ ಲಿಂಕ್‌ಗಳಲ್ಲಿ ಶುಲ್ಕ ಕಟ್ಟುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ನೇಮಕಾತಿ, Karnataka police constable recruitment, PSI ಕಾನ್ಸ್‌ಟೇಬಲ್ ಅರ್ಹತೆ ಮತ್ತು ದೈಹಿಕ ಮಾನದಂಡ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಉಪಯುಕ್ತ. ಮಾನದಂಡಗಳು ಅಧಿಸೂಚನೆಯಲ್ಲಿಯೇ ಇರುತ್ತವೆ.</p>",
+  "steps": [
+   {
+    "heading": "ಅಧಿಸೂಚನೆ ಓದಿ",
+    "text": "ksp.karnataka.gov.in ನಲ್ಲಿ ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಓದಿ."
+   },
+   {
+    "heading": "ದೈಹಿಕ ಮಾನದಂಡ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಎತ್ತರ/ತೂಕ/ಓಟದ ಮಾನದಂಡ ಅಧಿಸೂಚನೆಯಲ್ಲೇ ಇರುತ್ತದೆ."
+   },
+   {
+    "heading": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+    "text": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾತ್ರ ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "heading": "ದೈಹಿಕ ಸಿದ್ಧತೆಯನ್ನು ಮುಂಚಿತವಾಗಿ ಮಾಡಿ",
+    "text": "ಓಟ/ಸಾಮರ್ಥ್ಯ ಪರೀಕ್ಷೆಗಳಿಗೆ ಮುಂಚಿತ ಸಿದ್ಧತೆ ಮಾಡಿ"
+   },
+   {
+    "heading": "ಮಾನದಂಡವನ್ನು ಅಳತೆ ಮಾಡಿ",
+    "text": "ಅರ್ಜಿಯ ಮೊದಲು ನಿಮ್ಮ ಅಳತೆಗಳನ್ನು ಅಧಿಸೂಚನೆಯೊಂದಿಗೆ ಹೋಲಿಸಿ"
+   },
+   {
+    "heading": "ಅಧಿಸೂಚನೆ PDF ಉಳಿಸಿ",
+    "text": "ನಂತರದ ಹಂತಗಳಿಗೆ PDF ಮತ್ತು ಅರ್ಜಿ ಪ್ರತಿ ಉಳಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ಶೈಕ್ಷಣಿಕ ಪ್ರಮಾಣಪತ್ರಗಳು",
+   "ವಯಸ್ಸು ಪುರಾವೆ"
+  ],
+  "eligibility": [
+   {
+    "label": "ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆ",
+    "value": "ಹುದ್ದೆಗೆ ಅನುಗುಣವಾಗಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ"
+   },
+   {
+    "label": "ದೈಹಿಕ ಮಾನದಂಡ",
+    "value": "ಎತ್ತರ/ತೂಕ/ದೈಹಿಕ ಪರೀಕ್ಷಾ ಮಾನದಂಡ ಅಧಿಸೂಚನೆಯಲ್ಲಿ"
+   },
+   {
+    "label": "ವಯೋಮಿತಿ",
+    "value": "ವರ್ಗವಾರು ವಯೋಮಿತಿ ಮತ್ತು ಸಡಿಲಿಕೆ"
+   },
+   {
+    "label": "ದಾಖಲೆಗಳು",
+    "value": "ಶೈಕ್ಷಣಿಕ ಪ್ರಮಾಣಪತ್ರಗಳು, ವಯಸ್ಸು ಪುರಾವೆ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ನೇಮಕಾತಿ ನಡೆಯುತ್ತಿದೆಯೇ?",
+    "a": "KSP ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನ Recruitment ವಿಭಾಗ ಖಚಿತಪಡಿಸುತ್ತದೆ."
+   },
+   {
+    "q": "ದೈಹಿಕ ಮಾನದಂಡ ಎಲ್ಲಿ ಕಾಣುತ್ತದೆ?",
+    "a": "ಅಧಿಸೂಚನೆಯ Physical Standards ವಿಭಾಗದಲ್ಲಿ."
+   },
+   {
+    "q": "ಅರ್ಜಿ ಶುಲ್ಕ ಎಷ್ಟು?",
+    "a": "ವರ್ಗವಾರು ಶುಲ್ಕ ಅಧಿಸೂಚನೆಯಲ್ಲಿರುತ್ತದೆ."
+   },
+   {
+    "q": "ಹೊಸ ಅಧಿಸೂಚನೆ alert ಹೇಗೆ ಪಡೆಯುವುದು?",
+    "a": "kannada.life job alert ಗೆ ಚಂದಾ ಪಡೆಯಿರಿ."
+   }
+  ],
+  "official_url": "https://ksp.karnataka.gov.in/",
+  "official_label": "KSP ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್",
+  "job_department": "Karnataka State Police",
+  "job_posts": "ಅಧಿಸೂಚನೆಯ ಪ್ರಕಾರ",
+  "job_qualification": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಅರ್ಹತೆ",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.041Z",
+  "updated_at": "2026-12-27T17:43:16.407Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 16,
+ "fields": {
+  "article": 10,
+  "language": "kn",
+  "title": "ಕರ್ನಾಟಕ PDO ನೇಮಕಾತಿ – ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ",
+  "slug": "karnataka-pdo-recruitment",
+  "summary": "ಪಂಚಾಯತ್ ಅಭಿವೃದ್ಧಿ ಅಧಿಕಾರಿ (PDO) ನೇಮಕಾತಿಯ ಅರ್ಹತೆ, ಅರ್ಜಿ ವಿಧಾನ ಮತ್ತು ಅಧಿಕೃತ ಮೂಲಗಳ ಬಗ್ಗೆ ಸಂಪೂರ್ಣ ಮಾರ್ಗದರ್ಶಿ.",
+  "meta_title": "ಕರ್ನಾಟಕ PDO ನೇಮಕಾತಿ – ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ | kannada.life",
+  "meta_description": "ಪಂಚಾಯತ್ ಅಭಿವೃದ್ಧಿ ಅಧಿಕಾರಿ (PDO) ನೇಮಕಾತಿಯ ಅರ್ಹತೆ, ಅರ್ಜಿ ವಿಧಾನ ಮತ್ತು ಅಧಿಕೃತ ಮೂಲಗಳ ಬಗ್ಗೆ ಸಂಪೂರ್ಣ ಮಾರ್ಗದರ್ಶಿ.",
+  "body": "<p>ಪಂಚಾಯತ್ ಅಭಿವೃದ್ಧಿ ಅಧಿಕಾರಿ (PDO) ನೇಮಕಾತಿಯ ಅರ್ಹತೆ, ಅರ್ಜಿ ವಿಧಾನ ಮತ್ತು ಅಧಿಕೃತ ಮೂಲಗಳ ಬಗ್ಗೆ ಸಂಪೂರ್ಣ ಮಾರ್ಗದರ್ಶಿ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://kea.kar.nic.in/'>KEA Karnataka</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>PDO ಹುದ್ದೆಗಳಿಗೆ ನೇಮಕಾತಿ ಅಧಿಸೂಚನೆ ಬಂದಾಗ ಅಧಿಕೃತ ಮಂಡಳಿಯ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಮಾತ್ರ ವಿವರಗಳು ಲಭ್ಯವಾಗುತ್ತವೆ. ಹುದ್ದೆಗಳ ಸಂಖ್ಯೆ, ಅರ್ಹತೆ ಮತ್ತು ಪರೀಕ್ಷಾ ವಿಧಾನ ಪ್ರತಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಬದಲಾಗಬಹುದು, ಆದ್ದರಿಂದ ಹಳೆಯ ಮಾಹಿತಿಯನ್ನು ಅವಲಂಬಿಸಬೇಡಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಹಳೆಯ/ನಕಲಿ ಅಧಿಸೂಚನೆಗಳಿಗೆ ಅರ್ಜಿ ಹಾಕುವುದು</li><li>ಅರ್ಹತೆ ಪರಿಶೀಲಿಸದಿರುವುದು</li><li>ಕೊನೆಯ ದಿನಾಂಕ ಮಿಸ್ ಮಾಡಿಕೊಳ್ಳುವುದು</li><li>ಶುಲ್ಕ ಪಾವತಿ ವಿಫಲವನ್ನು ಗಮನಿಸದಿರುವುದು</li><li>ಅರ್ಜಿ ಪ್ರತಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳದಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>PDO ನೇಮಕಾತಿ, Karnataka PDO recruitment 2026, ಪಂಚಾಯತ್ ಅಭಿವೃದ್ಧಿ ಅಧಿಕಾರಿ ಅರ್ಹತೆ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಇದು ಉತ್ತರಿಸುತ್ತದೆ. ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆ ಇದೆಯೇ ಎಂಬುದನ್ನು ಅಧಿಕೃತ ಮಂಡಳಿಯ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ",
+    "text": "KEA/KPSC ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪ್ರಸ್ತುತ(PDO) ಅಧಿಸೂಚನೆಯಿದೆಯೇ ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "heading": "ಅರ್ಹತೆ ಓದಿ",
+    "text": "ವಿದ್ಯಾರ್ಹತೆ, ವಯೋಮಿತಿ, ಮೀಸಲಾತಿ ನಿಯಮಗಳನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಓದಿ."
+   },
+   {
+    "heading": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+    "text": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾತ್ರ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "heading": "ಅಧಿಸೂಚನೆ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "text": "ಪ್ರಸ್ತುತ PDO ಅಧಿಸೂಚನೆ ಇದೆಯೇ ಅಧಿಕೃತ ಸೈಟ್‌ನಲ್ಲಿ ನೋಡಿ"
+   },
+   {
+    "heading": "ಅರ್ಹತೆ ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧಮಾಡಿ",
+    "text": "ಪದವಿ ಪ್ರಮಾಣಪತ್ರ, ಜಾತಿ/ಆದಾಯ (ಅಗತ್ಯವಿದ್ದರೆ) ಸಿದ್ಧವಾಗಿರಲಿ"
+   },
+   {
+    "heading": "alert ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    "text": "kannada.life job alert ಗೆ ಚಂದಾ ಪಡೆದು ಹೊಸ ಅಧಿಸೂಚನೆ ತಪ್ಪಿಸಿಕೊಳ್ಳಬೇಡಿ"
+   }
+  ],
+  "documents": [
+   "ವಿದ್ಯಾರ್ಹತಾ ಪ್ರಮಾಣಪತ್ರಗಳು",
+   "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (ಅಗತ್ಯವಿದ್ದರೆ)"
+  ],
+  "eligibility": [
+   {
+    "label": "ಅರ್ಹತೆ",
+    "value": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆ"
+   },
+   {
+    "label": "ವಯೋಮಿತಿ",
+    "value": "ವರ್ಗವಾರು ವಯೋಮಿತಿ ನಿಯಮಗಳು ಅಧಿಸೂಚನೆಯಲ್ಲಿ"
+   },
+   {
+    "label": "ಶುಲ್ಕ",
+    "value": "ಅರ್ಜಿ ಶುಲ್ಕ ವಿವರ ಅಧಿಸೂಚನೆಯಲ್ಲಿ"
+   },
+   {
+    "label": "ಅಧಿಸೂಚನೆ ಮೂಲ",
+    "value": "KEA/KPSC/RDPR ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ಮಾತ್ರ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "PDO ಹುದ್ದೆ ಖಾಲಿ ಇದೆಯೇ ಎಂದು ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "KEA/KPSC ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಗಳ ಪುಟವನ್ನೇ ನೋಡಿ; kannada.life ನಲ್ಲಿ job alert ಗೆ ಚಂದಾ ಪಡೆಯಬಹುದು."
+   },
+   {
+    "q": "PDO ಹುದ್ದೆಗಳ ಸಂಖ್ಯೆ ಎಷ್ಟು?",
+    "a": "ಪ್ರತಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಹುದ್ದೆಗಳ ಸಂಖ್ಯೆ ಬದಲಾಗುತ್ತದೆ. ಅಧಿಕೃತ PDFಯಲ್ಲೇ ನೋಡಿ."
+   },
+   {
+    "q": "ಅರ್ಜಿ ಎಲ್ಲಿ ಸಲ್ಲಿಸಬೇಕು?",
+    "a": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಸೂಚಿಸಿದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾತ್ರ."
+   },
+   {
+    "q": "ಪರೀಕ್ಷಾ ವಿಧಾನ ಏನು?",
+    "a": "ಅಧಿಸೂಚನೆ ಮತ್ತು ಪಠ್ಯಕ್ರಮ ವಿಭಾಗದಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ. ಅಧಿಕೃತ ಮಾಹಿತಿಯನ್ನು ಸಂಪೂರ್ಣ ಓದಿ."
+   },
+   {
+    "q": "ಹೊಸ ಅಧಿಸೂಚನೆ ಬಂದಾಗ ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "kannada.life job alert ಚಂದಾ ಮೂಲಕ ಮತ್ತು ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್ ನಿಯಮಿತವಾಗಿ ನೋಡುವ ಮೂಲಕ."
+   }
+  ],
+  "official_url": "https://kea.kar.nic.in/",
+  "official_label": "KEA ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್",
+  "job_department": "KEA / RDPR Karnataka",
+  "job_posts": "ಅಧಿಸೂಚನೆಯ ಪ್ರಕಾರ",
+  "job_qualification": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಅರ್ಹತೆ",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.003Z",
+  "updated_at": "2026-12-27T17:43:16.402Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 14,
+ "fields": {
+  "article": 8,
+  "language": "kn",
+  "title": "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಉದ್ಯೋಗ ಅಧಿಸೂಚನೆಗಳನ್ನು ಎಲ್ಲಿ ನೋಡುವುದು?",
+  "slug": "karnataka-govt-job-notifications",
+  "summary": "KPSC, KEA, ಪೊಲೀಸ್ ಮತ್ತು ಇತರ ಮಂಡಳಿಗಳ ಅಧಿಸೂಚನೆಗಳನ್ನು ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ನಂಬಿ — ಎಲ್ಲಾ ಅಧಿಕೃತ ಮೂಲಗಳ ಪಟ್ಟಿ ಇಲ್ಲಿದೆ.",
+  "meta_title": "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಉದ್ಯೋಗ ಅಧಿಸೂಚನೆಗಳನ್ನು ಎಲ್ಲಿ ನೋಡುವುದು? | kannada.life",
+  "meta_description": "KPSC, KEA, ಪೊಲೀಸ್ ಮತ್ತು ಇತರ ಮಂಡಳಿಗಳ ಅಧಿಸೂಚನೆಗಳನ್ನು ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ನಂಬಿ — ಎಲ್ಲಾ ಅಧಿಕೃತ ಮೂಲಗಳ ಪಟ್ಟಿ ಇಲ್ಲಿದೆ.",
+  "body": "<p>KPSC, KEA, ಪೊಲೀಸ್ ಮತ್ತು ಇತರ ಮಂಡಳಿಗಳ ಅಧಿಸೂಚನೆಗಳನ್ನು ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ನಂಬಿ — ಎಲ್ಲಾ ಅಧಿಕೃತ ಮೂಲಗಳ ಪಟ್ಟಿ ಇಲ್ಲಿದೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://kea.kar.nic.in/'>KEA Karnataka</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಸರ್ಕಾರಿ ಉದ್ಯೋಗಗಳನ್ನು ಹುಡುಕುವಾಗ ಅಧಿಕೃತ ಮೂಲವೊಂದೇ ವಿಶ್ವಾಸಾರ್ಹ. ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಹರಡುವ ನಕಲಿ ಅಧಿಸೂಚನೆಗಳು ಹಣ ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಕಳೆದುಕೊಳ್ಳುವಂತೆ ಮಾಡಬಹುದು. ಕೆಳಗಿನ ಅಧಿಕೃತ ಪಟ್ಟಿಯನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ, ಅಧಿಸೂಚನೆ PDF ಅನ್ನು ಸಂಪೂರ್ಣ ಓದಿ ಮಾತ್ರ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ವಾಟ್ಸಾಪ್ ಫಾರ್ವರ್ಡ್ ಅಧಿಸೂಚನೆಗಳನ್ನು ನಂಬುವುದು</li><li>ನಕಲಿ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು</li><li>ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ತಪ್ಪಿಸಿಕೊಳ್ಳುವುದು</li><li>ಅರ್ಹತೆ ಪರಿಶೀಲಿಸದೆ ಶುಲ್ಕ ಕಟ್ಟುವುದು</li><li>ಅಧಿಸೂಚನೆಯ PDF ಓದದಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಉದ್ಯೋಗಗಳು, Karnataka govt jobs 2026, KPSC KEA ನೇಮಕಾತಿ ಮತ್ತು ಹೊಸ ಸರ್ಕಾರಿ ನೋಟಿಫಿಕೇಶನ್ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಅಧಿಕೃತ ಮೂಲಗಳ ಪಟ್ಟಿಯನ್ನು ನೀಡುತ್ತದೆ. ವಾಟ್ಸಾಪ್ ಫಾರ್ವರ್ಡ್‌ಗಳನ್ನು ನಂಬದೆ ಅಧಿಕೃತ PDF ಓದಿ.</p>",
+  "steps": [
+   {
+    "heading": "KEA ನೋಡಿ",
+    "text": "kea.kar.nic.in — ನೇಮಕಾತಿ ಅಧಿಸೂಚನೆಗಳ ವಿಭಾಗ."
+   },
+   {
+    "heading": "KPSC ನೋಡಿ",
+    "text": "kpsc.kar.nic.in — ಗ್ರೂಪ್ ಎ/ಬಿ/ಸಿ ಅಧಿಸೂಚನೆಗಳು."
+   },
+   {
+    "heading": "ಪೊಲೀಸ್ ನೇಮಕಾತಿ",
+    "text": "ksp.karnataka.gov.in — ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್/ಎಸ್‌ಐ ಮಾಹಿತಿ."
+   },
+   {
+    "heading": "ಅಧಿಸೂಚನೆ PDF ಓದಿ",
+    "text": "ಅರ್ಹತೆ, ವಯಸ್ಸು, ಶುಲ್ಕ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಅಧಿಸೂಚನೆಯಲ್ಲೇ ಖಚಿತಪಡಿಸಬೇಡಿ — ಇಲ್ಲಿ ಓದದೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಡಿ."
+   },
+   {
+    "heading": "ಹಲವು ಅಧಿಸೂಚನೆಗಳನ್ನು ಉಳಿಸಿ",
+    "text": "ನಿಮ್ಮ ಅರ್ಹತೆಗೆ ಹೊಂದುವ ಅಧಿಸೂಚನೆಗಳ ದಿನಾಂಕಗಳನ್ನು ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಗುರುತಿಸಿ"
+   },
+   {
+    "heading": "ಅರ್ಹತೆ ಹೊಂದಾಣಿಕೆ ನೋಡಿ",
+    "text": "ಕೊನೆಯ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿಗಳು ಅರ್ಹರೇ ಎಂಬುದನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ"
+   },
+   {
+    "heading": "ಅಧಿಸೂಚನೆ PDF ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "text": "ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಸಂಪೂರ್ಣ PDF ಓದಿ ಉಳಿಸಿಕೊಳ್ಳಿ"
+   }
+  ],
+  "documents": [
+   "—"
+  ],
+  "eligibility": [
+   {
+    "label": "ಅರ್ಹತೆ",
+    "value": "ಪ್ರತಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾದ ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆ — SSCl/Puc/Degree ಮುಂತಾದವು ಹುದ್ದೆಗೆ ಅನುಗುಣವಾಗಿ"
+   },
+   {
+    "label": "ವಯೋಮಿತಿ",
+    "value": "ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಿದ ವರ್ಗವಾರು ವಯೋಮಿತಿ"
+   },
+   {
+    "label": "ದಾಖಲೆಗಳು",
+    "value": "ಅರ್ಹತಾ ಪ್ರಮಾಣಪತ್ರಗಳು, ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (ಅಗತ್ಯವಿದ್ದರೆ)"
+   },
+   {
+    "label": "ಅಧಿಸೂಚನೆ ಮೂಲ",
+    "value": "ಅಧಿಕೃತ ಮಂಡಳಿಯ ವೆಬ್‌ಸೈಟ್‌ನ PDF ಮಾತ್ರ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಯಾವ ಅಧಿಸೂಚನೆ ನಂಬಬೇಕು?",
+    "a": "ಅಧಿಕೃತ ಮಂಡಳಿಯ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿರುವ PDF ಮಾತ್ರ. ವಾಟ್ಸಾಪ್ ಫಾರ್ವರ್ಡ್‌ಗಳನ್ನು ನಂಬಬೇಡಿ."
+   },
+   {
+    "q": "ಯಾವ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ಮಾತ್ರ ನೋಡಬೇಕು?",
+    "a": "KEA (kea.kar.nic.in), KPSC (kpsc.kar.nic.in), KSP (ksp.karnataka.gov.in) ಮುಂತಾದ ಅಧಿಕೃತ ಮಂಡಳಿಗಳ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮಾತ್ರ. ಲಿಂಕ್‌ನ ಕಾಗುಣಿತವನ್ನು ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "q": "ಹೊಸ ಅಧಿಸೂಚನೆ ಬಂದಾಗ ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "kannada.life ನಲ್ಲಿ job alert ಗೆ ಚಂದಾ ಪಡೆಯಿರಿ — ಹೊಸ ಅಧಿಸೂಚನೆ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕದ ಎಚ್ಚರಿಕೆ ಸಿಗುತ್ತದೆ."
+   },
+   {
+    "q": "ಹಳೆಯ ಅಧಿಸೂಚನೆಗೆ ಅರ್ಜಿ ಹಾಕಬಹುದೇ?",
+    "a": "ಕೊನೆಯ ದಿನಾಂಕ ಮುಗಿದ ಅಧಿಸೂಚನೆಗಳಿಗೆ ಅರ್ಜಿ ಸ್ವೀಕಾರವಿರುವುದಿಲ್ಲ. ಪ್ರಸ್ತುತ ಅಧಿಸೂಚನೆಗಳನ್ನು ಮಾತ್ರ ನೋಡಿ."
+   },
+   {
+    "q": "ಅರ್ಹತೆ ಇದೆಯೇ ಎಂದು ಹೇಗೆ ಖಚಿತಪಡಿಸುವುದು?",
+    "a": "ಅಧಿಸೂಚನೆಯ Eligibility ವಿಭಾಗವನ್ನು ಓದಿ ನಿಮ್ಮ ಪ್ರಮಾಣಪತ್ರಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ."
+   }
+  ],
+  "official_url": "https://kea.kar.nic.in/",
+  "official_label": "KEA ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.937Z",
+  "updated_at": "2026-12-27T17:43:16.382Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 15,
+ "fields": {
+  "article": 9,
+  "language": "kn",
+  "title": "KPSC ಪರೀಕ್ಷೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ",
+  "slug": "kpsc-apply",
+  "summary": "KPSC ಅಧಿಸೂಚನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಹಂತಗಳು, ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಮತ್ತು ಅಧಿಕೃತ ಲಿಂಕ್ — ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+  "meta_title": "KPSC ಪರೀಕ್ಷೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ | kannada.life",
+  "meta_description": "KPSC ಅಧಿಸೂಚನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಹಂತಗಳು, ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಮತ್ತು ಅಧಿಕೃತ ಲಿಂಕ್ — ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+  "body": "<p>KPSC ಅಧಿಸೂಚನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಹಂತಗಳು, ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಮತ್ತು ಅಧಿಕೃತ ಲಿಂಕ್ — ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಅಧಿಸೂಚನೆಯಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://kpsc.kar.nic.in/'>KPSC Karnataka</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>KPSC ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಸೂಚನೆಯನ್ನು ಸಂಪೂರ್ಣ ಓದುವುದು ಅತಿ ಮುಖ್ಯ — ಹುದ್ದೆಯ ಹೆಸರು, ಅರ್ಹತೆ, ವಯೋಮಿತಿ, ಶುಲ್ಕ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಅಲ್ಲಿಯೇ ಇರುತ್ತದೆ. ತಪ್ಪು ವರ್ಗ/ಅರ್ಹತೆ ಆಯ್ಕೆ ಮಾಡಿದರೆ ಅರ್ಜಿ ತಿರಸ್ಕೃತವಾಗಬಹುದು. ಕೆಳಗಿನ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಬಳಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಅರ್ಹತೆ ಪರಿಶೀಲಿಸದೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು</li><li>ತಪ್ಪು ವರ್ಗ ಆಯ್ಕೆ ಮಾಡುವುದು</li><li>ಫೋಟೋ/ಸಹಿ ತಿರಸ್ಕೃತವಾಗುವಂತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು</li><li>ಶುಲ್ಕ ಪಾವತಿ ವಿಫಲವಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸದಿರುವುದು</li><li>ಅರ್ಜಿ ಸಂಖ್ಯೆ ಕಳೆದುಕೊಳ್ಳುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>KPSC ಅರ್ಜಿ, KPSC apply online, KPSC ಪರೀಕ್ಷೆ ಅರ್ಹತೆ ಮತ್ತು KPSC application last date ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಮಾರ್ಗದರ್ಶಿ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಕೊನೆಯ ದಿನಾಂಕ ಮತ್ತು ಶುಲ್ಕ ಪ್ರತಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಬದಲಾಗುವುದರಿಂದ ಅಧಿಸೂಚನೆಯನ್ನೇ ನೋಡಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಅಧಿಸೂಚನೆ ಓದಿ",
+    "text": "ಹುದ್ದೆ, ಅರ್ಹತೆ, ವಯೋಮಿತಿ ಮತ್ತು ಶುಲ್ಕ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "heading": "ನೋಂದಾಯಿಸಿ/ಲಾಗಿನ್ ಆಗಿ",
+    "text": "KPSC ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿವರ ಭರ್ತಿಮಾಡಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "text": "ಫೋಟೋ, ಸಹಿ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರಗಳನ್ನು ನಿಯಮದ ಪ್ರಕಾರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+   },
+   {
+    "heading": "ಶುಲ್ಕ ಪಾವತಿಸಿ ಸಲ್ಲಿಸಿ",
+    "text": "ಅರ್ಜಿ ಸಂಖ್ಯೆ ಮತ್ತು ಪ್ರತಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "heading": "ಅರ್ಜಿ ಪ್ರತಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ",
+    "text": "ಸಲ್ಲಿಸಿದ ನಂತರ ಸ್ವೀಕೃತಿ/ಅರ್ಜಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿ"
+   },
+   {
+    "heading": "ಫೋಟೋ/ಸಹಿ ಗಾತ್ರ ನೋಡಿ",
+    "text": "ಸೂಚನೆಯಲ್ಲಿನ ಗಾತ್ರ ಮತ್ತು ಫಾರ್ಮ್ಯಾಟ್ ಅನುಸರಿಸಿ"
+   },
+   {
+    "heading": "ಕೊನೆಯ ದಿನಾಂಕದ ಮುನ್ನ ಸಲ್ಲಿಸಿ",
+    "text": "ಕೊನೆಯ ದಿನದ ಸರ್ವರ್ ಒತ್ತಡವನ್ನು ತಪ್ಪಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ಫೋಟೋಗ್ರಾಫ್ ಮತ್ತು ಸಹಿ",
+   "ವಿದ್ಯಾರ್ಹತಾ ಪ್ರಮಾಣಪತ್ರಗಳು",
+   "ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (ಅಗತ್ಯವಿದ್ದರೆ)"
+  ],
+  "eligibility": [
+   {
+    "label": "ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆ",
+    "value": "ಹುದ್ದೆಗೆ ಅನುಗುಣವಾಗಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಿರುತ್ತದೆ"
+   },
+   {
+    "label": "ವಯೋಮಿತಿ",
+    "value": "ವರ್ಗವಾರು ವಯೋಮಿತಿ ಮತ್ತು ಸಡಿಲಿಕೆ ನಿಯಮಗಳು"
+   },
+   {
+    "label": "ಶುಲ್ಕ",
+    "value": "ವರ್ಗವಾರು ಅರ್ಜಿ ಶುಲ್ಕ — ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೋಡಿ"
+   },
+   {
+    "label": "ದಾಖಲೆಗಳು",
+    "value": "ಫೋಟೋ, ಸಹಿ, ಅರ್ಹತಾ ಪ್ರಮಾಣಪತ್ರಗಳು, ಜಾತಿ/ಆದಾಯ (ಅಗತ್ಯವಿದ್ದರೆ)"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಕೊನೆಯ ದಿನಾಂಕ ಎಲ್ಲಿ ಕಾಣುತ್ತದೆ?",
+    "a": "ಅಧಿಸೂಚನೆ PDFಯ Important Dates ಪಟ್ಟಿಯಲ್ಲಿ."
+   },
+   {
+    "q": "KPSC ಅರ್ಜಿ ಶುಲ್ಕ ಎಷ್ಟು?",
+    "a": "ವರ್ಗ ಮತ್ತು ಹುದ್ದೆಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುತ್ತದೆ. ಅಧಿಸೂಚನೆಯಲ್ಲಿನ ಶುಲ್ಕ ಪಟ್ಟಿಯನ್ನೇ ನೋಡಿ."
+   },
+   {
+    "q": "ಅರ್ಜಿ ತಿದ್ದುಪಡಿ ಮಾಡಬಹುದೇ?",
+    "a": "ತಿದ್ದುಪಡಿ ಅವಧಿ ಮತ್ತು ವಿಧಾನ ಅಧಿಸೂಚನೆ/ಪೋರ್ಟಲ್ ಸೂಚನೆಯಲ್ಲಿ ಬರುತ್ತದೆ. ಅವಧಿ ಮುಗಿದ ನಂತರ ಬದಲಾವಣೆ ಸಾಧ್ಯವಿಲ್ಲದಿರಬಹುದು."
+   },
+   {
+    "q": "ಅಡ್ಮಿಟ್ ಕಾರ್ಡ್ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?",
+    "a": "ಪರೀಕ್ಷಾ ಪ್ರವೇಶ ಪತ್ರ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಲಾಗಿನ್ ಆದ ನಂತರ ಲಭ್ಯವಾಗುತ್ತದೆ. ಅಧಿಸೂಚನೆಯ ಸೂಚನೆ ಅನುಸರಿಸಿ."
+   },
+   {
+    "q": "ಕೊನೆಯ ದಿನಾಂಕ ತಪ್ಪಿದರೆ?",
+    "a": "ಮುಗಿದ ಅವಧಿಯ ನಂತರ ಅರ್ಜಿ ಸ್ವೀಕಾರವಾಗುವುದಿಲ್ಲ. ಭವಿಷ್ಯದ ಅಧಿಸೂಚನೆಗಳಿಗೆ alert ಸಕ್ರಿಯಗೊಳಿಸಿ."
+   }
+  ],
+  "official_url": "https://kpsc.kar.nic.in/",
+  "official_label": "KPSC ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್",
+  "job_department": "KPSC Karnataka",
+  "job_posts": "ಅಧಿಸೂಚನೆಯ ಪ್ರಕಾರ",
+  "job_qualification": "ಹುದ್ದೆಗೆ ಅನುಗುಣವಾಗಿ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೋಡಿ",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.966Z",
+  "updated_at": "2026-12-27T17:43:16.382Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 13,
+ "fields": {
+  "article": 7,
+  "language": "kn",
+  "title": "ಆಧಾರ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಮೊಬೈಲ್ ನಂಬರ್ ಅಪ್‌ಡೇಟ್ ಮಾಡುವುದು ಹೇಗೆ?",
+  "slug": "aadhaar-mobile-update",
+  "summary": "ಆಧಾರ್‌ನಲ್ಲಿ ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ನಂಬರ್ ಬದಲಾಯಿಸಲು ಅಧಿಕೃತ ಮಾರ್ಗಗಳು — UIDAI ಮಾಹಿತಿಯೊಂದಿಗೆ.",
+  "meta_title": "ಆಧಾರ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಮೊಬೈಲ್ ನಂಬರ್ ಅಪ್‌ಡೇಟ್ ಮಾಡುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "ಆಧಾರ್‌ನಲ್ಲಿ ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ನಂಬರ್ ಬದಲಾಯಿಸಲು ಅಧಿಕೃತ ಮಾರ್ಗಗಳು — UIDAI ಮಾಹಿತಿಯೊಂದಿಗೆ.",
+  "body": "<p>ಆಧಾರ್‌ನಲ್ಲಿ ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ನಂಬರ್ ಬದಲಾಯಿಸಲು ಅಧಿಕೃತ ಮಾರ್ಗಗಳು — UIDAI ಮಾಹಿತಿಯೊಂದಿಗೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://uidai.gov.in/'>UIDAI</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಆಧಾರ್‌ಗೆ ಲಿಂಕ್ ಆದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ OTP ಗೆ ಅತಿ ಮುಖ್ಯ. ಸಂಖ್ಯೆ ಬದಲಾಗಿದ್ದರೆ ಮೊದಲು ಅದನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಿಸಿ, ನಂತರವೇ ಆನ್‌ಲೈನ್ ಸೇವೆಗಳನ್ನು ಬಳಸಿ. ಅಪ್‌ಡೇಟ್ ವಿಧಾನ UIDAI ಸಮಯಕಾಲಕ್ಕೆ ಬದಲಾಯಿಸಬಹುದು, ಆದ್ದರಿಂದ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನ ಪ್ರಸ್ತುತ ಸೂಚನೆಯನ್ನೇ ಅನುಸರಿಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಹಳೆಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಸಕ್ರಿಯವಾಗಿಲ್ಲದಿರುವುದು</li><li>ಅಧಿಕೃತವಲ್ಲದ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ OTP ನಮೂದಿಸುವುದು</li><li>OTP ಯನ್ನು ಯಾರಿಗೂ ಹಂಚಿಕೊಳ್ಳುವುದು</li><li>ಹೊಸ ಸಂಖ್ಯೆಯನ್ನು ಸ್ವೀಕೃತಿಯಲ್ಲಿ ಪರಿಶೀಲಿಸದಿರುವುದು</li><li>ಅಪ್‌ಡೇಟ್ ನಂತರ ಹಳೆಯ ಸಂಖ್ಯೆಗೇ OTP ಕಾಯುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಆಧಾರ್ ಮೊಬೈಲ್ ನಂಬರ್ ಅಪ್‌ಡೇಟ್, Aadhaar mobile number update online ಮತ್ತು ಆಧಾರ್‌ಗೆ ಮೊಬೈಲ್ ಲಿಂಕ್ ಮಾಡುವುದು ಹೇಗೆ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಇದು ಉಪಯುಕ್ತ. OTP ಗೆ ಸರಿಯಾದ ಸಂಖ್ಯೆ ಇರುವುದು ಎಲ್ಲಾ ಆನ್‌ಲೈನ್ ಸೇವೆಗಳಿಗೂ ಆಧಾರ.</p>",
+  "steps": [
+   {
+    "heading": "ಅಧಿಕೃತ ಮಾರ್ಗ ಆಯ್ಕೆಮಾಡಿ",
+    "text": "UIDAI ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಮೊಬೈಲ್ ಅಪ್‌ಡೇಟ್ ವಿಧಾನ ಓದಿ."
+   },
+   {
+    "heading": "ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ",
+    "text": "ಅಗತ್ಯವಿದ್ದರೆ ಹತ್ತಿರದ ಆಧಾರ್ ಕೇಂದ್ರದಲ್ಲಿ ಬಯೋಮೆಟ್ರಿಕ್ ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ."
+   },
+   {
+    "heading": "ಸ್ವೀಕೃತಿ ಪಡೆಯಿರಿ",
+    "text": "ಅಪ್‌ಡೇಟ್ ಸ್ಥಿತಿಯನ್ನು UIDAI ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "heading": "ಸೇವಾ ಕೇಂದ್ರವನ್ನು ಮುಂಚಿತವಾಗಿ ಆಯ್ಕೆಮಾಡಿ",
+    "text": "UIDAI ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿನ ಕೇಂದ್ರ ಪಟ್ಟಿಯನ್ನು ನೋಡಿ"
+   },
+   {
+    "heading": "ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಸ್ವಲ್ಪ ದಿನಗಳ ನಂತರ ಆಧಾರ್ ವಿವರಗಳಲ್ಲಿ ಸಂಖ್ಯೆ ಬದಲಾಗಿದೆಯೇ ನೋಡಿ"
+   }
+  ],
+  "documents": [
+   "ಆಧಾರ್ ಕಾರ್ಡ್",
+   "ಹೊಸ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
+  ],
+  "eligibility": [
+   {
+    "label": "ಪ್ರಸ್ತುತ ಆಧಾರ್",
+    "value": "ಅಪ್‌ಡೇಟ್ ಬೇಕಾದ ಆಧಾರ್ ಸಂಖ್ಯೆ"
+   },
+   {
+    "label": "ಹೊಸ ಮೊಬೈಲ್",
+    "value": "ಆಧಾರ್‌ಗೆ ಲಿಂಕ್ ಮಾಡಬೇಕಾದ ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
+   },
+   {
+    "label": "ಗುರುತು ಪರಿಶೀಲನೆ",
+    "value": "ಅಗತ್ಯವಿದ್ದಾಗ ಬಯೋಮೆಟ್ರಿಕ್/OTP ಪರಿಶೀಲನೆ"
+   },
+   {
+    "label": "ವಿಧಾನ ಪರಿಶೀಲನೆ",
+    "value": "UIDAI ಪ್ರಸ್ತುತ ವಿಧಾನವನ್ನು ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಆಗುತ್ತದೆಯೇ?",
+    "a": "UIDAI ಪ್ರಸ್ತುತ ವಿಧಾನವನ್ನು ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ; OTP ಗೆ ಹಳೆಯ ನಂಬರ್ ಬೇಕಾಗಬಹುದು."
+   },
+   {
+    "q": "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಮೊಬೈಲ್ ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತದೆಯೇ?",
+    "a": "UIDAI ಪ್ರಸ್ತುತ ವಿಧಾನವನ್ನು ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ. ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ಕೇಂದ್ರದಲ್ಲಿ ಬಯೋಮೆಟ್ರಿಕ್ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಾಗುತ್ತದೆ."
+   },
+   {
+    "q": "OTP ಗೆ ಯಾವ ಸಂಖ್ಯೆಗೆ ಬರುತ್ತದೆ?",
+    "a": "ಆಧಾರ್‌ನಲ್ಲಿ ಈಗಾಗಲೇ ನೋಂದಾಯಿತ ಸಂಖ್ಯೆಗೆ ಸಾಮಾನ್ಯವಾಗಿ OTP ಬರುತ್ತದೆ. ಸಂಖ್ಯೆ ಕಳೆದುಹೋಗಿದ್ದರೆ ಕೇಂದ್ರದ ಮಾರ್ಗವನ್ನೇ ಬಳಸಿ."
+   },
+   {
+    "q": "ಎಷ್ಟು ಸಮಯದಲ್ಲಿ ಬದಲಾಗುತ್ತದೆ?",
+    "a": "ಅಪ್‌ಡೇಟ್ ಪ್ರಕ್ರಿಯೆ ಪೂರ್ಣಗೊಂಡ ನಂತರ ವಿವರಗಳು ಪ್ರತಿಬಿಂಬವಾಗುತ್ತವೆ; ಸ್ವೀಕೃತಿಯಲ್ಲಿನ ಸೂಚನೆ ನೋಡಿ."
+   },
+   {
+    "q": "ಮಕ್ಕಳ ಆಧಾರ್‌ಗೆ ಮೊಬೈಲ್ ಅಪ್‌ಡೇಟ್ ಹೇಗೆ?",
+    "a": "ಪೋಷಕರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ UIDAI ಸೂಚನೆಯ ಪ್ರಕಾರ ಕೇಂದ್ರದ ಮೂಲಕ ಮಾಡಿಸಬೇಕು."
+   }
+  ],
+  "official_url": "https://uidai.gov.in/",
+  "official_label": "UIDAI ವೆಬ್‌ಸೈಟ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.905Z",
+  "updated_at": "2026-12-27T17:43:16.380Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 10,
+ "fields": {
+  "article": 6,
+  "language": "kn",
+  "title": "PM-KISAN ಹಣದ ಸ್ಟೇಟಸ್ ಪರಿಶೀಲಿಸುವುದು ಹೇಗೆ?",
+  "slug": "pm-kisan-status",
+  "summary": "PM-KISAN ಕಂತಿನ ಹಣದ ಸ್ಥಿತಿಯನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ನೋಂದಣಿ ಸಂಖ್ಯೆ/ಮೊಬೈಲ್‌ನಿಂದ ಪರಿಶೀಲಿಸುವುದು ಹೇಗೆ ಎಂಬುದು ಇಲ್ಲಿದೆ.",
+  "meta_title": "PM-KISAN ಹಣದ ಸ್ಟೇಟಸ್ ಪರಿಶೀಲಿಸುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "PM-KISAN ಕಂತಿನ ಹಣದ ಸ್ಥಿತಿಯನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ನೋಂದಣಿ ಸಂಖ್ಯೆ/ಮೊಬೈಲ್‌ನಿಂದ ಪರಿಶೀಲಿಸುವುದು ಹೇಗೆ ಎಂಬುದು ಇಲ್ಲಿದೆ.",
+  "body": "<p>PM-KISAN ಕಂತಿನ ಹಣದ ಸ್ಥಿತಿಯನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ನೋಂದಣಿ ಸಂಖ್ಯೆ/ಮೊಬೈಲ್‌ನಿಂದ ಪರಿಶೀಲಿಸುವುದು ಹೇಗೆ ಎಂಬುದು ಇಲ್ಲಿದೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://pmkisan.gov.in/'>PM-KISAN (Govt of India)</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>PM-KISAN ಯೋಜನೆಯಲ್ಲಿ ಅರ್ಹ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ಸರ್ಕಾರ ನಿಗದಿಪಡಿಸಿದಂತೆ ಕಂತುಗಳು ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಆಗುತ್ತವೆ. e-KYC ಪೂರ್ಣಗೊಂಡಿರಬೇಕು ಮತ್ತು ಭೂ ದಾಖಲೆ/ಬ್ಯಾಂಕ್ ವಿವರಗಳಲ್ಲಿ ಹೊಂದಾಣಿಕೆ ಇರಬೇಕು. ಕಂತು ಬಾರದಿದ್ದರೆ ಸ್ಥಿತಿ ಪುಟದಲ್ಲಿನ ಕಾರಣವನ್ನೇ ನೋಡಿ — ಊಹೆ ಮಾಡಬೇಡಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>e-KYC ಪೂರ್ಣಗೊಳ್ಳದಿರುವುದು</li><li>ಬ್ಯಾಂಕ್ ಖಾತೆ ಮುಚ್ಚಿರುವುದು/ಬದಲಾದ ಖಾತೆಗೆ ಹಣ ಹೋಗಲು ಪ್ರಯತ್ನ</li><li>ಆಧಾರ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಹೆಸರು ವ್ಯತ್ಯಾಸ</li><li>ಭೂ ದಾಖಲೆ ಪರಿಶೀಲನೆ ಬಾಕಿ</li><li>ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಬದಲಾಗಿ OTP ಬಾರದಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>PM-KISAN ಸ್ಟೇಟಸ್, PM Kisan payment status check, ಪಿಎಂ ಕಿಸಾನ್ ಹಣ ಬಂತಾ ಮತ್ತು PM-KISAN e-KYC ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಮಾರ್ಗದರ್ಶಿ ಉತ್ತರಿಸುತ್ತದೆ. ಕಂತು ಬಾರದಿದ್ದರೆ ಊಹೆ ಮಾಡದೆ ಸ್ಥಿತಿ ಪುಟದ ಕಾರಣವನ್ನು ಓದಿ ಅದನ್ನು ಸರಿಪಡಿಸಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
+    "text": "pmkisan.gov.in ನಲ್ಲಿ Beneficiary Status ಆಯ್ಕೆಮಾಡಿ."
+   },
+   {
+    "heading": "ವಿವರ ನಮೂದಿಸಿ",
+    "text": "ನೋಂದಣಿ ಸಂಖ್ಯೆ ಅಥವಾ ಮೊಬೈಲ್ ಮತ್ತು ಕ್ಯಾಪ್ಚಾ ನಮೂದಿಸಿ."
+   },
+   {
+    "heading": "ಸ್ಥಿತಿ ಓದಿ",
+    "text": "ಕಂತಿನ ಪಾವತಿ ಸ್ಥಿತಿ ಮತ್ತು ಕಾರಣ (ಯಾವುದಾದರೂ) ನೋಡಿ."
+   },
+   {
+    "heading": "e-KYC ಬಾಕಿ ಇದ್ದರೆ",
+    "text": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ e-KYC ಪೂರ್ಣಗೊಳಿಸಿ."
+   },
+   {
+    "heading": "e-KYC ಸ್ಥಿತಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ನೋಡಿ",
+    "text": "ಪಾವತಿ ನಿಂತಿದ್ದರೆ ಮೊದಲು e-KYC ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ"
+   },
+   {
+    "heading": "ಆಧಾರ್-ಬ್ಯಾಂಕ್ ಹೊಂದಾಣಿಕೆ ನೋಡಿ",
+    "text": "ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ ಲಿಂಕ್ ಆಗಿದೆಯೇ ಖಚಿತಪಡಿಸಿ"
+   },
+   {
+    "heading": "ಕಂತು ವಿವರವನ್ನು ಉಳಿಸಿ",
+    "text": "ಸ್ಥಿತಿ ಪುಟದಲ್ಲಿನ ಕಂತು ಮತ್ತು ದಿನಾಂಕವನ್ನು ನೋಟ್ ಮಾಡಿಕೊಳ್ಳಿ"
+   }
+  ],
+  "documents": [
+   "ನೋಂದಣಿ ಸಂಖ್ಯೆ",
+   "ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ"
+  ],
+  "eligibility": [
+   {
+    "label": "ಭೂ ಮಾಲೀಕತ್ವ/ರೈತ ಸ್ಥಿತಿ",
+    "value": "ಯೋಜನೆಯ ಮಾನದಂಡದ ಪ್ರಕಾರ ಅರ್ಹ ರೈತ ಕುಟುಂಬ"
+   },
+   {
+    "label": "e-KYC",
+    "value": "e-KYC ಪೂರ್ಣಗೊಂಡಿರಬೇಕು"
+   },
+   {
+    "label": "ಬ್ಯಾಂಕ್ ಖಾತೆ",
+    "value": "ಆಧಾರ್‌ಗೆ ಲಿಂಕ್ ಆದ / ಸರಿಯಾದ ಬ್ಯಾಂಕ್ ವಿವರಗಳು"
+   },
+   {
+    "label": "ಭೂ ದಾಖಲೆ ಪರಿಶೀಲನೆ",
+    "value": "ಅಗತ್ಯವಿದ್ದರೆ ಭೂ ದಾಖಲೆ ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳ್ಳಬೇಕು"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಹಣ ಬಾರದ ಕಾರಣ ಹೇಗೆ ತಿಳಿಯುವುದು?",
+    "a": "ಸ್ಥಿತಿ ಪುಟದಲ್ಲಿನ ದೋಷ/ಕಾರಣ ಸೂಚನೆ ಓದಿ ಮತ್ತು e-KYC ಸ್ಥಿತಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "q": "e-KYC ಎಲ್ಲಿ ಮಾಡುವುದು?",
+    "a": "PM-KISAN ಪೋರ್ಟಲ್‌ನಲ್ಲಿ e-KYC ಆಯ್ಕೆ ಲಭ್ಯವಿದೆ."
+   },
+   {
+    "q": "ಕಂತು ಬಾರದಿದ್ದರೆ ಮೊದಲು ಏನು ಮಾಡಬೇಕು?",
+    "a": "Beneficiary Status ಪುಟದಲ್ಲಿ ಕಾರಣ ಸೂಚನೆಯನ್ನು ಓದಿ. e-KYC ಬಾಕಿ ಇದ್ದರೆ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ e-KYC ಪೂರ್ಣಗೊಳಿಸಿ, ನಂತರ ಸ್ಥಿತಿ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "q": "e-KYC ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಆಗುತ್ತದೆಯೇ?",
+    "a": "PM-KISAN ಪೋರ್ಟಲ್‌ನಲ್ಲಿ e-KYC ಆಯ್ಕೆ ಲಭ್ಯವಿರುವಾಗ OTP ಮೂಲಕ ಮಾಡಬಹುದು. OTP ಗೆ ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಕ್ರಿಯವಾಗಿರಬೇಕು."
+   },
+   {
+    "q": "ಹಣ ಯಾವ ಖಾತೆಗೆ ಬರುತ್ತದೆ?",
+    "a": "ನೋಂದಣಿಯಲ್ಲಿ ನೀಡಿದ ಆಧಾರ್-ಲಿಂಕ್ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಸಾಮಾನ್ಯವಾಗಿ ಜಮಾ ಆಗುತ್ತದೆ. ಖಾತೆ ಬದಲಾವಣೆಗಾಗಿ ಪೋರ್ಟಲ್ ಸೂಚನೆ ಅನುಸರಿಸಿ."
+   },
+   {
+    "q": "ಸ್ಥಿತಿ ಪುಟ ಲೋಡ್ ಆಗದಿದ್ದರೆ?",
+    "a": "ಕೆಲವು ಸಮಯ ಕಾಯಿರಿ, ಮೊಬೈಲ್ ಸಂಖ್ಯೆ/ನೋಂದಣಿ ಸಂಖ್ಯೆಯನ್ನು ಸರಿಯಾಗಿ ನಮೂದಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+   }
+  ],
+  "official_url": "https://pmkisan.gov.in/",
+  "official_label": "PM-KISAN ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ನೋಡಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.843Z",
+  "updated_at": "2026-12-27T17:43:16.372Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 9,
+ "fields": {
+  "article": 5,
+  "language": "kn",
+  "title": "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯುವುದು ಹೇಗೆ?",
+  "slug": "caste-income-certificate",
+  "summary": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ, ದಾಖಲೆಗಳು ಮತ್ತು ಶುಲ್ಕದ ಮಾಹಿತಿ.",
+  "meta_title": "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ, ದಾಖಲೆಗಳು ಮತ್ತು ಶುಲ್ಕದ ಮಾಹಿತಿ.",
+  "body": "<p>ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ, ದಾಖಲೆಗಳು ಮತ್ತು ಶುಲ್ಕದ ಮಾಹಿತಿ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://sevasindhu.karnataka.gov.in/'>Seva Sindhu</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು ವಿದ್ಯಾರ್ಥಿವೇತನ, ಮೀಸಲಾತಿ ಮತ್ತು ಸರ್ಕಾರಿ ಪ್ರಯೋಜನಗಳಿಗೆ ಅತಿ ಹೆಚ್ಚು ಬಳಸುವ ದಾಖಲೆಗಳು. ಎರಡೂ ಪ್ರಮಾಣಪತ್ರಗಳ ಅರ್ಹತೆ ಮತ್ತು ದಾಖಲೆಗಳು ಬೇರೆ ಬೇರೆ ಇರಬಹುದು, ಆದ್ದರಿಂದ ಅರ್ಜಿಯ ಮೊದಲು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ ಸೇವಾ ವಿವರಗಳನ್ನು ಓದಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಅರ್ಜಿಯಲ್ಲಿ ತಪ್ಪು ವರ್ಗ/ಜಾತಿ ಆಯ್ಕೆ</li><li>ಆದಾಯ ವಿವರಗಳು ಅಪೂರ್ಣ</li><li>ಹಳೆಯ/ಅವಧಿ ಮುಗಿದ ದಾಖಲೆಗಳನ್ನು ಬಳಸುವುದು</li><li>ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ರತಿಗಳು ಓದಲಾಗದಿರುವುದು</li><li>ತಿದ್ದುಪಡಿ ಅವಧಿಯನ್ನು ಮಿಸ್ ಮಾಡಿಕೊಳ್ಳುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಜಾತಿ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ, caste income certificate apply, ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಹೇಗೆ ಪಡೆಯುವುದು ಮತ್ತು income certificate Karnataka ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಎರಡೂ ಪ್ರಮಾಣಪತ್ರಗಳಿಗೆ ಬೇಕಾದ ದಾಖಲೆಗಳು ಬೇರೆ ಬೇರೆ ಇರಬಹುದು ಎಂಬುದನ್ನು ಗಮನಿಸಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ಲಾಗಿನ್ ಆಗಿ",
+    "text": "ನಿಮ್ಮ ಖಾತೆ ಹೊಂದಿಲ್ಲದಿದ್ದರೆ ತೆರೆಯಿರಿ."
+   },
+   {
+    "heading": "ಪ್ರಮಾಣಪತ್ರ ಆಯ್ಕೆಮಾಡಿ",
+    "text": "ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "text": "ಅರ್ಜಿಯಲ್ಲಿ ಕೇಳಿದ ಪ್ರತಿಗಳನ್ನು ಲಗತ್ತಿಸಿ."
+   },
+   {
+    "heading": "ಪಾವತಿಸಿ ಸಲ್ಲಿಸಿ",
+    "text": "ಶುಲ್ಕ ಪಾವತಿಸಿ, ಅರ್ಜಿ ಸಂಖ್ಯೆ ಉಳಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "heading": "ಉದ್ದೇಶ ಆಯ್ಕೆಮಾಡಿ",
+    "text": "ವಿದ್ಯಾರ್ಥಿವೇತನ/ಉದ್ಯೋಗ ಮುಂತಾದ ಉದ್ದೇಶಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಅರ್ಜಿ ಭರ್ತಿ ಮಾಡಿ"
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳ ಪ್ರತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+    "text": "ಮಸುಕಾದ ಸ್ಕ್ಯಾನ್‌ಗಳು ತಿರಸ್ಕಾರಕ್ಕೆ ಕಾರಣವಾಗಬಹುದು — ಸ್ಪಷ್ಟ ಪ್ರತಿಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ"
+   },
+   {
+    "heading": "ಸ್ವೀಕೃತಿ ಉಳಿಸಿಕೊಳ್ಳಿ",
+    "text": "ಅರ್ಜಿ ಸಂಖ್ಯೆ ಮತ್ತು ಪಾವತಿ ರಶೀದಿಯನ್ನು ಉಳಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ಆಧಾರ್ ಕಾರ್ಡ್",
+   "ರೇಷನ್ ಕಾರ್ಡ್ / ವಿಳಾಸ ಪುರಾವೆ",
+   "ಆದಾಯ ಪುರಾವೆ (ಅಗತ್ಯವಿದ್ದರೆ)"
+  ],
+  "eligibility": [
+   {
+    "label": "ನಿವಾಸ",
+    "value": "ಕರ್ನಾಟಕ ನಿವಾಸಿ ಅರ್ಜಿದಾರರು"
+   },
+   {
+    "label": "ಜಾತಿ ವಿವರ",
+    "value": "ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಬೇಕಾದ ಜಾತಿ/ವರ್ಗ ವಿವರಗಳು"
+   },
+   {
+    "label": "ಆದಾಯ ಮಾಹಿತಿ",
+    "value": "ಕುಟುಂಬದ ಆದಾಯದ ವಿವರಗಳು (ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ)"
+   },
+   {
+    "label": "ದಾಖಲೆಗಳು",
+    "value": "ಆಧಾರ್, ರೇಷನ್ ಕಾರ್ಡ್/ವಿಳಾಸ ಪುರಾವೆ ಮುಂತಾದವು"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಪ್ರಮಾಣಪತ್ರ ಮಾನ್ಯತೆ ಎಷ್ಟು?",
+    "a": "ಉದ್ದೇಶಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಮಾನ್ಯತೆ ಬದಲಾಗುತ್ತದೆ; ಸಂಸ್ಥೆಯ ನಿಯಮ ನೋಡಿ."
+   },
+   {
+    "q": "ಎರಡೂ ಪ್ರಮಾಣಪತ್ರಗಳಿಗೆ ಒಟ್ಟಿಗೆ ಅರ್ಜಿ ಹಾಕಬಹುದೇ?",
+    "a": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಸೇವೆಗಳಾಗಿ ಲಭ್ಯವಿರುತ್ತವೆ; ಪ್ರತಿಯೊಂದಕ್ಕೂ ಬೇಕಾದ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "q": "ಪ್ರಮಾಣಪತ್ರ ಎಷ್ಟು ದಿನ ಮಾನ್ಯ?",
+    "a": "ಉದ್ದೇಶದ ಸಂಸ್ಥೆಯ ನಿಯಮದ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುತ್ತದೆ. ಸ್ವೀಕರಿಸುವ ಸಂಸ್ಥೆಯ ಸೂಚನೆ ನೋಡಿ."
+   },
+   {
+    "q": "DigiLocker ಪ್ರತಿ ಮಾನ್ಯವೇ?",
+    "a": "ಅಧಿಕೃತವಾಗಿ ನೀಡಿದ ಡಿಜಿಟಲ್ ಪ್ರಮಾಣಪತ್ರಗಳನ್ನು ಅನೇಕ ಸಂಸ್ಥೆಗಳು ಸ್ವೀಕರಿಸುತ್ತವೆ; ಸ್ವೀಕರಿಸುವ ಸಂಸ್ಥೆಯ ಸೂಚನೆಯನ್ನು ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "q": "ತಪ್ಪು ವಿವರ ಇದ್ದರೆ ತಿದ್ದುಪಡಿ ಹೇಗೆ?",
+    "a": "ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತಿದ್ದುಪಡಿ ಸಂದೇಶ ಬಂದಾಗ ಸೂಚಿಸಿದ ದಾಖಲೆಗಳೊಂದಿಗೆ ಅವಧಿಯೊಳಗೆ ಮರುಸಲ್ಲಿಸಿ."
+   }
+  ],
+  "official_url": "https://sevasindhu.karnataka.gov.in/",
+  "official_label": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.811Z",
+  "updated_at": "2026-12-27T17:43:16.366Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 8,
+ "fields": {
+  "article": 4,
+  "language": "kn",
+  "title": "ರೇಷನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಹೆಸರು ತಿದ್ದುಪಡಿ ಮಾಡುವುದು ಹೇಗೆ?",
+  "slug": "ration-card-name-correction",
+  "summary": "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿನ ಹೆಸರು ತಪ್ಪಾಗಿದ್ದರೆ ತಿದ್ದುಪಡಿ ಮಾಡುವ ವಿಧಾನ ಮತ್ತು ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಇಲ್ಲಿದೆ.",
+  "meta_title": "ರೇಷನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಹೆಸರು ತಿದ್ದುಪಡಿ ಮಾಡುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿನ ಹೆಸರು ತಪ್ಪಾಗಿದ್ದರೆ ತಿದ್ದುಪಡಿ ಮಾಡುವ ವಿಧಾನ ಮತ್ತು ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಇಲ್ಲಿದೆ.",
+  "body": "<p>ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿನ ಹೆಸರು ತಪ್ಪಾಗಿದ್ದರೆ ತಿದ್ದುಪಡಿ ಮಾಡುವ ವಿಧಾನ ಮತ್ತು ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಇಲ್ಲಿದೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://ahara.karnataka.gov.in/'>Karnataka Ahara (Food Dept)</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ರೇಷನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಹೆಸರಿನ ಅಕ್ಷರ ತಪ್ಪು, ಮದುವೆಯ ನಂತರ ಹೆಸರು ಬದಲಾವಣೆ ಅಥವಾ ಇತರ ತಿದ್ದುಪಡಿಗಳು ಬೇಕಾದಾಗ ಈ ಪ್ರಕ್ರಿಯೆ ಉಪಯುಕ್ತ. ಆಧಾರ್‌ನಲ್ಲಿರುವ ಹೆಸರೇ ಸಾಮಾನ್ಯವಾಗಿ ಮೂಲವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ತಿದ್ದುಪಡಿ ಅರ್ಜಿಯ ಜೊತೆಗೆ ಸರಿಯಾದ ಹೆಸರಿರುವ ದಾಖಲೆಯನ್ನು ಲಗತ್ತಿಸುವುದು ಅವಶ್ಯಕ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಆಧಾರ್‌ಗಿಂತ ಬೇರೆ ಕಾಗುಣಿತ ಬಳಸುವುದು</li><li>ಪುರಾವೆ ದಾಖಲೆ ಲಗತ್ತಿಸದಿರುವುದು</li><li>ತಿದ್ದುಪಡಿಗಾಗಿ ತಪ್ಪು ವರ್ಗ ಆಯ್ಕೆ ಮಾಡುವುದು</li><li>ಹಳೆಯ ಕಾರ್ಡ್ ವಿವರಗಳನ್ನು ನೀಡದಿರುವುದು</li><li>ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸದೆ ಕಾಯುತ್ತಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ರೇಷನ್ ಕಾರ್ಡ್ ಹೆಸರು ತಿದ್ದುಪಡಿ, ration card name correction, ರೇಷನ್ ಕಾರ್ಡ್‌ನಲ್ಲಿ ತಪ್ಪು ಹೆಸರು ಸರಿಪಡಿಸುವುದು ಹೇಗೆ ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಇದು ಉತ್ತರ. ಆಧಾರ್‌ನಲ್ಲಿರುವ ಹೆಸರಿನ ಕಾಗುಣಿತವನ್ನೇ ಬಳಸುವುದು ತಿದ್ದುಪಡಿ ತಿರಸ್ಕಾರವನ್ನು ತಪ್ಪಿಸುತ್ತದೆ.</p>",
+  "steps": [
+   {
+    "heading": "ತಿದ್ದುಪಡಿ ಆಯ್ಕೆಮಾಡಿ",
+    "text": "ಪೋರ್ಟಲ್/CSCಯಲ್ಲಿ ಹೆಸರು ತಿದ್ದುಪಡಿ ಅರ್ಜಿ ತೆರೆಯಿರಿ."
+   },
+   {
+    "heading": "ಪುರಾವೆ ಲಗತ್ತಿಸಿ",
+    "text": "ಸರಿಯಾದ ಹೆಸರಿರುವ ಆಧಾರ್‌ನಂತಹ ದಾಖಲೆಯನ್ನು ಲಗತ್ತಿಸಿ."
+   },
+   {
+    "heading": "ಸಲ್ಲಿಸಿ",
+    "text": "ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ ಪಡೆದು ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "heading": "ಹೆಸರು ಹೇಗೆ ಬರೆಯಬೇಕು ನಿರ್ಧರಿಸಿ",
+    "text": "ಆಧಾರ್‌ನಲ್ಲಿರುವಂತೆಯೇ ಹೆಸರು ನಮೂದಿಸಿ — ವ್ಯತ್ಯಾಸವಿದ್ದರೆ ಅರ್ಜಿ ನಿಲ್ಲಬಹುದು"
+   },
+   {
+    "heading": "ತಿದ್ದುಪಡಿ ಸ್ವೀಕೃತಿ ಪಡೆಯಿರಿ",
+    "text": "ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ ಉಳಿಸಿಕೊಳ್ಳಿ"
+   },
+   {
+    "heading": "ನವೀಕರಿಸಿದ ಕಾರ್ಡ್ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಹೊಸ ಕಾರ್ಡ್ ಸಿಕ್ಕ ನಂತರ ಹೆಸರು ಸರಿಯಾಗಿದೆಯೇ ಖಚಿತಪಡಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ಆಧಾರ್ ಕಾರ್ಡ್",
+   "ಪ್ರಸ್ತುತ ರೇಷನ್ ಕಾರ್ಡ್",
+   "ಹೆಸರು ಪುರಾವೆ ದಾಖಲೆ"
+  ],
+  "eligibility": [
+   {
+    "label": "ಅರ್ಜಿದಾರ",
+    "value": "ಕಾರ್ಡ್‌ನಲ್ಲಿ ತಿದ್ದುಪಡಿ ಬೇಕಾದ ಸದಸ್ಯ"
+   },
+   {
+    "label": "ಪುರಾವೆ",
+    "value": "ಸರಿಯಾದ ಹೆಸರಿರುವ ಆಧಾರ್ ಅಥವಾ ಇತರೆ ಅಧಿಕೃತ ದಾಖಲೆ"
+   },
+   {
+    "label": "ಪ್ರಸ್ತುತ ಕಾರ್ಡ್",
+    "value": "ತಿದ್ದುಪಡಿಗೆ ಪ್ರಸ್ತುತ ಪಡಿತರ ಚೀಟಿ ವಿವರಗಳು"
+   },
+   {
+    "label": "ವಿಳಾಸ",
+    "value": "ಪ್ರಸ್ತುತ ವಿಳಾಸದ ವಿವರಗಳು"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಎಷ್ಟು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ?",
+    "a": "ಸಮಯಾವಧಿ ಇಲಾಖೆ ಪ್ರಕಟಿಸುತ್ತದೆ; ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "q": "ಹೆಸರು ತಿದ್ದುಪಡಿಗೆ ಎಷ್ಟು ಸಮಯ?",
+    "a": "ಪರಿಶೀಲನೆ ಮುಗಿದ ನಂತರ ತಿದ್ದುಪಡಿ ಪ್ರತಿಬಿಂಬಿಸುತ್ತದೆ. ಅರ್ಜಿ ಸಂಖ್ಯೆಯಿಂದ ಸ್ಥಿತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ."
+   },
+   {
+    "q": "ಮದುವೆಯ ನಂತರ ಹೆಸರು ಬದಲಾವಣೆಗೆ ಏನು ಬೇಕು?",
+    "a": "ವಿವಾಹ ದಾಖಲೆ ಮತ್ತು ಆಧಾರ್‌ನಲ್ಲಿ ನವೀಕರಿಸಿದ ಹೆಸರಿನ ವಿವರಗಳನ್ನು ಜೊತೆಗೆ ನೀಡಿ. ಪ್ರಸ್ತುತ ನಿಯಮವನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "q": "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಆಗುತ್ತದೆಯೇ?",
+    "a": "ಲಭ್ಯತೆಯನ್ನು ಆಹಾರ ಇಲಾಖೆ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಡಿ; ಇಲ್ಲದಿದ್ದರೆ CSC/ತಾಲೂಕು ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "q": "ತಿದ್ದುಪಡಿ ತಿರಸ್ಕೃತವಾದರೆ?",
+    "a": "ತಿರಸ್ಕಾರ ಕಾರಣವನ್ನು ಓದಿ, ಅದಕ್ಕೆ ಬೇಕಾದ ದಾಖಲೆಯೊಂದಿಗೆ ಮತ್ತೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+   }
+  ],
+  "official_url": "https://ahara.karnataka.gov.in/",
+  "official_label": "ಆಹಾರ ಇಲಾಖೆ ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.777Z",
+  "updated_at": "2026-12-27T17:43:16.359Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 7,
+ "fields": {
+  "article": 3,
+  "language": "kn",
+  "title": "ಹೊಸ ರೇಷನ್ ಕಾರ್ಡ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ?",
+  "slug": "new-ration-card",
+  "summary": "ಹೊಸ ಪಡಿತರ ಚೀಟಿಗೆ (ರೇಷನ್ ಕಾರ್ಡ್) ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಅರ್ಹತೆ, ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಮತ್ತು ವಿಧಾನ — ಅಧಿಕೃತ ಮಾಹಿತಿಯೊಂದಿಗೆ.",
+  "meta_title": "ಹೊಸ ರೇಷನ್ ಕಾರ್ಡ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ? | kannada.life",
+  "meta_description": "ಹೊಸ ಪಡಿತರ ಚೀಟಿಗೆ (ರೇಷನ್ ಕಾರ್ಡ್) ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಅರ್ಹತೆ, ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಮತ್ತು ವಿಧಾನ — ಅಧಿಕೃತ ಮಾಹಿತಿಯೊಂದಿಗೆ.",
+  "body": "<p>ಹೊಸ ಪಡಿತರ ಚೀಟಿಗೆ (ರೇಷನ್ ಕಾರ್ಡ್) ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಅರ್ಹತೆ, ಬೇಕಾಗುವ ದಾಖಲೆಗಳು ಮತ್ತು ವಿಧಾನ — ಅಧಿಕೃತ ಮಾಹಿತಿಯೊಂದಿಗೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://ahara.karnataka.gov.in/'>Karnataka Ahara (Food Dept)</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಪಡಿತರ ಚೀಟಿ (ರೇಷನ್ ಕಾರ್ಡ್) ಕುಟುಂಬದ ಆಹಾರ ಭದ್ರತೆ ಮತ್ತು ಗುರುತಿನ ಪ್ರಮುಖ ದಾಖಲೆ. ಹೊಸ ಕಾರ್ಡ್‌ಗೆ ಅರ್ಜಿಯ ಮೊದಲು ಅರ್ಹತೆ ಮತ್ತು ಕುಟುಂಬದ ಸದಸ್ಯರ ವಿವರಗಳನ್ನು ಸರಿಯಾಗಿ ಸಿದ್ಧಪಡಿಸಬೇಕು. ತಪ್ಪು ವಿವರಗಳು ಅರ್ಜಿ ವಿಳಂಬಕ್ಕೆ ಕಾರಣವಾಗುತ್ತವೆ, ಆದ್ದರಿಂದ ಕೆಳಗಿನ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯನ್ನು ಬಳಸಿ.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಕುಟುಂಬ ಸದಸ್ಯರ ವಿವರ ತಪ್ಪಾಗಿ ನಮೂದಿಸುವುದು</li><li>ವಿಳಾಸ ಪುರಾವೆ ಇಲ್ಲದಿರುವುದು</li><li>ಆಧಾರ್ ವಿವರಗಳಲ್ಲಿ ಹೆಸರು ಹೊಂದಾಣಿಕೆ ಇಲ್ಲದಿರುವುದು</li><li>ಅರ್ಹತಾ ಮಾನದಂಡವನ್ನು ಪರಿಶೀಲಿಸದೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು</li><li>ತಿದ್ದುಪಡಿ ಸಂದೇಶವನ್ನು ಗಮನಿಸದಿರುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಹೊಸ ರೇಷನ್ ಕಾರ್ಡ್ ಅರ್ಜಿ, new ration card apply Karnataka, ರೇಷನ್ ಕಾರ್ಡ್‌ಗೆ ಅರ್ಜಿ ಹೇಗೆ ಮತ್ತು ration card eligibility ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಮಾರ್ಗದರ್ಶಿ ಉಪಯುಕ್ತ. ಕುಟುಂಬದ ಎಲ್ಲಾ ಸದಸ್ಯರ ವಿವರಗಳನ್ನು ಸರಿಯಾಗಿ ನೀಡುವುದೇ ಅರ್ಜಿ ವೇಗವಾಗಿ ಮುನ್ನಡೆಯುವ ದಾರಿ.</p>",
+  "steps": [
+   {
+    "heading": "ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ",
+    "text": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪ್ರಸ್ತುತ ಮಾನದಂಡಗಳನ್ನು ಓದಿ."
+   },
+   {
+    "heading": "ದಾಖಲೆಗಳು ಸಿದ್ಧಮಾಡಿ",
+    "text": "ಕುಟುಂಬ ಸದಸ್ಯರ ವಿವರಗಳು ಮತ್ತು ವಿಳಾಸ ಪುರಾವೆ ಸಿದ್ಧವಾಗಿರಲಿ."
+   },
+   {
+    "heading": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+    "text": "ಆಹಾರ ಇಲಾಖೆ / CSC ಕೇಂದ್ರದ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "heading": "ಸ್ವೀಕೃತಿ ಪಡೆಯಿರಿ",
+    "text": "ಅರ್ಜಿ ಸಂಖ್ಯೆ ಪಡೆದು ಸ್ಥಿತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ."
+   },
+   {
+    "heading": "ಕುಟುಂಬ ಸಮೀಕ್ಷೆ/ವಿವರ ಸಿದ್ಧಮಾಡಿ",
+    "text": "ಹೊಸ ಸದಸ್ಯ ಸೇರ್ಪಡೆ ಅಥವಾ ವಿಝಣೆ ಇದ್ದರೆ ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಜೊತೆಗೆ ಇಡಿ"
+   },
+   {
+    "heading": "ಅರ್ಜಿ ಕೇಂದ್ರ ಆಯ್ಕೆಮಾಡಿ",
+    "text": "ಆಹಾರ ಇಲಾಖೆ ಕಚೇರಿ ಅಥವಾ CSC ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ"
+   }
+  ],
+  "documents": [
+   "ಆಧಾರ್ ಕಾರ್ಡ್ (ಕುಟುಂಬದ ಎಲ್ಲರ)",
+   "ವಿಳಾಸ ಪುರಾವೆ",
+   "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (ಅಗತ್ಯವಿದ್ದರೆ)"
+  ],
+  "eligibility": [
+   {
+    "label": "ನಿವಾಸ",
+    "value": "ಕರ್ನಾಟಕದಲ್ಲಿ ನಿವಾಸಿಯಾಗಿರುವುದು"
+   },
+   {
+    "label": "ಕುಟುಂಬ ವಿವರ",
+    "value": "ಕುಟುಂಬದ ಎಲ್ಲಾ ಸದಸ್ಯರ ವಿವರಗಳು (ಹೆಸರು, ವಯಸ್ಸು, ಸಂಬಂಧ)"
+   },
+   {
+    "label": "ಆದಾಯ ಮಾನದಂಡ",
+    "value": "ಪ್ರಸ್ತುತ ಮಾನದಂಡ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ"
+   },
+   {
+    "label": "ಈಗಾಗಲೇ ಕಾರ್ಡ್ ಇಲ್ಲದಿರುವುದು",
+    "value": "ಈಗಾಗಲೇ ಪಡಿತರ ಚೀಟಿ ಇಲ್ಲದ ಕುಟುಂಬಗಳಿಗೆ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಸಲ್ಲಿಸಬಹುದೇ?",
+    "a": "ಲಭ್ಯತೆಯನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ; ಇಲ್ಲದಿದ್ದರೆ CSC/ತಾಲೂಕು ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಿ."
+   },
+   {
+    "q": "ಹೊಸ ಕಾರ್ಡ್‌ಗೆ ಎಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?",
+    "a": "ಆಹಾರ ಇಲಾಖೆ ಪೋರ್ಟಲ್‌ನ ಸೂಚನೆಯಂತೆ ಆನ್‌ಲೈನ್ ಅಥವಾ CSC/ತಾಲೂಕು ಕಚೇರಿಯಲ್ಲಿ ಸಲ್ಲಿಸಬಹುದು. ಪ್ರಸ್ತುತ ಲಭ್ಯವಿರುವ ಮಾರ್ಗವನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "q": "ಆಧಾರ್ ಕಡ್ಡಾಯವೇ?",
+    "a": "ಕುಟುಂಬ ಸದಸ್ಯರ ಗುರುತಿಗೆ ಆಧಾರ್ ವಿವರಗಳನ್ನು ಕೇಳಲಾಗುತ್ತದೆ. ಪ್ರಸ್ತುತ ನಿಯಮವನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ."
+   },
+   {
+    "q": "ಕಾರ್ಡ್ ಯಾವಾಗ ಸಿಗುತ್ತದೆ?",
+    "a": "ಪರಿಶೀಲನೆ ಪ್ರಕ್ರಿಯೆ ಮುಗಿದ ನಂತರ ಅಧಿಸೂಚನೆ/ಸ್ಥಿತಿ ಪ್ರಕಾರ ಕಾರ್ಡ್ ಅಥವಾ ವಿವರ ದೊರೆಯುತ್ತದೆ. ಅರ್ಜಿ ಸಂಖ್ಯೆಯಿಂದ ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ."
+   },
+   {
+    "q": "ಹಳೆಯ ಕಾರ್ಡ್ ಇದ್ದರೆ ಹೊಸ ಅರ್ಜಿ ಹಾಕಬಹುದೇ?",
+    "a": "ಈಗಾಗಲೇ ಕಾರ್ಡ್ ಇದ್ದರೆ ಅದರ ತಿದ್ದುಪಡಿ/ಸೇರ್ಪಡೆ ಪ್ರಕ್ರಿಯೆಯನ್ನೇ ಅನುಸರಿಸಬೇಕು. ಹೊಸ ಅರ್ಜಿ ಎರಡನೇ ಕಾರ್ಡ್‌ಗೆ ಕಾರಣವಾಗಬಹುದು — ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+   }
+  ],
+  "official_url": "https://ahara.karnataka.gov.in/",
+  "official_label": "ಆಹಾರ ಇಲಾಖೆ ಪೋರ್ಟಲ್",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.742Z",
+  "updated_at": "2026-12-27T17:43:16.352Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 4,
+ "fields": {
+  "article": 2,
+  "language": "kn",
+  "title": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ",
+  "slug": "seva-sindhu-apply",
+  "summary": "ವಿವಿಧ ಸರ್ಕಾರಿ ಸೇವೆಗಳಿಗೆ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು. ಖಾತೆ ತೆರೆಯುವುದು, ಸೇವೆ ಆಯ್ಕೆ ಮತ್ತು ಅರ್ಜಿ ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ವಿಧಾನ ಇಲ್ಲಿದೆ.",
+  "meta_title": "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ | kannada.life",
+  "meta_description": "ವಿವಿಧ ಸರ್ಕಾರಿ ಸೇವೆಗಳಿಗೆ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು. ಖಾತೆ ತೆರೆಯುವುದು, ಸೇವೆ ಆಯ್ಕೆ ಮತ್ತು ಅರ್ಜಿ ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ವಿಧಾನ ಇಲ್ಲಿದೆ.",
+  "body": "<p>ವಿವಿಧ ಸರ್ಕಾರಿ ಸೇವೆಗಳಿಗೆ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು. ಖಾತೆ ತೆರೆಯುವುದು, ಸೇವೆ ಆಯ್ಕೆ ಮತ್ತು ಅರ್ಜಿ ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕ್ ಮಾಡುವ ವಿಧಾನ ಇಲ್ಲಿದೆ.</p><p>ಈ ಮಾರ್ಗದರ್ಶಿಯ ಎಲ್ಲಾ ಮಾಹಿತಿಯನ್ನು <a href='https://sevasindhu.karnataka.gov.in/'>Seva Sindhu</a> ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ದಿನಾಂಕ/ಶುಲ್ತ/ಅರ್ಹತೆ ಬದಲಾದರೆ ಘೋಷಣೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ.</p>\n<!-- expanded-v1 -->\n<h2>ತಿಳಿದುಕೊಳ್ಳಬೇಕಾದ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ</h2>\n<p>ಸೇವಾ ಸಿಂಧು ಎನ್ನುವುದು ಕರ್ನಾಟಕದ ವಿವಿಧ ಇಲಾಖೆಗಳ ಸೇವೆಗಳನ್ನು ಒಂದೇ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೀಡುವ ವ್ಯವಸ್ಥೆ. ಪ್ರಮಾಣಪತ್ರಗಳು, ಪರವಾನಗಿಗಳು ಮತ್ತು ಅನೇಕ ಅರ್ಜಿಗಳನ್ನು ಇಲ್ಲಿಂದ ಸಲ್ಲಿಸಬಹುದು. ಒಂದು ಖಾತೆ ತೆರೆದರೆ ಸಾಕು — ನಂತರದ ಅರ್ಜಿಗಳಿಗೆ ಅದೇ ಲಾಗಿನ್ ಬಳಸಬಹುದು. ಅರ್ಜಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಂಡರೆ ಸ್ಥಿತಿಯನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ಟ್ರ್ಯಾಕ್ ಮಾಡಬಹುದು.</p>\n<h2>ಶುಲ್ಕ ಮತ್ತು ಸಮಯಾವಧಿ</h2>\n<p>ಶುಲ್ತವು ಸೇವೆ ಮತ್ತು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸುವ ಶುಲ್ಕವನ್ನೇ ಪಾವತಿಸಿ — ಮಧ್ಯವರ್ತಿ ಅಥವಾ ಏಜೆಂಟ್‌ಗೆ ಹೆಚ್ಚುವರಿ ಹಣ ಕೊಡಬೇಡಿ. ಪಾವತಿಯ SME/ರಶೀದಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ. ಅನುಮೋದನೆ ಅಥವಾ ಪಾವತಿಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ ಇಲಾಖೆಯ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ನೀಡಲಾಗುತ್ತದೆ; ಅದೇ ಸಮಯವನ್ನು ನಂಬಿ, ವದಂತಿಗಳನ್ನು ಅಲ್ಲ. ನಿಮ್ಮ ಅರ್ಜಿಯ ಪ್ರಗತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲಿನ “Track Application / Status” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಬಳಸಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪರಿಶೀಲಿಸಬಹುದು. ಸ್ಥಿತಿ ದೀರ್ಘಕಾಲ ಬದಲಾಗದಿದ್ದರೆ, ಅರ್ಜಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಸಂಬಂಧಿತ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.</p>\n<h2>ಸಾಮಾನ್ಯ ತಪ್ಪುಗಳು — ಇವುಗಳನ್ನು ತಪ್ಪಿಸಿ</h2>\n<ul><li>ಗಡುವು ಮುಗಿದ ನಂತರ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಪ್ರಯತ್ನಿಸುವುದು</li><li>ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ದಾಖಲೆಗಳು ಮಸುಕಾಗಿರುವುದು</li><li>ತಪ್ಪು ಸೇವೆ/ಇಲಾಖೆ ಆಯ್ಕೆ ಮಾಡುವುದು</li><li>ಅರ್ಜಿ ಸಂಖ್ಯೆ ಕಳೆದುಕೊಳ್ಳುವುದು</li><li>ತಿದ್ದುಪಡಿ ಅವಧಿಯನ್ನು ಮಿಸ್ ಮಾಡಿಕೊಳ್ಳುವುದು</li></ul>\n<!-- kw-v1 -->\n<h2>ಇನ್ನಷ್ಟು ಸಹಾಯಕ ಮಾಹಿತಿ</h2>\n<p>ಸೇವಾ ಸಿಂಧು ಅರ್ಜಿ, Seva Sindhu online apply, ಸೇವಾ ಸಿಂಧು ಲಾಗಿನ್ ಮತ್ತು Seva Sindhu application tracking ಎಂಬ ಹುಡುಕಾಟಗಳಿಗೆ ಈ ಪುಟ ಉತ್ತರ ನೀಡುತ್ತದೆ. ಒಮ್ಮೆ ಖಾತೆ ತೆರೆದರೆ ಪ್ರಮಾಣಪತ್ರಗಳಿಂದ ಹಿಡಿದು ಇಲಾಖಾ ಸೇವೆಗಳವರೆಗೆ ಅನೇಕ ಸೇವೆಗಳಿಗೆ ಅದೇ ಖಾತೆ ಬಳಸಬಹುದು. ಅರ್ಜಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಂಡರೆ ಯಾವಾಗ ಬೇಕಾದರೂ ಸ್ಥಿತಿ ನೋಡಬಹುದು.</p>",
+  "steps": [
+   {
+    "heading": "ಖಾತೆ ತೆರೆಯಿರಿ",
+    "text": "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಬಳಸಿ ನೋಂದಾಯಿಸಿ ಮತ್ತು OTP ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "heading": "ಸೇವೆ ಆಯ್ಕೆಮಾಡಿ",
+    "text": "ನಿಮಗೆ ಬೇಕಾದ ಇಲಾಖೆ ಮತ್ತು ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+   },
+   {
+    "heading": "ಫಾರ್ಮ್ ಭರ್ತಿಮಾಡಿ",
+    "text": "ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+   },
+   {
+    "heading": "ಸಲ್ಲಿಸಿ ಮತ್ತು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+    "text": "ಅರ್ಜಿ ಸಂಖ್ಯೆ ಉಳಿಸಿಕೊಳ್ಳಿ; ಸ್ಥಿತಿಯನ್ನು ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ನೋಡಿ."
+   },
+   {
+    "heading": "ಅರ್ಜಿ ಸಂಖ್ಯೆ ಉಳಿಸಿಕೊಳ್ಳಿ",
+    "text": "ಪ್ರತಿ ಅರ್ಜಿಯ ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆಯನ್ನು ನೋಟ್ ಮಾಡಿ ಅಥವಾ ಫೋಟೋ ತೆಗೆದಿಡಿ"
+   },
+   {
+    "heading": "ಸ್ಥಿತಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+    "text": "Track Application ನಲ್ಲಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪ್ರಗತಿ ನೋಡಬಹುದು"
+   },
+   {
+    "heading": "ತಿದ್ದುಪಡಿ ಸಂದೇಶಗಳನ್ನು ಗಮನಿಸಿ",
+    "text": "ದೋಷ ಕಂಡುಬಂದರೆ ಪೋರ್ಟಲ್ ಸೂಚಿಸುವ ಅವಧಿಯೊಳಗೆ ತಿದ್ದುಪಡಿ ಮಾಡಿ"
+   }
+  ],
+  "documents": [
+   "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+   "ಆಧಾರ್ ವಿವರಗಳು",
+   "ಅಗತ್ಯ ದಾಖಲೆಗಳ ಪ್ರತಿಗಳು"
+  ],
+  "eligibility": [
+   {
+    "label": "ಲಾಗಿನ್",
+    "value": "ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ಖಾತೆ ತೆರೆಯಿರಿ — OTP ಪರಿಶೀಲನೆ ಅಗತ್ಯ"
+   },
+   {
+    "label": "ದಾಖಲೆಗಳು",
+    "value": "ಪ್ರತಿ ಸೇವೆಗೆ ಬೇಕಾದ ದಾಖಲೆಗಳ ಪಟ್ಟಿ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ತೋರಿಸಲಾಗುತ್ತದೆ"
+   },
+   {
+    "label": "ಶುಲ್ಕ",
+    "value": "ಸೇವೆವಾರು ಶುಲ್ಕ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಮೂದಿಸಲಾಗುತ್ತದೆ; ಆಯ್ಕೆ ಮಾಡುವಾಗ ನೋಡಿ"
+   },
+   {
+    "label": "ಅರ್ಹತೆ",
+    "value": "ಸೇವಾವಾರು ಮಾನದಂಡಗಳು ಬೇರೆ ಬೇರೆಯಾಗಿರಬಹುದು — ಅರ್ಜಿಯ ಮೊದಲು ಓದಿ"
+   }
+  ],
+  "faqs": [
+   {
+    "q": "ಶುಲ್ಕ ಎಷ್ಟು?",
+    "a": "ಪ್ರತಿ ಸೇವೆಯ ಶುಲ್ಕ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ತೋರಿಸಲಾಗುತ್ತದೆ."
+   },
+   {
+    "q": "ಅರ್ಜಿ ಸ್ಥಿತಿ ಎಲ್ಲಿದೆ?",
+    "a": "“Track Application” ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ಹಾಕಿ ನೋಡಿ."
+   },
+   {
+    "q": "ಖಾತೆ ತೆರೆಯಲು ಏನು ಬೇಕು?",
+    "a": "ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಸಾಕು. ನೋಂದಣಿ ನಂತರ OTP ಪರಿಶೀಲನೆ ಮಾಡಿದರೆ ಖಾತೆ ಸಿದ್ಧ. ಆಧಾರ್ ವಿವರಗಳನ್ನು ಅಗತ್ಯವಿದ್ದಾಗ ಸೇರಿಸಿ."
+   },
+   {
+    "q": "ಅರ್ಜಿ ಸ್ಥಿತಿ ಎಲ್ಲಿ ನೋಡುವುದು?",
+    "a": "ಪೋರ್ಟಲ್‌ನ Track Application ವಿಭಾಗದಲ್ಲಿ ಅರ್ಜಿ ಸಂಖ್ಯೆ ನಮೂದಿಸಿದರೆ ಪ್ರಸ್ತುತ ಹಂತ ಕಾಣುತ್ತದೆ."
+   },
+   {
+    "q": "ಶುಲ್ಕವನ್ನು ಹೇಗೆ ಪಾವತಿಸುವುದು?",
+    "a": "ಪಾವತಿ ಮಾರ್ಗಗಳು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ. ಪಾವತಿ ರಶೀದಿ ಮತ್ತು ಅರ್ಜಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "q": "CSC ಕೇಂದ್ರದಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ?",
+    "a": "ಅನೇಕ ಸೇವೆಗಳನ್ನು ಹತ್ತಿರದ CSC/ಕರ್ನಾಟಕ ವನ್ ಕೇಂದ್ರಗಳಲ್ಲಿಯೂ ಸಲ್ಲಿಸಬಹುದು. ಶುಲ್ಕ ಮತ್ತು ದಾಖಲೆ ಪಟ್ಟಿಯನ್ನು ಮೊದಲು ಕೇಳಿ ತಿಳಿದುಕೊಳ್ಳಿ."
+   }
+  ],
+  "official_url": "https://sevasindhu.karnataka.gov.in/",
+  "official_label": "ಸೇವಾ ಸಿಂಧುಗೆ ಹೋಗಿ",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "published",
+  "publish_at": null,
+  "published_at": "2026-12-25T18:59:05.576Z",
+  "last_verified_at": "2026-12-27T16:29:05.409Z",
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.673Z",
+  "updated_at": "2026-12-27T17:43:16.341Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 28,
+ "fields": {
+  "article": 18,
+  "language": "hi",
+  "title": "[HI draft] How to Use DigiLocker — Full Guide",
+  "slug": "digilocker-guide",
+  "summary": "",
+  "meta_title": "",
+  "meta_description": "",
+  "body": "",
+  "steps": [],
+  "documents": [],
+  "eligibility": [],
+  "faqs": [],
+  "official_url": "",
+  "official_label": "",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "draft",
+  "publish_at": null,
+  "published_at": null,
+  "last_verified_at": null,
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.322Z",
+  "updated_at": "2026-12-25T18:59:06.322Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 20,
+ "fields": {
+  "article": 12,
+  "language": "hi",
+  "title": "[HI draft] How to Apply for the SSP Scholarship",
+  "slug": "ssp-scholarship-apply",
+  "summary": "",
+  "meta_title": "",
+  "meta_description": "",
+  "body": "",
+  "steps": [],
+  "documents": [],
+  "eligibility": [],
+  "faqs": [],
+  "official_url": "",
+  "official_label": "",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "draft",
+  "publish_at": null,
+  "published_at": null,
+  "last_verified_at": null,
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:06.100Z",
+  "updated_at": "2026-12-25T18:59:06.100Z"
+ }
+},
+{
+ "model": "articles.articletranslation",
+ "pk": 6,
+ "fields": {
+  "article": 2,
+  "language": "hi",
+  "title": "[HI draft] How to Apply on the Seva Sindhu Portal",
+  "slug": "seva-sindhu-apply",
+  "summary": "",
+  "meta_title": "",
+  "meta_description": "",
+  "body": "",
+  "steps": [],
+  "documents": [],
+  "eligibility": [],
+  "faqs": [],
+  "official_url": "",
+  "official_label": "",
+  "job_department": "",
+  "job_posts": "",
+  "job_qualification": "",
+  "job_apply_start": null,
+  "job_last_date": null,
+  "job_exam_date": null,
+  "status": "draft",
+  "publish_at": null,
+  "published_at": null,
+  "last_verified_at": null,
+  "next_review_at": null,
+  "reviewed_by": null,
+  "created_at": "2026-12-25T18:59:05.701Z",
+  "updated_at": "2026-12-25T18:59:05.701Z"
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 21,
+ "fields": {
+  "article": 21,
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5",
+  "publisher": "Adda247 (via Google News)",
+  "source_date": null,
+  "checked_at": "2026-12-27T17:44:14.264Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 15,
+ "fields": {
+  "article": 15,
+  "url": "https://www.digilocker.gov.in/",
+  "publisher": "DigiLocker (Govt of India)",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.192Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 16,
+ "fields": {
+  "article": 16,
+  "url": "https://www.digilocker.gov.in/",
+  "publisher": "DigiLocker (Govt of India)",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.223Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 18,
+ "fields": {
+  "article": 18,
+  "url": "https://www.digilocker.gov.in/",
+  "publisher": "DigiLocker (Govt of India)",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.286Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 8,
+ "fields": {
+  "article": 8,
+  "url": "https://kea.kar.nic.in/",
+  "publisher": "KEA Karnataka",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.928Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 10,
+ "fields": {
+  "article": 10,
+  "url": "https://kea.kar.nic.in/",
+  "publisher": "KEA Karnataka",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.995Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 14,
+ "fields": {
+  "article": 14,
+  "url": "https://cetonline.karnataka.gov.in/",
+  "publisher": "KEA Karnataka",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.162Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 9,
+ "fields": {
+  "article": 9,
+  "url": "https://kpsc.kar.nic.in/",
+  "publisher": "KPSC Karnataka",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.959Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 3,
+ "fields": {
+  "article": 3,
+  "url": "https://ahara.karnataka.gov.in/",
+  "publisher": "Karnataka Ahara (Food Dept)",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.731Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 4,
+ "fields": {
+  "article": 4,
+  "url": "https://ahara.karnataka.gov.in/",
+  "publisher": "Karnataka Ahara (Food Dept)",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.767Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 11,
+ "fields": {
+  "article": 11,
+  "url": "https://ksp.karnataka.gov.in/",
+  "publisher": "Karnataka State Police",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.031Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 20,
+ "fields": {
+  "article": 20,
+  "url": "https://www.npci.org.in/",
+  "publisher": "NPCI",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.380Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 6,
+ "fields": {
+  "article": 6,
+  "url": "https://pmkisan.gov.in/",
+  "publisher": "PM-KISAN (Govt of India)",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.832Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 12,
+ "fields": {
+  "article": 12,
+  "url": "https://ssp.postmatric.karnataka.gov.in/",
+  "publisher": "SSP Karnataka",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.070Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 13,
+ "fields": {
+  "article": 13,
+  "url": "https://ssp.postmatric.karnataka.gov.in/",
+  "publisher": "SSP Karnataka",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.131Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 2,
+ "fields": {
+  "article": 2,
+  "url": "https://sevasindhu.karnataka.gov.in/",
+  "publisher": "Seva Sindhu",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.661Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 5,
+ "fields": {
+  "article": 5,
+  "url": "https://sevasindhu.karnataka.gov.in/",
+  "publisher": "Seva Sindhu",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.803Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 1,
+ "fields": {
+  "article": 1,
+  "url": "https://sevasindhu.karnataka.gov.in/",
+  "publisher": "Seva Sindhu / Karnataka WCD",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.596Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 22,
+ "fields": {
+  "article": 22,
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDRzMUpPVVhXUWdWaGEtTUNiQ1VvZmxyNER5WUhnSEpNdGptT1FySWFpS29pNVliVjBFUFlKc1pYUXFlRTM3Mlg4cHlfRHFzbUZvSG5Vekdpby1YU09tdldVU0l5b3RXdjEyMmpUMFFDdzJLOXJHS1RILUxmX0d0c0lNVnVFalFEb3pfSVhBU3dtdzVxeU9BY2pHY3oxQnpWSllfWlg4bXJ5bFg3c3lvUnYzOUlkUG5IdV90YVUya25DRkd5OVJ4RUNBZ9IB2AFBVV95cUxPOXM4WEN4RTdIRmo2cFh6TU9FSkh5Uy1mRktpRFU3amctWXNQaTMzT0J5Y19qblhxTnBKbGRIXzBITzhXenAzUzV4ekhNWEN5NGxmTkR6OS1mcjRQTDFGdVZReFdPWE9uOFI5TkVORnpHQjdfVHdxYnFIZ0pBdHloZ3AyaTV0OFhzUjl1T251T1RkZEZEUnVSS1BxblJGaG9zSVNSYzRjLUVfRDE0V3dkdk9aaE9WaWxkM2lXWm9qWTFUTHJQRVd1S2hRMVVSS0NnQ01aLTIxVXU?oc=5",
+  "publisher": "The New Indian Express (via Google News)",
+  "source_date": null,
+  "checked_at": "2026-12-27T17:44:14.280Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 7,
+ "fields": {
+  "article": 7,
+  "url": "https://uidai.gov.in/",
+  "publisher": "UIDAI",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:05.896Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 17,
+ "fields": {
+  "article": 17,
+  "url": "https://myaadhaar.uidai.gov.in/",
+  "publisher": "UIDAI",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.256Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.sourcereference",
+ "pk": 19,
+ "fields": {
+  "article": 19,
+  "url": "https://faq.whatsapp.com/",
+  "publisher": "WhatsApp Help Centre",
+  "source_date": null,
+  "checked_at": "2026-12-25T18:59:06.352Z",
+  "notification_no": ""
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 10,
+ "fields": {
+  "article": 21,
+  "language": "kn",
+  "title": "PU Lecturer ಅರ್ಜಿ ಕೊನೆಯ ದಿನಾಂಕ ಡಿಸೆಂಬರ್ 31 — ಇಂದೇ ಸಲ್ಲಿಸಿ, ಕಾಯಬೇಡಿ",
+  "slug": "pu-lecturer-last-date-dec-31-apply-today",
+  "summary": "PU Lecturer ಹುದ್ದೆಗಳ ಅರ್ಜಿ ಅವಧಿ ಡಿಸೆಂಬರ್ 31, 2026ಕ್ಕೆ ಕೊನೆಗೊಳ್ಳಲಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ (814 ಹುದ್ದೆಗಳು). ಕೊನೆಯ ನಿಮಿಷದ ಸರ್ವರ್ ನಿಧಾನವನ್ನು ತಪ್ಪಿಸಲು ಇಂದೇ (ಡಿಸೆಂಬರ್ 28) ಅಧಿಕೃತ ಸೂಚನೆಯಲ್ಲಿ ಅರ್ಹತೆ ಖಚಿತಪಡಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ, ಸ್ವೀಕೃತಿ ಪ್ರತಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.",
+  "body": "<p>PU Lecturer ಹುದ್ದೆಗಳ ಅರ್ಜಿ ಅವಧಿ ಡಿಸೆಂಬರ್ 31, 2026ಕ್ಕೆ ಕೊನೆಗೊಳ್ಳಲಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ (814 ಹುದ್ದೆಗಳು). ಕೊನೆಯ ನಿಮಿಷದ ಸರ್ವರ್ ನಿಧಾನವನ್ನು ತಪ್ಪಿಸಲು ಇಂದೇ (ಡಿಸೆಂಬರ್ 28) ಅಧಿಕೃತ ಸೂಚನೆಯಲ್ಲಿ ಅರ್ಹತೆ ಖಚಿತಪಡಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ, ಸ್ವೀಕೃತಿ ಪ್ರತಿಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.</p><p>ಮೂಲ: <a href='https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5'>https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5</a></p>",
+  "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5",
+  "published_at": "2026-12-28T05:20:00Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 9,
+ "fields": {
+  "article": 6,
+  "language": "kn",
+  "title": "ಬರ ಪರಿಹಾರ ₹5,000 ಜಮಾ ವರದಿ — ಹಣ ಬಂದಿಲ್ಲದಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು",
+  "slug": "karnataka-drought-relief-5000-41-lakh-farmers-check-account",
+  "summary": "ರಾಜ್ಯ ಸರ್ಕಾರ ₹5,000 ಬರ ಪರಿಹಾರವನ್ನು 41 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ರೈತರ ಬ್ಯಾಂಕ್ ಖಾತೆಗಳಿಗೆ DBT ಮೂಲಕ ಜಮಾ ಮಾಡಿದೆ ಎಂದು ಡಿಸೆಂಬರ್ 10ರ ವರದಿ ತಿಳಿಸುತ್ತದೆ. ಹಣ ಕಾಣದಿದ್ದರೆ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ/ಪಾಸ್‌ಬುಕ್ ಪರಿಶೀಲಿಸಿ, ಅರ್ಹತಾ ವಿವರಗಳನ್ನು ತಾಲೂಕು ಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯತ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",
+  "body": "<p>ರಾಜ್ಯ ಸರ್ಕಾರ ₹5,000 ಬರ ಪರಿಹಾರವನ್ನು 41 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ರೈತರ ಬ್ಯಾಂಕ್ ಖಾತೆಗಳಿಗೆ DBT ಮೂಲಕ ಜಮಾ ಮಾಡಿದೆ ಎಂದು ಡಿಸೆಂಬರ್ 10ರ ವರದಿ ತಿಳಿಸುತ್ತದೆ. ಹಣ ಕಾಣದಿದ್ದರೆ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ/ಪಾಸ್‌ಬುಕ್ ಪರಿಶೀಲಿಸಿ, ಅರ್ಹತಾ ವಿವರಗಳನ್ನು ತಾಲೂಕು ಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯತ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.</p><p>ಮೂಲ: <a href='https://newindianexpress.com/states/karnataka/2026/Dec/10/41l-farmers-got-rs-5000-drought-aid-says-karnataka-dty-cm-parameshwara'>https://newindianexpress.com/states/karnataka/2026/Dec/10/41l-farmers-got-rs-5000-drought-aid-says-karnataka-dty-cm-parameshwara</a></p>",
+  "source_url": "https://newindianexpress.com/states/karnataka/2026/Dec/10/41l-farmers-got-rs-5000-drought-aid-says-karnataka-dty-cm-parameshwara",
+  "published_at": "2026-12-28T05:15:00Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 8,
+ "fields": {
+  "article": 12,
+  "language": "kn",
+  "title": "SSP ವಿದ್ಯಾರ್ಥಿವೇತನ 2026–27: ಇಲಾಖೆವಾರು ಕೊನೆಯ ದಿನಾಂಕ Dec 30–31",
+  "slug": "ssp-scholarship-2026-27-department-last-dates-dec-30-31",
+  "summary": "SSP 2026–27ರಲ್ಲಿ ಎಲ್ಲ ಇಲಾಖೆಗಳಿಗೂ ಒಂದೇ ಕೊನೆಯ ದಿನಾಂಕ ಇಲ್ಲ — ನಿಮ್ಮ ಯೋಜನೆಯ ಇಲಾಖೆಯ ಮೇಲೆಯೇ ದಿನಾಂಕ ಅವಲಂಬಿತ. ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಮತ್ತು ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಸೇರಿ ಹಲವು ಯೋಜನೆಗಳ ಕೊನೆಯ ದಿನಾಂಕ ಡಿಸೆಂಬರ್ 31, 2026; ಅಲ್ಪಸಂಖ್ಯಾತ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು ಡಿಸೆಂಬರ್ 30 ಎಂದು ವರದಿ. ssp.karnataka.gov.in ನಲ್ಲಿ ನಿಮ್ಮ ಯೋಜನೆಯ ದಿನಾಂಕವನ್ನು ಇಂದೇ ಪರಿಶೀಲಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.",
+  "body": "<p>SSP 2026–27ರಲ್ಲಿ ಎಲ್ಲ ಇಲಾಖೆಗಳಿಗೂ ಒಂದೇ ಕೊನೆಯ ದಿನಾಂಕ ಇಲ್ಲ — ನಿಮ್ಮ ಯೋಜನೆಯ ಇಲಾಖೆಯ ಮೇಲೆಯೇ ದಿನಾಂಕ ಅವಲಂಬಿತ. ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಮತ್ತು ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಸೇರಿ ಹಲವು ಯೋಜನೆಗಳ ಕೊನೆಯ ದಿನಾಂಕ ಡಿಸೆಂಬರ್ 31, 2026; ಅಲ್ಪಸಂಖ್ಯಾತ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು ಡಿಸೆಂಬರ್ 30 ಎಂದು ವರದಿ. ssp.karnataka.gov.in ನಲ್ಲಿ ನಿಮ್ಮ ಯೋಜನೆಯ ದಿನಾಂಕವನ್ನು ಇಂದೇ ಪರಿಶೀಲಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ.</p><p>ಮೂಲ: <a href='https://ssp.karnataka.gov.in/'>https://ssp.karnataka.gov.in/</a></p>",
+  "source_url": "https://ssp.karnataka.gov.in/",
+  "published_at": "2026-12-28T05:10:00Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 7,
+ "fields": {
+  "article": 11,
+  "language": "kn",
+  "title": "KSP PST/ET ಕಾಲ್ ಲೆಟರ್ ಬಿಡುಗಡೆ — ದೈಹಿಕ ಪರೀಕ್ಷೆ Dec 18 ರಿಂದ Jan 14",
+  "slug": "ksp-pst-et-call-letter-physical-tests-dec-18-to-jan-14",
+  "summary": "KSP ಕಾನ್ಸ್ಟೇಬಲ್ PST/ET ಕಾಲ್ ಲೆಟರ್ cetonline.karnataka.gov.in ನಲ್ಲಿ ಲಭ್ಯವಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ದೈಹಿಕ ಪರೀಕ್ಷೆಗಳನ್ನು ಮೊದಲಿನ ವೇಳಾಪಟ್ಟಿಗಿಂತ ಬದಲಿಸಿ ಡಿಸೆಂಬರ್ 18, 2026ರಿಂದ ಜನವರಿ 14, 2027ರವರೆಗೆ ನಡೆಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ದಿನಾಂಕವನ್ನು ಕಾಲ್ ಲೆಟರ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ ಸಿದ್ಧತೆ ಮಾಡಿ.",
+  "body": "<p>KSP ಕಾನ್ಸ್ಟೇಬಲ್ PST/ET ಕಾಲ್ ಲೆಟರ್ cetonline.karnataka.gov.in ನಲ್ಲಿ ಲಭ್ಯವಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ದೈಹಿಕ ಪರೀಕ್ಷೆಗಳನ್ನು ಮೊದಲಿನ ವೇಳಾಪಟ್ಟಿಗಿಂತ ಬದಲಿಸಿ ಡಿಸೆಂಬರ್ 18, 2026ರಿಂದ ಜನವರಿ 14, 2027ರವರೆಗೆ ನಡೆಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ದಿನಾಂಕವನ್ನು ಕಾಲ್ ಲೆಟರ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ ಸಿದ್ಧತೆ ಮಾಡಿ.</p><p>ಮೂಲ: <a href='https://timesofindia.indiatimes.com/education/news/ksp-pst/et-call-letter-2026-released-at-cetonline-karnataka-gov-in-physical-test-rescheduled-direct-link-to-download-hall-tickets-here/articleshow/136751941.cms'>https://timesofindia.indiatimes.com/education/news/ksp-pst/et-call-letter-2026-released-at-cetonline-karnataka-gov-in-physical-test-rescheduled-direct-link-to-download-hall-tickets-here/articleshow/136751941.cms</a></p>",
+  "source_url": "https://timesofindia.indiatimes.com/education/news/ksp-pst/et-call-letter-2026-released-at-cetonline-karnataka-gov-in-physical-test-rescheduled-direct-link-to-download-hall-tickets-here/articleshow/136751941.cms",
+  "published_at": "2026-12-28T05:05:00Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 6,
+ "fields": {
+  "article": 14,
+  "language": "kn",
+  "title": "KCET 2027 ಪರೀಕ್ಷೆ ಏಪ್ರಿಲ್ 16–17ಕ್ಕೆ — ಜನವರಿ 10ರಿಂದ ಅರ್ಜಿ",
+  "slug": "kea-cet-2027-exam-dates-april-16-17-apply-from-jan-10",
+  "summary": "KEA UGCET (KCET) 2027 ಪರೀಕ್ಷೆ ಏಪ್ರಿಲ್ 16 ಮತ್ತು 17, 2027ರಂದು ನಡೆಯಲಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ; ಕನ್ನಡ ಭಾಷಾ ಪರೀಕ್ಷೆ ಏಪ್ರಿಲ್ 15ಕ್ಕೆ. ಅರ್ಜಿ ಜನವರಿ 10, 2027ರಿಂದ ಪ್ರಾರಂಭವಾಗಲಿದೆ. ವಿಷಯವಾರು ವೇಳಾಪಟ್ಟಿಯನ್ನು cetonline.karnataka.gov.in ನಲ್ಲಿ ಅಧಿಕೃತ ಸೂಚನೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",
+  "body": "<p>KEA UGCET (KCET) 2027 ಪರೀಕ್ಷೆ ಏಪ್ರಿಲ್ 16 ಮತ್ತು 17, 2027ರಂದು ನಡೆಯಲಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ; ಕನ್ನಡ ಭಾಷಾ ಪರೀಕ್ಷೆ ಏಪ್ರಿಲ್ 15ಕ್ಕೆ. ಅರ್ಜಿ ಜನವರಿ 10, 2027ರಿಂದ ಪ್ರಾರಂಭವಾಗಲಿದೆ. ವಿಷಯವಾರು ವೇಳಾಪಟ್ಟಿಯನ್ನು cetonline.karnataka.gov.in ನಲ್ಲಿ ಅಧಿಕೃತ ಸೂಚನೆಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.</p><p>ಮೂಲ: <a href='https://indianexpress.com/article/education/kea-ugcet-2027-exam-dates-out-april-16-17-application-form-january-10-cetonline-karnataka-gov-in-11019692'>https://indianexpress.com/article/education/kea-ugcet-2027-exam-dates-out-april-16-17-application-form-january-10-cetonline-karnataka-gov-in-11019692</a></p>",
+  "source_url": "https://indianexpress.com/article/education/kea-ugcet-2027-exam-dates-out-april-16-17-application-form-january-10-cetonline-karnataka-gov-in-11019692",
+  "published_at": "2026-12-28T05:00:00Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 5,
+ "fields": {
+  "article": 8,
+  "language": "kn",
+  "title": "ಶಿಕ್ಷಕ ನೇಮಕಾತಿ ಪರೀಕ್ಷೆ Feb 15, 2027 ಕ್ಕೆ ಮುಂದೂಡಿಕೆ",
+  "slug": "karnataka-teacher-recruitment-exam-postponed-feb-15-2027",
+  "summary": "ಕರ್ನಾಟಕ ಶಿಕ್ಷಕ ನೇಮಕಾತಿ ಪರೀಕ್ಷೆಯನ್ನು ಫೆಬ್ರವರಿ 15, 2027 ಕ್ಕೆ ಮುಂದೂಡಲಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ; ಅರ್ಹತಾ ನಿಯಮ ಬದಲಾವಣೆಗಳ ಸಾಧ್ಯತೆ ಇದೆ. ಅಧಿಕೃತ ಮಂಡಳಿಯ ಸೂಚನೆಯನ್ನು ಮಾತ್ರ ನಂಬಿ ಅರ್ಜಿ ಸಿದ್ಧತೆ ಮಾಡಿ.",
+  "body": "<p>ಕರ್ನಾಟಕ ಶಿಕ್ಷಕ ನೇಮಕಾತಿ ಪರೀಕ್ಷೆಯನ್ನು ಫೆಬ್ರವರಿ 15, 2027 ಕ್ಕೆ ಮುಂದೂಡಲಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ; ಅರ್ಹತಾ ನಿಯಮ ಬದಲಾವಣೆಗಳ ಸಾಧ್ಯತೆ ಇದೆ. ಅಧಿಕೃತ ಮಂಡಳಿಯ ಸೂಚನೆಯನ್ನು ಮಾತ್ರ ನಂಬಿ ಅರ್ಜಿ ಸಿದ್ಧತೆ ಮಾಡಿ.</p><p>ಮೂಲ: <a href='https://news.google.com/rss/articles/CBMihgJBVV95cUxQVFEzWTBFbmlsRmVISFU5V2pOZ3VYVmRleV9iNkJuYWxSZ2ttQVZJOG9DaDRnNXBfbDBFSDVPSmQ4N2ZJWHJjRU45SnJldlRWeU9fclpROUltOVRsVkZyVm8tNEVzQTlFaWdlRzZQQkM1VHBJc09NRFEwaHNPS1J6TGZjSkJEcmJ6UmtsTm9pblZZdTJFc1oyWWU5cFZUWWVuMHBBNTY5cmZOU1YzQUhFNGIxZVBGSGp5ZWVDd2kxMzBjdnBlMFFDOVk4aXJvWVFyMXVwc25KX2EwS2QtSVc1WFg2bjBsSXJ5ckF5cHJiVnlMZGowRU54S3NYMW9YdG55MVNDNmh30gGLAkFVX3lxTFBrUTVaaVRQRDc5NlR6WGxHbHE1YkpxeUtERVVFcG9tZktVcldBY2k4S2NrUUdxY1JGME03R2tqTldDV1EtWUduNUFJT0pVanJXMnBIZ1g3UUVpeWFQU1prOWMwdkxyRkFOSEdnYWtHVzJOMzBYaGNQNVNLcVNVelNoTk9PWVlGMmN6dDNwWnlVVnpEeEdjQnVfS1FXdGp2NHBrdnQyc2NGSExndUVjWlFiYTRoRHdaV2NKRkVHSmg3YndJbTdCNFJhOFNpbFZWN0lId2xrR0lPTjJCOFRuVl9HQnBjRXRWZk9qRTFPMk1TQmE3UFVKQS1DSTZuY2xlOHJJcXNiZGZmZWloTQ?oc=5'>https://news.google.com/rss/articles/CBMihgJBVV95cUxQVFEzWTBFbmlsRmVISFU5V2pOZ3VYVmRleV9iNkJuYWxSZ2ttQVZJOG9DaDRnNXBfbDBFSDVPSmQ4N2ZJWHJjRU45SnJldlRWeU9fclpROUltOVRsVkZyVm8tNEVzQTlFaWdlRzZQQkM1VHBJc09NRFEwaHNPS1J6TGZjSkJEcmJ6UmtsTm9pblZZdTJFc1oyWWU5cFZUWWVuMHBBNTY5cmZOU1YzQUhFNGIxZVBGSGp5ZWVDd2kxMzBjdnBlMFFDOVk4aXJvWVFyMXVwc25KX2EwS2QtSVc1WFg2bjBsSXJ5ckF5cHJiVnlMZGowRU54S3NYMW9YdG55MVNDNmh30gGLAkFVX3lxTFBrUTVaaVRQRDc5NlR6WGxHbHE1YkpxeUtERVVFcG9tZktVcldBY2k4S2NrUUdxY1JGME03R2tqTldDV1EtWUduNUFJT0pVanJXMnBIZ1g3UUVpeWFQU1prOWMwdkxyRkFOSEdnYWtHVzJOMzBYaGNQNVNLcVNVelNoTk9PWVlGMmN6dDNwWnlVVnpEeEdjQnVfS1FXdGp2NHBrdnQyc2NGSExndUVjWlFiYTRoRHdaV2NKRkVHSmg3YndJbTdCNFJhOFNpbFZWN0lId2xrR0lPTjJCOFRuVl9HQnBjRXRWZk9qRTFPMk1TQmE3UFVKQS1DSTZuY2xlOHJJcXNiZGZmZWloTQ?oc=5</a></p>",
+  "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVFEzWTBFbmlsRmVISFU5V2pOZ3VYVmRleV9iNkJuYWxSZ2ttQVZJOG9DaDRnNXBfbDBFSDVPSmQ4N2ZJWHJjRU45SnJldlRWeU9fclpROUltOVRsVkZyVm8tNEVzQTlFaWdlRzZQQkM1VHBJc09NRFEwaHNPS1J6TGZjSkJEcmJ6UmtsTm9pblZZdTJFc1oyWWU5cFZUWWVuMHBBNTY5cmZOU1YzQUhFNGIxZVBGSGp5ZWVDd2kxMzBjdnBlMFFDOVk4aXJvWVFyMXVwc25KX2EwS2QtSVc1WFg2bjBsSXJ5ckF5cHJiVnlMZGowRU54S3NYMW9YdG55MVNDNmh30gGLAkFVX3lxTFBrUTVaaVRQRDc5NlR6WGxHbHE1YkpxeUtERVVFcG9tZktVcldBY2k4S2NrUUdxY1JGME03R2tqTldDV1EtWUduNUFJT0pVanJXMnBIZ1g3UUVpeWFQU1prOWMwdkxyRkFOSEdnYWtHVzJOMzBYaGNQNVNLcVNVelNoTk9PWVlGMmN6dDNwWnlVVnpEeEdjQnVfS1FXdGp2NHBrdnQyc2NGSExndUVjWlFiYTRoRHdaV2NKRkVHSmg3YndJbTdCNFJhOFNpbFZWN0lId2xrR0lPTjJCOFRuVl9HQnBjRXRWZk9qRTFPMk1TQmE3UFVKQS1DSTZuY2xlOHJJcXNiZGZmZWloTQ?oc=5",
+  "published_at": "2026-12-27T16:35:10.225Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 4,
+ "fields": {
+  "article": 14,
+  "language": "kn",
+  "title": "KEA KCET 2027 ಅಧಿಸೂಚನೆ ಬಿಡುಗಡೆ — ದಿನಾಂಕಗಳನ್ನು ಅಧಿಕೃತ ಸೈಟ್‌ನಲ್ಲಿ ನೋಡಿ",
+  "slug": "kea-kcet-2027-notification-check-dates-online",
+  "summary": "KEA KCET 2027 ಅಧಿಸೂಚನೆ ಬಿಡುಗಡೆಯಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಪ್ರಮುಖ ದಿನಾಂಕಗಳಿಗಾಗಿ cetonline.karnataka.gov.in ನಲ್ಲಿ ಅಧಿಕೃತ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ; ಕೌನ್ಸೆಲಿಂಗ್ ಹಂತಗಳಿಗೆ ನಮ್ಮ CET ಮಾರ್ಗದರ್ಶಿ ನೋಡಿ.",
+  "body": "<p>KEA KCET 2027 ಅಧಿಸೂಚನೆ ಬಿಡುಗಡೆಯಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಪ್ರಮುಖ ದಿನಾಂಕಗಳಿಗಾಗಿ cetonline.karnataka.gov.in ನಲ್ಲಿ ಅಧಿಕೃತ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ; ಕೌನ್ಸೆಲಿಂಗ್ ಹಂತಗಳಿಗೆ ನಮ್ಮ CET ಮಾರ್ಗದರ್ಶಿ ನೋಡಿ.</p><p>ಮೂಲ: <a href='https://news.google.com/rss/articles/CBMiekFVX3lxTE40QjlTUEtGTVo0ZDhPNW1UcndDZEpJc0xUMlRaN2VjX2o4enJuXzBsYWdLcU53U0NLb0lfUFpKWmJwbUhTMGw3TXFlVmtHMVAtSkRSMGl4QkZiYVJISHowMExzR0gtVVA5SEFROXMzWm93QmlUOUk1Z29n?oc=5'>https://news.google.com/rss/articles/CBMiekFVX3lxTE40QjlTUEtGTVo0ZDhPNW1UcndDZEpJc0xUMlRaN2VjX2o4enJuXzBsYWdLcU53U0NLb0lfUFpKWmJwbUhTMGw3TXFlVmtHMVAtSkRSMGl4QkZiYVJISHowMExzR0gtVVA5SEFROXMzWm93QmlUOUk1Z29n?oc=5</a></p>",
+  "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40QjlTUEtGTVo0ZDhPNW1UcndDZEpJc0xUMlRaN2VjX2o4enJuXzBsYWdLcU53U0NLb0lfUFpKWmJwbUhTMGw3TXFlVmtHMVAtSkRSMGl4QkZiYVJISHowMExzR0gtVVA5SEFROXMzWm93QmlUOUk1Z29n?oc=5",
+  "published_at": "2026-12-27T16:35:10.209Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 3,
+ "fields": {
+  "article": 22,
+  "language": "kn",
+  "title": "ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್: 10.5 ಲಕ್ಷ ಫಲಾನುಭವಿಗಳು",
+  "slug": "free-student-bus-pass-10-5-lakh-beneficiaries-karnataka",
+  "summary": "ಕರ್ನಾಟಕ ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಯೋಜನೆಯಲ್ಲಿ 10.5 ಲಕ್ಷ ಫಲಾನುಭವಿಗಳಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿವರಗಳಿಗೆ ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜು ಮತ್ತು ಸಾರಿಗೆ ಅಧಿಸೂಚನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+  "body": "<p>ಕರ್ನಾಟಕ ಉಚಿತ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಯೋಜನೆಯಲ್ಲಿ 10.5 ಲಕ್ಷ ಫಲಾನುಭವಿಗಳಿದ್ದಾರೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿವರಗಳಿಗೆ ನಿಮ್ಮ ಶಾಲೆ/ಕಾಲೇಜು ಮತ್ತು ಸಾರಿಗೆ ಅಧಿಸೂಚನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.</p><p>ಮೂಲ: <a href='https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDRzMUpPVVhXUWdWaGEtTUNiQ1VvZmxyNER5WUhnSEpNdGptT1FySWFpS29pNVliVjBFUFlKc1pYUXFlRTM3Mlg4cHlfRHFzbUZvSG5Vekdpby1YU09tdldVU0l5b3RXdjEyMmpUMFFDdzJLOXJHS1RILUxmX0d0c0lNVnVFalFEb3pfSVhBU3dtdzVxeU9BY2pHY3oxQnpWSllfWlg4bXJ5bFg3c3lvUnYzOUlkUG5IdV90YVUya25DRkd5OVJ4RUNBZ9IB2AFBVV95cUxPOXM4WEN4RTdIRmo2cFh6TU9FSkh5Uy1mRktpRFU3amctWXNQaTMzT0J5Y19qblhxTnBKbGRIXzBITzhXenAzUzV4ekhNWEN5NGxmTkR6OS1mcjRQTDFGdVZReFdPWE9uOFI5TkVORnpHQjdfVHdxYnFIZ0pBdHloZ3AyaTV0OFhzUjl1T251T1RkZEZEUnVSS1BxblJGaG9zSVNSYzRjLUVfRDE0V3dkdk9aaE9WaWxkM2lXWm9qWTFUTHJQRVd1S2hRMVVSS0NnQ01aLTIxVXU?oc=5'>https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDRzMUpPVVhXUWdWaGEtTUNiQ1VvZmxyNER5WUhnSEpNdGptT1FySWFpS29pNVliVjBFUFlKc1pYUXFlRTM3Mlg4cHlfRHFzbUZvSG5Vekdpby1YU09tdldVU0l5b3RXdjEyMmpUMFFDdzJLOXJHS1RILUxmX0d0c0lNVnVFalFEb3pfSVhBU3dtdzVxeU9BY2pHY3oxQnpWSllfWlg4bXJ5bFg3c3lvUnYzOUlkUG5IdV90YVUya25DRkd5OVJ4RUNBZ9IB2AFBVV95cUxPOXM4WEN4RTdIRmo2cFh6TU9FSkh5Uy1mRktpRFU3amctWXNQaTMzT0J5Y19qblhxTnBKbGRIXzBITzhXenAzUzV4ekhNWEN5NGxmTkR6OS1mcjRQTDFGdVZReFdPWE9uOFI5TkVORnpHQjdfVHdxYnFIZ0pBdHloZ3AyaTV0OFhzUjl1T251T1RkZEZEUnVSS1BxblJGaG9zSVNSYzRjLUVfRDE0V3dkdk9aaE9WaWxkM2lXWm9qWTFUTHJQRVd1S2hRMVVSS0NnQ01aLTIxVXU?oc=5</a></p>",
+  "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDRzMUpPVVhXUWdWaGEtTUNiQ1VvZmxyNER5WUhnSEpNdGptT1FySWFpS29pNVliVjBFUFlKc1pYUXFlRTM3Mlg4cHlfRHFzbUZvSG5Vekdpby1YU09tdldVU0l5b3RXdjEyMmpUMFFDdzJLOXJHS1RILUxmX0d0c0lNVnVFalFEb3pfSVhBU3dtdzVxeU9BY2pHY3oxQnpWSllfWlg4bXJ5bFg3c3lvUnYzOUlkUG5IdV90YVUya25DRkd5OVJ4RUNBZ9IB2AFBVV95cUxPOXM4WEN4RTdIRmo2cFh6TU9FSkh5Uy1mRktpRFU3amctWXNQaTMzT0J5Y19qblhxTnBKbGRIXzBITzhXenAzUzV4ekhNWEN5NGxmTkR6OS1mcjRQTDFGdVZReFdPWE9uOFI5TkVORnpHQjdfVHdxYnFIZ0pBdHloZ3AyaTV0OFhzUjl1T251T1RkZEZEUnVSS1BxblJGaG9zSVNSYzRjLUVfRDE0V3dkdk9aaE9WaWxkM2lXWm9qWTFUTHJQRVd1S2hRMVVSS0NnQ01aLTIxVXU?oc=5",
+  "published_at": "2026-12-27T16:35:10.189Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 2,
+ "fields": {
+  "article": 21,
+  "language": "kn",
+  "title": "PU Lecturer ನೇಮಕಾತಿ: ಅರ್ಜಿ ಅವಧಿ Dec 31 ರವರೆಗೆ ವಿಸ್ತರಣೆ",
+  "slug": "pu-lecturer-recruitment-last-date-extended-dec-31-2026",
+  "summary": "PU Lecturer ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಜಿ ಅವಧಿ ಡಿಸೆಂಬರ್ 31 ರವರೆಗೆ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ (814 ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ವರದಿ). ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಅರ್ಹತೆ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+  "body": "<p>PU Lecturer ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಜಿ ಅವಧಿ ಡಿಸೆಂಬರ್ 31 ರವರೆಗೆ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ (814 ಹುದ್ದೆಗಳ ಬಗ್ಗೆ ವರದಿ). ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ಅಧಿಸೂಚನೆಯಲ್ಲಿ ಅರ್ಹತೆ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</p><p>ಮೂಲ: <a href='https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5'>https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5</a></p>",
+  "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5",
+  "published_at": "2026-12-27T16:35:10.145Z",
+  "is_published": true
+ }
+},
+{
+ "model": "articles.updatepost",
+ "pk": 1,
+ "fields": {
+  "article": 1,
+  "language": "kn",
+  "title": "ಗೃಹಲಕ್ಷ್ಮಿ: ಹೊಸ ಕಂತಿನ ಬಗ್ಗೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಮಾತ್ರ ಮಾಹಿತಿ ನಂಬಿ",
+  "slug": "gruha-lakshmi-latest-update-check-official-portal",
+  "summary": "ಯಾವುದೇ ಕಂತಿನ ಪಾವತಿ ದಿನಾಂಕದ ಬಗ್ಗೆ ವಾಟ್ಸಾಪ್ ಫಾರ್ವರ್ಡ್‌ಗಳನ್ನು ನಂಬದೆ ಸೇವಾ ಸಿಂಧು/ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.",
+  "body": "<p>ಯಾವುದೇ ಕಂತಿನ ಪಾವತಿ ದಿನಾಂಕದ ಬಗ್ಗೆ ವಾಟ್ಸಾಪ್ ಫಾರ್ವರ್ಡ್‌ಗಳನ್ನು ನಂಬದೆ ಸೇವಾ ಸಿಂಧು/ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.</p><p>ಮೂಲ: <a href='https://sevasindhu.karnataka.gov.in/'>https://sevasindhu.karnataka.gov.in/</a></p>",
+  "source_url": "https://sevasindhu.karnataka.gov.in/",
+  "published_at": "2026-12-25T18:59:06.399Z",
+  "is_published": true
+ }
+}
+]

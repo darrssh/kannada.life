@@ -1,0 +1,100 @@
+name: Daily news + site export
+
+# Daily freshness pipeline (see NEWS-GROWTH-PLAN.md):
+#   schedule 08:00 / 17:00 IST -> collect_news -> content/news_queue.json (committed)
+#   -> editor approves by editing content/news_approvals.json + committing
+#   -> this workflow rebuilds DB from content/published_fixture.json,
+#      applies approvals, exports static_site/ and pushes it back.
+# Nothing auto-publishes: approvals are the human gate. The bot's own push
+# only touches static_site/** and content/news_queue.json, which are NOT in
+# the push paths below, so it cannot retrigger itself. The push DOES trigger
+# deploy-pages.yml (do not add [skip ci] or the live site never updates).
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 08:00 IST
+    - cron: "30 11 * * *"  # 17:00 IST
+  workflow_dispatch:
+    inputs:
+      collect:
+        description: "Run news collector + refresh queue"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - "content/news_approvals.json"
+      - "content/published_fixture.json"
+      - "templates/**"
+      - "static/**"
+      - "apps/**"
+      - "config/**"
+      - "requirements.txt"
+      - ".github/workflows/daily-news.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      DJANGO_DEBUG: "False"
+      DJANGO_ALLOWED_HOSTS: "news.kannada.life,localhost,testserver"
+      SITE_URL: "https://news.kannada.life"
+      CONTACT_EMAIL: "news@kannada.life"
+      PUBLIC_BACKEND_URL: ""
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build database from committed fixture + approvals
+        run: |
+          python manage.py migrate --run-syncdb --noinput
+          python manage.py shell -c "from django.contrib.auth import get_user_model; get_user_model().objects.get_or_create(username='admin')"
+          python manage.py loaddata content/published_fixture.json
+          python manage.py apply_news_approvals
+
+      - name: Collect today's Karnataka news into the queue
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect)
+        run: |
+          python manage.py collect_news
+          python manage.py export_news_queue
+
+      - name: Daily research (best-effort, never publishes)
+        continue-on-error: true
+        run: python manage.py daily_research --skip-sources --skip-external
+
+      - name: Export static site
+        run: python manage.py export_static
+
+      - name: Commit + push exported site and queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add static_site content/news_queue.json
+          if git diff --cached --quiet; then
+            echo "No changes to export."
+          else
+            git commit -m "chore(site): daily export + news queue (automated)"
+            git push
+          fi
+
+      - name: Upload queue for review
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect)
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-queue
+          path: content/news_queue.json
+          if-no-files-found: ignore

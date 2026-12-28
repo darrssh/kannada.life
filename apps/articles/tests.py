@@ -196,16 +196,22 @@ class KannadaLifeTestCase(TestCase):
         self.assertEqual(r.status_code, 400)
 
     def test_news_rss_parse_and_ingest(self):
-        xml = b"""<?xml version="1.0"?><rss version="2.0"><channel>
+        # Freshness gate drops items >7 days old, so date the fixture "yesterday"
+        # instead of a fixed day (a fixed 21 Dec 2026 rotted on 28 Dec).
+        import time as _time
+        from email.utils import formatdate as _fmtdate
+
+        recent = _fmtdate(_time.time() - 86400, usegmt=True)
+        xml = f"""<?xml version="1.0"?><rss version="2.0"><channel>
         <item><title>Gruha Lakshmi instalment released in Karnataka</title>
         <link>https://example.com/news/1</link>
         <description>&lt;p&gt;The Karnataka government released the Gruha Lakshmi instalment.&lt;/p&gt;</description>
-        <pubDate>Mon, 21 Dec 2026 08:00:00 GMT</pubDate></item>
+        <pubDate>{recent}</pubDate></item>
         <item><title>Man arrested in Bengaluru murder case</title>
         <link>https://example.com/news/2</link><description>Crime story.</description></item>
         <item><title>Weather in Tamil Nadu today</title>
         <link>https://example.com/news/3</link><description>Chennai rain.</description></item>
-        </channel></rss>"""
+        </channel></rss>""".encode("utf-8")
         items = parse_rss(xml, "TestFeed", "schemes")
         self.assertEqual(len(items), 3)
         created, skipped = ingest(items)

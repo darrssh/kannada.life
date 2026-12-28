@@ -26,7 +26,7 @@ FEEDS = [
 # Pillar guess by keyword (title + excerpt, lowercased)
 PILLAR_KEYWORDS = {
     "schemes": ["scheme", "yojana", "gruha lakshmi", "instalment", "beneficiary", "pension", "ration"],
-    "jobs": ["kpsc", "kea", "recruitment", "notification", "police constable", "pdo", "exam", "vacancy", "hiring", "apply online"],
+    "jobs": ["kpsc", "kea", "ksp", "ksrp", "recruitment", "notification", "police constable", "pdo", "exam", "vacancy", "hiring", "apply online"],
     "education": ["scholarship", "cet", "sslc", "puc", "result", "admission", "counselling", "ssp", "nsp"],
     "agriculture": ["pm-kisan", "farmer", "crop", "rainfall compensation", "agriculture"],
     "banking": ["upi", "aadhaar", "bank", "payment failed", "digilocker"],
@@ -46,11 +46,11 @@ ARTICLE_KEYWORDS = {
     "aadhaar-mobile-update": ["aadhaar"],
     "aadhaar-pdf-download": ["aadhaar"],
     "kpsc-apply": ["kpsc"],
-    "karnataka-police-recruitment": ["police recruitment", "police constable", "ksfes", "fire fighter"],
+    "karnataka-police-recruitment": ["police recruitment", "police constable", "ksfes", "fire fighter", "ksp pst", "ksrp"],
     "karnataka-pdo-recruitment": ["pdo"],
     "ssp-scholarship-apply": ["scholarship", "ssp"],
     "scholarship-renewal": ["scholarship renewal"],
-    "kea-cet-counselling": ["kcet", "cet counselling", "kea cet"],
+    "kea-cet-counselling": ["kcet", "cet counselling", "kea cet", "ugcet"],
     "upi-payment-failed": ["upi"],
     "digilocker-guide": ["digilocker"],
 }
@@ -59,7 +59,18 @@ ARTICLE_KEYWORDS = {
 KARNATAKA_WORDS = [
     "karnataka", "bengaluru", "bangalore", "mysuru", "mysore", "hubballi", "dharwad", "mangaluru",
     "belagavi", "kalaburagi", "davanagere", "ballari", "tumakuru", "shivamogga", "raichur", "bidar",
+    # Karnataka-specific institutions/schemes whose headlines often omit the word
+    # "Karnataka" (KEA/KSP/KPSC exam stories were being dropped, 28 Dec audit).
+    "kea", "ksp", "ksrp", "kpsc", "ksfes", "cetonline", "seva sindhu",
+    "gruha lakshmi", "gruhalakshmi", "pm-kisan", "pm kisan", "ssp scholarship",
 ]
 
 # Hard editorial exclusions (crime/sensational — not our public-service mission, AdSense risk)
 EXCLUDE_WORDS = ["murder", "suicide", "rape", "arrested for", "blast kills", "sex scandal"]
+
+# Other-state police/exam boards that match our guide keywords but are NOT
+# Karnataka (TNUSRB/AP Police items slipped in via guide-match on 28 Dec).
+EXCLUDE_STATE_WORDS = [
+    "tnusrab", "tnusrb", "ap police", "andhra pradesh police", "tamil nadu police",
+    "telangana police", "kerala police", "maharashtra police", "odisha police",
+]

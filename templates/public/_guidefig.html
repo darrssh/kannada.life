@@ -1,0 +1,8 @@
+<figure class="guidefig">
+  <img src="{{ gimg }}" alt="{{ t.title }}" width="800" height="520" loading="lazy">
+  {% if gcap == "portal" %}
+  <figcaption>{% if lang == "kn" %}ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನ ಪೂರ್ವವೀಕ್ಷಣೆ — 28 ಡಿಸೆಂಬರ್ 2026ರ ಸ್ಕ್ರೀನ್‌ಶಾಟ್.{% elif lang == "hi" %}आधिकारिक पोर्टल का पूर्वावलोकन — 28 दिसंबर 2026 का स्क्रीनशॉट।{% else %}Official portal preview — screenshot from 28 December 2026.{% endif %}</figcaption>
+  {% else %}
+  <figcaption>{% if lang == "kn" %}ಚಿತ್ರವು ವಿವರಣೆಗಾಗಿ ಮಾತ್ರ — ಮಾಹಿತಿಯನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.{% elif lang == "hi" %}तस्वीर केवल दिखाने के लिए है — जानकारी आधिकारिक पोर्टल पर जांचें।{% else %}Illustration only — please confirm details on the official portal.{% endif %}</figcaption>
+  {% endif %}
+</figure>

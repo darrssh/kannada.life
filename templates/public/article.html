@@ -18,11 +18,21 @@
   </div>
 
   {% if updates %}
-  <div class="checklist" style="margin-bottom:18px">
+  <div class="latestbox">
     <strong>{{ ui.latest_updates }}</strong>
     <ul style="margin:8px 0 0">{% for u in updates %}<li><a href="/{{ lang }}/news/{{ u.slug }}/">{{ u.title }}</a> <small>({{ u.published_at|date:"d M Y" }})</small></li>{% endfor %}</ul>
   </div>
   {% endif %}
+
+  {% with gimg="" %}
+  {% if t.slug == "gruha-lakshmi-status" %}{% with gimg="/static/images/guides/sevaone-official.jpg" gcap="portal" %}{% include "public/_guidefig.html" %}{% endwith %}
+  {% elif t.slug == "seva-sindhu-apply" %}{% with gimg="/static/images/guides/sevaone-official.jpg" gcap="portal" %}{% include "public/_guidefig.html" %}{% endwith %}
+  {% elif t.slug == "pm-kisan-status" %}{% with gimg="/static/images/guides/pm-kisan-farmer.svg" %}{% include "public/_guidefig.html" %}{% endwith %}
+  {% elif t.slug == "karnataka-pu-lecturer-recruitment-2026" %}{% with gimg="/static/images/guides/pu-lecturer.svg" %}{% include "public/_guidefig.html" %}{% endwith %}
+  {% elif t.slug == "karnataka-police-recruitment" %}{% with gimg="/static/images/guides/police-recruitment.svg" %}{% include "public/_guidefig.html" %}{% endwith %}
+  {% elif t.slug == "kea-cet-counselling" %}{% with gimg="/static/images/guides/cet-students.svg" %}{% include "public/_guidefig.html" %}{% endwith %}
+  {% elif t.slug == "ssp-scholarship-apply" %}{% with gimg="/static/images/guides/ssp-official.jpg" gcap="portal" %}{% include "public/_guidefig.html" %}{% endwith %}
+  {% endif %}{% endwith %}
 
   {% if t.official_url %}
   <a class="official" href="{{ t.official_url }}" rel="nofollow noopener" target="_blank">

@@ -95,5 +95,29 @@ Daily hub: `/kn/news/` reverse-chronological; updates older than 90 days merge i
 python manage.py collect_news      # fetch Karnataka news -> Studio queue
 python manage.py daily_research    # traffic + topic research report
 python manage.py export_static     # rebuild GitHub Pages frontend after publishing
+python manage.py apply_news_approvals   # content/news_approvals.json -> UpdatePosts (idempotent)
+python manage.py export_news_queue      # pending queue -> content/news_queue.json
 # Studio: /studio/news/  (approve edits) · /studio/ (daily report)
 ```
+
+## 10. Daily automation (GitHub Actions, added 28 Dec 2026)
+
+`.github/workflows/daily-news.yml` runs at **08:00 + 17:00 IST** (and on pushes
+to content/templates/static/apps): rebuilds the DB from
+`content/published_fixture.json`, applies `content/news_approvals.json`,
+runs `collect_news` → commits `content/news_queue.json`, exports
+`static_site/` and pushes it (which triggers the Pages deploy — never add
+`[skip ci]`). **Nothing auto-publishes:** approve by editing
+`content/news_approvals.json` (guide slug + rewritten summary + source URL),
+commit, and the workflow publishes within minutes. Regenerate the fixture
+after Studio edits: dump `articles.Category/Author/Article/ArticleTranslation/
+SourceReference/UpdatePost` with natural foreign keys (stub user `admin`
+must exist before `loaddata`).
+
+**Subscribe (static frontend):** forms POST to FormSubmit
+(`SUBSCRIBE_FORM_ENDPOINT`, default `https://formsubmit.co/ajax/<CONTACT_EMAIL>`)
+with a classic no-JS fallback — the old `api.kannada.life` endpoint does not
+exist in DNS. **One-time owner step:** submit the live form once and click the
+activation email sent to the `news@kannada.life` inbox; submissions then land
+in that inbox as the subscriber list. Override the env var to switch to
+Formspree/Web3Forms later without code changes.

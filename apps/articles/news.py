@@ -16,6 +16,7 @@ from apps.articles.models import ArticleTranslation, NewsItem, Status
 
 from .news_sources import (
     ARTICLE_KEYWORDS,
+    EXCLUDE_STATE_WORDS,
     EXCLUDE_WORDS,
     FEEDS,
     KARNATAKA_WORDS,
@@ -79,11 +80,15 @@ def guess_match(title):
     return None
 
 
-def is_relevant(title, excerpt=""):
+def is_relevant(title, excerpt="", matched_guide=False):
     blob = f"{title} {excerpt}".lower()
     if any(w in blob for w in EXCLUDE_WORDS):
         return False
-    return any(w in blob for w in KARNATAKA_WORDS)
+    if any(w in blob for w in EXCLUDE_STATE_WORDS):
+        return False
+    # A headline matching one of our (Karnataka-only) guides is relevant by
+    # construction, even when it names only the board/scheme (KEA, KSP...).
+    return matched_guide or any(w in blob for w in KARNATAKA_WORDS)
 
 
 def _fresh_enough(item):
@@ -127,7 +132,8 @@ def ingest(items):
         if not _fresh_enough(item):
             skipped += 1
             continue
-        if not is_relevant(item["title"], item.get("excerpt", "")):
+        matched = guess_match(item["title"])
+        if not is_relevant(item["title"], item.get("excerpt", ""), matched_guide=matched is not None):
             skipped += 1
             continue
         seen_titles.add(title_key)
@@ -139,7 +145,7 @@ def ingest(items):
             excerpt=item.get("excerpt", ""),
             source_published_at=item.get("source_published_at"),
             pillar_slug=guess_pillar(item["title"], item.get("excerpt", ""), item.get("pillar_hint", "")),
-            matched_translation=guess_match(item["title"]),
+            matched_translation=matched,
         )
         created += 1
     return created, skipped

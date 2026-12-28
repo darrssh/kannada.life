@@ -3,9 +3,9 @@
 <div class="wrap" style="padding-top:28px">
   <h1 style="font-size:32px;margin:0 0 18px">📰 {{ ui.news }}</h1>
   <div class="updates">
-    {% for u in updates %}
+    {% now "Y-m-d" as today_str %}{% for u in updates %}
     <div class="upd">
-      <time>{{ u.published_at|date:"d M Y" }}</time>
+      <time>{{ u.published_at|date:"d M Y" }}</time>{% if u.published_at|date:"Y-m-d" == today_str %}<span class="newpill">NEW</span>{% endif %}
       <h3><a href="/{{ lang }}/news/{{ u.slug }}/">{{ u.title }}</a></h3>
       <p style="margin:0;color:var(--muted)">{{ u.summary }}</p>
     </div>
