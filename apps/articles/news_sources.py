@@ -13,6 +13,12 @@ def gnews(query):
 
 
 FEEDS = [
+    # Kannada outlets with working RSS (verified 2026-12-30): TV9 Kannada WordPress
+    # feed (60 items) and Asianet Kannada RSS (latest-first; relevance filter
+    # drops sports/cinema/crime). Prajavani/Vijay Karnataka/Kannada Prabha/
+    # Daijiworld/News18 Kannada RSS endpoints returned 404/non-XML — not used.
+    {"name": "TV9 Kannada", "url": "https://tv9kannada.com/feed/", "pillar": "news"},
+    {"name": "Asianet Kannada", "url": "https://kannada.asianetnews.com/rss", "pillar": "news"},
     {"name": "Google News — Karnataka govt", "url": gnews("Karnataka government scheme OR notification OR instalment"), "pillar": "schemes"},
     {"name": "Google News — Gruha Lakshmi", "url": gnews("Gruha Lakshmi Karnataka"), "pillar": "schemes"},
     {"name": "Google News — Jobs", "url": gnews("KPSC OR KEA OR Karnataka Police recruitment notification"), "pillar": "jobs"},
