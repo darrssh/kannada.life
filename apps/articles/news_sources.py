@@ -73,4 +73,7 @@ EXCLUDE_WORDS = ["murder", "suicide", "rape", "arrested for", "blast kills", "se
 EXCLUDE_STATE_WORDS = [
     "tnusrab", "tnusrb", "ap police", "andhra pradesh police", "tamil nadu police",
     "telangana police", "kerala police", "maharashtra police", "odisha police",
+    "manipur police", "manipur recruitment", "chhattisgarh police", "cg police",
+    "bihar police", "rajasthan police", "gujarat police", "haryana police",
+    "punjab police", "assam police",
 ]
