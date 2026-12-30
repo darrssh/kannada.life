@@ -1,6 +1,17 @@
 [
   {
-    "id": 22,
+    "id": 18,
+    "title": "ISSUANCE OF CASTE CERTIFICATES TO THE GOND COMMUNITY IN UTTAR PRADESH",
+    "source_name": "PIB (official)",
+    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356975",
+    "excerpt": "",
+    "pillar_slug": "services",
+    "matched_guide_slug": "caste-income-certificate",
+    "source_published_at": null,
+    "fetched_at": "2026-12-30T09:46:04.079464+00:00"
+  },
+  {
+    "id": 17,
     "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts - Adda247",
     "source_name": "Google News — Banking/Digital",
     "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVU0VXJXdDJLMnBMYTdmTEh4cFdpVks4aWw1ei1acVQtdjdpRFRtYmM1QUdUSGpMVEdLbi1WN2x3bGFJZExPMm9pMzZKaElZMFdlTThfQ2pKUWFqQjJIVjlHclpsSE1tWXk5NU9sdy1LaUxjRGVnRTJZTU02dXNtMzFBV3NVbndJa1E?oc=5",
@@ -8,10 +19,10 @@
     "pillar_slug": "jobs",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-26T08:00:00+00:00",
-    "fetched_at": "2026-12-29T19:00:08.580949+00:00"
+    "fetched_at": "2026-12-30T09:46:01.767320+00:00"
   },
   {
-    "id": 21,
+    "id": 16,
     "title": "Karnataka Weather: Light Rain Likely In Bengaluru, Kolar, Ramanagara, Chamarajanagara Today; Dry Till January 4 - The Bengaluru Live",
     "source_name": "Google News — Weather/Civic",
     "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWnM3S2dqZjNJMGRFUHVEMkN0RmFZaW01TWVnQUF2LTJuX2FsRktic3RHQ2Ztb2lUTDNzNXo3eDMxVHpDVzY4MlFUMHBwZWotYTNVV1d2UjFGNkctdnY1VWc5Ni1RbDFMbVZXN1VZREU3bDMwM1JVMFBudDJLM2cyUzBtRjdfT1VrRUxPY0VUdC1yU2h3MVZCZTlqTDlGZ1NpdlBveXQ3VGJ5cFdhanh1bk9CWkZEX01xWDlXWXlDekVteUdSMWlVVzdQSQ?oc=5",
@@ -19,10 +30,21 @@
     "pillar_slug": "news",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-29T08:22:23+00:00",
-    "fetched_at": "2026-12-29T19:00:07.624055+00:00"
+    "fetched_at": "2026-12-30T09:46:00.860579+00:00"
   },
   {
-    "id": 20,
+    "id": 15,
+    "title": "Karnataka Dry Till Jan 5: IMD; Nights 2–5°C Warmer, Bengaluru 28/19°C - The Bengaluru Live",
+    "source_name": "Google News — Weather/Civic",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMFk1WENiQ3hGME5yQWdtOVFjSzc3clZTNUw0VHBadnpmelhlVEdEaGM3MlJuOWdaZTF6cGNDQUd2aWhjOEpqY0lHcENRb1Y0Wk10Y1FnNEF1cU9lLXM4YXB2NHFZUVhlNldqY2tXOTk4UUNWejFyM2F3dGZ3TzUxM29UNklRVlp1OGdLVE5rSHNKWVZ6ZjhLNHpSbm1uekdfZEQ2dk5nV2FkYkRDZkt5aVVVUEpFRll5UFFJWnd1V2lKNmN3c3g3WDQzM0hpODllMXpPR2lWdzN1TGJVT3I0bW5GTXY?oc=5",
+    "excerpt": "Karnataka Dry Till Jan 5: IMD; Nights 2–5°C Warmer, Bengaluru 28/19°C The Bengaluru Live",
+    "pillar_slug": "news",
+    "matched_guide_slug": null,
+    "source_published_at": "2026-12-30T08:21:05+00:00",
+    "fetched_at": "2026-12-30T09:46:00.857829+00:00"
+  },
+  {
+    "id": 14,
     "title": "Weather today, December 25: Will Chennai, Bengaluru and Mumbai see rain? IMD forecasts heavy snowfall in J - The Economic Times",
     "source_name": "Google News — Weather/Civic",
     "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPcmtndThOOG54OXJwN09GV1h4YjNxSENMYXdJRVBlS2pGTk5tYlQxMlhSUENreEd5bXR5UERTYzJhYV9aX1YxczhjMWdGLU5ncnFuQmhKRDJRcXFJZTZpZWJBQU8wTWUzZURVWjN4c0V5RzQ1UjQ5MTIycGdEYVRZNWgwendEMWJXUVl1M2xMOXFQUUJfcFRnTFNFbXltd3dEUU14a2ZDU0MyZ0JYUTFMdWF2Ri1JcWNtdUJTOWllcjduUFVfeUliWWQ3dGstRUNoUTdtcVRFR2ZhSUFTSmZzOUJSZWZ0WncyOWhxekU5VXR0SVRwT01sNWQyRV9wdjVGOTNJLTJVMGpWVkx1S0NYMkdNMWoxRER5TV9jazBRWUt6UdIBpwJBVV95cUxOOGJGbGl6emxXWDdxOTg2dXAwYndIUmFDVTdkWmxhY3MzWHo2ejZKeGIwSi10V2xSUlNiN2FXT0k1RFBIaFNVMUxnUmxqV1plLVdVT1dablhqRnFYdGx1ZHE1UGl4WFEtMkp5ZlhuUnN3c25sclJ0T0UxRk9Xck1Od2hQYVUyLVNLYVVaWHpsZWRzWmJONm5tZ19LbnEzWTJMOHRhSms5X291STFPLXVXUjMzTzJFQXNaR1F0dHNIaV9yUnp2WExCeXM5UlBpLWRZbk1Pajl5bGk2V1NnUTVpRWp1QUtkdTFKQ0N5WGNXemNvMWRBRVRUOGlDLThsY3BWcl8xa1dDR1g4ZzdWZlhPZ1k2bVFMbHlkbGJHZmN5SnRfa19La2s4?oc=5",
@@ -30,43 +52,21 @@
     "pillar_slug": "news",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-25T02:16:03+00:00",
-    "fetched_at": "2026-12-29T19:00:07.622789+00:00"
+    "fetched_at": "2026-12-30T09:46:00.856478+00:00"
   },
   {
-    "id": 19,
-    "title": "Bengaluru Weather - The Bengaluru Live",
+    "id": 13,
+    "title": "Bengaluru Weather Today (30 Dec): Max 28°C, Min 19°C, Partly Cloudy, Light Rain Likely, IMD - The Bengaluru Live",
     "source_name": "Google News — Weather/Civic",
-    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5laGJDa01UR01qaHhicFZ4dnptUUxhaGN5Z2MtZnFVVXhKc1RMTXZoQmZqNl9ndGFUR3hERl9uX2c2U3VrUkRxUWlBNjNlaFZiVjNhWFZrWmJuTkU?oc=5",
-    "excerpt": "Bengaluru Weather The Bengaluru Live",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSl9XaURhSW1xUFFTNnlHcGF3VWhWb1pKbFYwR2k5eTN3SUZCMDFHa2Z3ZHZ6THBRbHlFcHpOcWhlMW9QWlNzbWVCYzVOUEVjelBRZXdYRXEzQ2tPbDNHanhvX0swblUzUDZDdkpzTGhDc2VLOUVZODdSOWtBS2VlTC1KU19fY1ZLNzBuSjBtclh1ZFZseFpIMl8zeFFLNzY4S2hLZzJtRUJaWHRLS0hr?oc=5",
+    "excerpt": "Bengaluru Weather Today (30 Dec): Max 28°C, Min 19°C, Partly Cloudy, Light Rain Likely, IMD The Bengaluru Live",
     "pillar_slug": "news",
     "matched_guide_slug": null,
-    "source_published_at": "2026-12-29T13:06:30+00:00",
-    "fetched_at": "2026-12-29T19:00:07.621415+00:00"
+    "source_published_at": "2026-12-30T04:42:55+00:00",
+    "fetched_at": "2026-12-30T09:46:00.854992+00:00"
   },
   {
-    "id": 18,
-    "title": "KEA Announces KCET Exam Schedule 2027 and Shift Timings for Engineering: UGCET Test on April 16, 17 - Careers360",
-    "source_name": "Google News — Education",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEptYUtoYVlyWEdnWHZRdk9sajlhMS1pdGVsRl9xOU0yNXNkRDd1RnZYLUxXYl9KVDJYVHV3aWxsQVFOODdncUNBZkxwYVFHMDBWOHh2V3FGRmNFeWRRZjRvZ0tUUmVzb2hQX0thQ2FjaXBxeHQ4VG5CdFhMa3ZrcW42OUo4TDFqSjk2aW53?oc=5",
-    "excerpt": "KEA Announces KCET Exam Schedule 2027 and Shift Timings for Engineering: UGCET Test on April 16, 17 Careers360",
-    "pillar_slug": "jobs",
-    "matched_guide_slug": "kea-cet-counselling",
-    "source_published_at": "2026-12-24T10:26:00+00:00",
-    "fetched_at": "2026-12-29T19:00:07.091389+00:00"
-  },
-  {
-    "id": 17,
-    "title": "KEA KCET Notification 2027 Out at cetonline.karnataka.gov.in; Check Important Dates - Careers360",
-    "source_name": "Google News — Education",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40QjlTUEtGTVo0ZDhPNW1UcndDZEpJc0xUMlRaN2VjX2o4enJuXzBsYWdLcU53U0NLb0lfUFpKWmJwbUhTMGw3TXFlVmtHMVAtSkRSMGl4QkZiYVJISHowMExzR0gtVVA5SEFROXMzWm93QmlUOUk1Z29n?oc=5",
-    "excerpt": "KEA KCET Notification 2027 Out at cetonline.karnataka.gov.in; Check Important Dates Careers360",
-    "pillar_slug": "jobs",
-    "matched_guide_slug": "kea-cet-counselling",
-    "source_published_at": "2026-12-24T17:04:00+00:00",
-    "fetched_at": "2026-12-29T19:00:07.089101+00:00"
-  },
-  {
-    "id": 16,
+    "id": 12,
     "title": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results - The Hindu",
     "source_name": "Google News — Education",
     "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPalQxTGtuV3lJd3F2S1h5b09sWFNXcVhXdmQ4a2FGYktEN0V6RXZaTElENGRTdWVNUE0zWVkzdGs1WUh5MnE5NXZZck1BdksyNURSakM1b0htZUtna3JpdE53ZW5vZ1ZWVUFSMUFCQ0RCRzhDYzJtd0NCd3dWQTdHUUg4RHk5eEUwRGdISE9fOXNEYVRwUm5ISDdrdVNXeEc3b3JZUFdkYmV3ODhpX3l6SWtsN3pxOXBmZ25Jel9mdmJUNUVSa21mVk1aZW1FTk1IbTZNaXppN3BKTUxNeVRKei1lSnVHbkXSAe4BQVVfeXFMUGMwVk9wc2dNbDhiWlV0QkFhVTlGbDJPNWVodUVyZUN5TkVfMmJtUEN5NkROendsc0N1MGszV3pxeEo5U3FWLWh1VVk3TUtZeGxmeS1zVFNMcktvb3Zpb0pub28xRENxUTR3YU9Oci10c1hWcF9mcTZ0QlM5YWozZUdvWW13NnNpeFBtekVxVHRDLTl6eFl5cDN1eExnLXlDaWk5cHlKTnpUcnkyNTJFZVB0MGhuSy1EMml5ZzFuZFBhdnlpUldYOHNqZ3RYLXVPbWItaWlfQklLNzRLT3JoaWRPODlZSUctX1R2OEtNUQ?oc=5",
@@ -74,43 +74,10 @@
     "pillar_slug": "education",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-27T01:30:00+00:00",
-    "fetched_at": "2026-12-29T19:00:07.085965+00:00"
+    "fetched_at": "2026-12-30T09:46:00.326802+00:00"
   },
   {
-    "id": 15,
-    "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline - Adda247",
-    "source_name": "Google News — Jobs",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWHExdFNERVE5RXJma1VmZHJfUW9FTkpGeWRsNEpYRm5wS0xIbjFTRGlMV0NvVVNyZVBncjYzVGFrSm13MjRtV0NQbjVlNkNDTkV0enprbUxrYjR2QU9sWkJibDhKb0U5WTlGWWVTSzNLczZCS0JWLXpB?oc=5",
-    "excerpt": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline Adda247",
-    "pillar_slug": "jobs",
-    "matched_guide_slug": "karnataka-police-recruitment",
-    "source_published_at": "2026-12-28T08:00:00+00:00",
-    "fetched_at": "2026-12-29T19:00:06.595682+00:00"
-  },
-  {
-    "id": 14,
-    "title": "CG Police Constable Recruitment 2026 Notification Out for 5659 Posts, Apply Online Link Starts - Adda247",
-    "source_name": "Google News — Jobs",
-    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONFVnRGs2RERmckhqWE95UUNPckk0Ynh4NzVHMGs4b2stN3l5X2R6NWFWVGZFSXJzNkxMbGZfbFNrTWJETGxIZ2ZXc0ZxMEp6ei1TcGh3UENWR2lOZTFiSC1pUTVLTE9VMGdxVldCY3FjeDB5VHN6NjJsNEJUY0FFdQ?oc=5",
-    "excerpt": "CG Police Constable Recruitment 2026 Notification Out for 5659 Posts, Apply Online Link Starts Adda247",
-    "pillar_slug": "jobs",
-    "matched_guide_slug": "karnataka-police-recruitment",
-    "source_published_at": "2026-12-29T13:44:16+00:00",
-    "fetched_at": "2026-12-29T19:00:06.590956+00:00"
-  },
-  {
-    "id": 13,
-    "title": "Gruhalakshmi Scheme 2026 – 2027: How To Apply Online And Check Status - Karnataka.com",
-    "source_name": "Google News — Gruha Lakshmi",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAybXlNY200b0tjYVZ6dGF0dE0zWlJKWnRkQ0FUdmZhTEZUbGF2WF9zcTE4dnNld3laRElnemY3akhScHREZDhQV291TXZCYUU5ZnJyNWlWdlVveU1NU3JncA?oc=5",
-    "excerpt": "Gruhalakshmi Scheme 2026 – 2027: How To Apply Online And Check Status Karnataka.com",
-    "pillar_slug": "schemes",
-    "matched_guide_slug": "gruha-lakshmi-status",
-    "source_published_at": "2026-12-24T08:00:00+00:00",
-    "fetched_at": "2026-12-29T19:00:06.051802+00:00"
-  },
-  {
-    "id": 12,
+    "id": 11,
     "title": "Gruha Lakshmi, Shakti Beneficiaries To Get Separate ID Cards; Staff To Verify Details At Homes: CM - The Bengaluru Live",
     "source_name": "Google News — Gruha Lakshmi",
     "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjd0ZWhxU3Z6Nnd2WVhuUm5JSW1ldDVRM1JLQXZGeW1PQ0xSNFJ1U2FVVHdXcjg5dDlvV3pwSVZYSzNGQk5IbnZBZl9peWpDRER1Vi1fQ1RsNVVNcl8tZFdkZEFtMEtjaUZhaWZuaWY3dVNhNm1rRV8wdGhTeGNwb1F2cF9xWWV3MndLNm5FTkc2R0IwZ000VDIzSG8?oc=5",
@@ -118,10 +85,21 @@
     "pillar_slug": "schemes",
     "matched_guide_slug": "gruha-lakshmi-status",
     "source_published_at": "2026-12-29T02:04:54+00:00",
-    "fetched_at": "2026-12-29T19:00:06.050175+00:00"
+    "fetched_at": "2026-12-30T09:45:59.205609+00:00"
   },
   {
-    "id": 11,
+    "id": 10,
+    "title": "Gruhalakshmi Scheme 2026 – 2027: How To Apply Online And Check Status - Karnataka.com",
+    "source_name": "Google News — Gruha Lakshmi",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAybXlNY200b0tjYVZ6dGF0dE0zWlJKWnRkQ0FUdmZhTEZUbGF2WF9zcTE4dnNld3laRElnemY3akhScHREZDhQV291TXZCYUU5ZnJyNWlWdlVveU1NU3JncA?oc=5",
+    "excerpt": "Gruhalakshmi Scheme 2026 – 2027: How To Apply Online And Check Status Karnataka.com",
+    "pillar_slug": "schemes",
+    "matched_guide_slug": "gruha-lakshmi-status",
+    "source_published_at": "2026-12-24T08:00:00+00:00",
+    "fetched_at": "2026-12-30T09:45:59.203494+00:00"
+  },
+  {
+    "id": 9,
     "title": "Karnataka: New ID cards planned for Gruha Lakshmi, Shakti schemes - Deccan Herald",
     "source_name": "Google News — Gruha Lakshmi",
     "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWG1Ocnc2SnhqYURabXYzUWxZbEN4c2lNSTJCeHZ4a05neTI5LXVma1h0TnJRMnYtMVB2VG5JZFplNHp1ZkpJS0UtU2E4NWVHbmZ6NGtTUW53eVN4dHpjR3ZLM1BqRjBzM2FMZWRyWGRGa2p0QWJnTWJmemNGejVaRDdoNXJCcDhUQVRCTWVqMUJ4Yml5bUVSN0o2U29PYWN4LTFSQl9vRk1sb3pHdWJIbDF0bmlXM1k?oc=5",
@@ -129,51 +107,29 @@
     "pillar_slug": "schemes",
     "matched_guide_slug": "gruha-lakshmi-status",
     "source_published_at": "2026-12-28T23:21:15+00:00",
-    "fetched_at": "2026-12-29T19:00:06.048570+00:00"
-  },
-  {
-    "id": 10,
-    "title": "Karnataka Congress Govt in dock: Rs 2.79 crore Gruha Lakshmi payments made to dead beneficiaries in Koppal - Organiser",
-    "source_name": "Google News — Gruha Lakshmi",
-    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaFpkdGxLMjYzZnlzZFU1MU9NTHplck9iamZVWC1RYUc3MFVNbHJTellfVG1wdDUwSkRoOEVEcGRkdm0yTmc0RmNJZEkxaVFxRU52b0hPb1RiNHJhbnpVR05xQ09WcUMtdUtPd0dzY1JnUXlFaTlHdmhYQ1NCSXA0RXh1QlA4SDFzbzhqU0FPUjdKQXJ2ZGphN0YxRjJSYmZyVFdMekVMTEpXZU5OVmhmU2xLM2JGdWxTakdLYmZWVUtneW5lWHhfZmdLRXJhU3FWQUh1Qk1lQXRoelQ3RzJFZEZ6bnlfaDdfSWtjbWhhdXdZOWhsckHSAfsBQVVfeXFMTnVfZUNzSExValBYM185QmdYdmx5RlZFT3QzWTQ5bjZ4QXZ4d3p2MGhnb1VGcWRoUXZCS2ZDVkJWUUxoeFJvN0tXQnN4cERQMTJJdURHWk5XTUlTaXhWZE9zRkxwcjJ2MzhmallfTVJKR0NGVE9MSnJ3dWNiVWNDZGlaajhDcDFnUm9mYXlwc3h1X296dFNZallwdUlYTkk2VHhWZmNpNkZWbEJQVjY4QnEtNG5IQXpBZFVZUEpDWWJJbDE0TnZ1UDNBNTFfUEJKakwxMk40SWJ4UllLelNJdFREMXlYdGxsNElVaWJ2TkI3UlVoZUMydW1fS00?oc=5",
-    "excerpt": "Karnataka Congress Govt in dock: Rs 2.79 crore Gruha Lakshmi payments made to dead beneficiaries in Koppal Organiser",
-    "pillar_slug": "schemes",
-    "matched_guide_slug": "gruha-lakshmi-status",
-    "source_published_at": "2026-12-29T12:04:36+00:00",
-    "fetched_at": "2026-12-29T19:00:06.046383+00:00"
-  },
-  {
-    "id": 9,
-    "title": "Karnataka teacher recruitment 2027: Exam postponed to February 15 as government plans changes to eligibility rules - Education Times",
-    "source_name": "Google News — Karnataka govt",
-    "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVFEzWTBFbmlsRmVISFU5V2pOZ3VYVmRleV9iNkJuYWxSZ2ttQVZJOG9DaDRnNXBfbDBFSDVPSmQ4N2ZJWHJjRU45SnJldlRWeU9fclpROUltOVRsVkZyVm8tNEVzQTlFaWdlRzZQQkM1VHBJc09NRFEwaHNPS1J6TGZjSkJEcmJ6UmtsTm9pblZZdTJFc1oyWWU5cFZUWWVuMHBBNTY5cmZOU1YzQUhFNGIxZVBGSGp5ZWVDd2kxMzBjdnBlMFFDOVk4aXJvWVFyMXVwc25KX2EwS2QtSVc1WFg2bjBsSXJ5ckF5cHJiVnlMZGowRU54S3NYMW9YdG55MVNDNmh30gGLAkFVX3lxTFBrUTVaaVRQRDc5NlR6WGxHbHE1YkpxeUtERVVFcG9tZktVcldBY2k4S2NrUUdxY1JGME03R2tqTldDV1EtWUduNUFJT0pVanJXMnBIZ1g3UUVpeWFQU1prOWMwdkxyRkFOSEdnYWtHVzJOMzBYaGNQNVNLcVNVelNoTk9PWVlGMmN6dDNwWnlVVnpEeEdjQnVfS1FXdGp2NHBrdnQyc2NGSExndUVjWlFiYTRoRHdaV2NKRkVHSmg3YndJbTdCNFJhOFNpbFZWN0lId2xrR0lPTjJCOFRuVl9HQnBjRXRWZk9qRTFPMk1TQmE3UFVKQS1DSTZuY2xlOHJJcXNiZGZmZWloTQ?oc=5",
-    "excerpt": "Karnataka teacher recruitment 2027: Exam postponed to February 15 as government plans changes to eligibility rules Education Times",
-    "pillar_slug": "jobs",
-    "matched_guide_slug": null,
-    "source_published_at": "2026-12-27T06:29:00+00:00",
-    "fetched_at": "2026-12-29T19:00:05.530625+00:00"
+    "fetched_at": "2026-12-30T09:45:59.201103+00:00"
   },
   {
     "id": 8,
     "title": "Karnataka School Holiday List 2027: Month Wise Dates and Important Festivals - Jagran Josh",
     "source_name": "Google News — Karnataka govt",
-    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFVRcWdSa0llRS13alpnVE5OM1BkVkh3VGdKRm9ab0VxcGtrVHFfUlY3OUp0WkZTWktrQXpLVkhDdmZpa3pjNklmR2NKOXk0dW5fT2h0S2hYU0QyUUpsNnBtWms1amZPTTFKX1RPSnNSWVNJbEhPelVUWlJOSFdEUEZORzhLZlB6bWU5dTJhX0lBR1hhclh2RWVtTmFxUThkQXNzc0labG91aFZKdVR2WnV0WHk5TjdTQnczaW41U3hmeGloM2pWUdIByAFBVV95cUxNcFVRcWdSa0llRS13alpnVE5OM1BkVkh3VGdKRm9ab0VxcGtrVHFfUlY3OUp0WkZTWktrQXpLVkhDdmZpa3pjNklmR2NKOXk0dW5fT2h0S2hYU0QyUUpsNnBtWms1amZPTTFKX1RPSnNSWVNJbEhPelVUWlJOSFdEUEZORzhLZlB6bWU5dTJhX0lBR1hhclh2RWVtTmFxUThkQXNzc0labG91aFZKdVR2WnV0WHk5TjdTQnczaW41U3hmeGloM2pWUQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzMwSzZodU1fMWNRYjN3NHJ6UkZRaTFOREdMdzhObVF2bGJXU1lhRUljcGk1OEdxUGJTUlJ5OTE5NTZfSWFBbUgtTnlNY2NKMTY5YkY2cHhlODZZMTVKd2RQd1hmclVRcUpaTFpxU255eVlpYWpOUzFpU1NZUWVJRXlLbHZTTUU2T1VaT3l2UVlPRnpib05TRUc1c3I2RGV3Ul9LcUh1d0F3dGpRcVVqV1l4VkxCTUxaOHpSRDlRVnhWQdIByAFBVV95cUxNcFVRcWdSa0llRS13alpnVE5OM1BkVkh3VGdKRm9ab0VxcGtrVHFfUlY3OUp0WkZTWktrQXpLVkhDdmZpa3pjNklmR2NKOXk0dW5fT2h0S2hYU0QyUUpsNnBtWms1amZPTTFKX1RPSnNSWVNJbEhPelVUWlJOSFdEUEZORzhLZlB6bWU5dTJhX0lBR1hhclh2RWVtTmFxUThkQXNzc0labG91aFZKdVR2WnV0WHk5TjdTQnczaW41U3hmeGloM2pWUQ?oc=5",
     "excerpt": "Karnataka School Holiday List 2027: Month Wise Dates and Important Festivals Jagran Josh",
     "pillar_slug": "schemes",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-27T10:24:12+00:00",
-    "fetched_at": "2026-12-29T19:00:05.529474+00:00"
+    "fetched_at": "2026-12-30T09:45:58.708653+00:00"
   },
   {
     "id": 7,
-    "title": "Free student bus pass scheme sees 10.5 lakh beneficiaries in Karnataka - The New Indian Express",
+    "title": "Teega Siri: Karnataka Farmers Who Grow Teak Alongside Crops to Get 70% of Harvest Income, Minister Says - The Bengaluru Live",
     "source_name": "Google News — Karnataka govt",
-    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMDRzMUpPVVhXUWdWaGEtTUNiQ1VvZmxyNER5WUhnSEpNdGptT1FySWFpS29pNVliVjBFUFlKc1pYUXFlRTM3Mlg4cHlfRHFzbUZvSG5Vekdpby1YU09tdldVU0l5b3RXdjEyMmpUMFFDdzJLOXJHS1RILUxmX0d0c0lNVnVFalFEb3pfSVhBU3dtdzVxeU9BY2pHY3oxQnpWSllfWlg4bXJ5bFg3c3lvUnYzOUlkUG5IdV90YVUya25DRkd5OVJ4RUNBZ9IB2AFBVV95cUxPOXM4WEN4RTdIRmo2cFh6TU9FSkh5Uy1mRktpRFU3amctWXNQaTMzT0J5Y19qblhxTnBKbGRIXzBITzhXenAzUzV4ekhNWEN5NGxmTkR6OS1mcjRQTDFGdVZReFdPWE9uOFI5TkVORnpHQjdfVHdxYnFIZ0pBdHloZ3AyaTV0OFhzUjl1T251T1RkZEZEUnVSS1BxblJGaG9zSVNSYzRjLUVfRDE0V3dkdk9aaE9WaWxkM2lXWm9qWTFUTHJQRVd1S2hRMVVSS0NnQ01aLTIxVXU?oc=5",
-    "excerpt": "Free student bus pass scheme sees 10.5 lakh beneficiaries in Karnataka The New Indian Express",
-    "pillar_slug": "schemes",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd1FJTkN2eFhsbUJPM19SNjVrV2NaX1BmYUNDMmt0X08xT094NGJ0OEZtODU4Rkxlc0J1STR3Nm52WHRNUUVIYlhCam5KMVhKVE9ZVV9HN0tVNkhLb2k3RWlxVlVCZUxwQ2pMLXdTbGQyTk5OTE1RcHM1aWhtbTZUcjRlYzQ4V3dDQk15NlRGR2ZPdXVHaHNOVnhab3dPa1pGTHZGSUg1Ti1ib1lHeU15YUV3bVVNaDV6SWc5Ny1xUDRycHVPRXdLR3p0elY2MHNoN3c4YVhtaw?oc=5",
+    "excerpt": "Teega Siri: Karnataka Farmers Who Grow Teak Alongside Crops to Get 70% of Harvest Income, Minister Says The Bengaluru Live",
+    "pillar_slug": "agriculture",
     "matched_guide_slug": null,
-    "source_published_at": "2026-12-26T02:05:31+00:00",
-    "fetched_at": "2026-12-29T19:00:05.527956+00:00"
+    "source_published_at": "2026-12-29T17:42:55+00:00",
+    "fetched_at": "2026-12-30T09:45:58.707065+00:00"
   },
   {
     "id": 6,
@@ -184,32 +140,43 @@
     "pillar_slug": "schemes",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-24T03:39:00+00:00",
-    "fetched_at": "2026-12-29T19:00:05.526401+00:00"
+    "fetched_at": "2026-12-30T09:45:58.705443+00:00"
   },
   {
     "id": 5,
-    "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Other Posts, Last Date To Apply - Adda247",
+    "title": "Karnataka BEd Admission 2026: Round 3 Dates (Out), Option Entry (December 31) & Seat Allotment - Careers360",
     "source_name": "Google News — Karnataka govt",
-    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HeFZFZjV1WE4xODBsTmNhLVVIRU1tWXBPdUw3c3lSS3k4NTJua1FsSjhyY2JxbG4td2xYTk54Y0hsdkJpRzJra0NlakFYTDFsMGoyTE15WEp6NDJ1RFJSYWJfVHltdV82a3QtZ0tKZU8?oc=5",
-    "excerpt": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Other Posts, Last Date To Apply Adda247",
-    "pillar_slug": "jobs",
-    "matched_guide_slug": "karnataka-police-recruitment",
-    "source_published_at": "2026-12-29T16:16:33+00:00",
-    "fetched_at": "2026-12-29T19:00:05.524878+00:00"
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92MXdsb3BveEpsTDktTlFPRW4zemVYa1pVeDBoVGZseWo1aHNnbDJGcHRPaWk4SkV4bVd0Nlc5clV1RVlPY3VibUFHLXkzLWktbDh2TjgwaWNZSE1zMlZxTWV2UVVSSzRET2tZU2NOdnphSkts?oc=5",
+    "excerpt": "Karnataka BEd Admission 2026: Round 3 Dates (Out), Option Entry (December 31) & Seat Allotment Careers360",
+    "pillar_slug": "education",
+    "matched_guide_slug": null,
+    "source_published_at": "2026-12-30T05:15:00+00:00",
+    "fetched_at": "2026-12-30T09:45:58.703847+00:00"
   },
   {
     "id": 4,
-    "title": "Teega Siri: Karnataka Farmers Who Grow Teak Alongside Crops to Get 70% of Harvest Income, Minister Says - The Bengaluru Live",
+    "title": "Karnataka teacher recruitment 2027: Exam postponed to February 15 as government plans changes to eligibility rules - Education Times",
     "source_name": "Google News — Karnataka govt",
-    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd1FJTkN2eFhsbUJPM19SNjVrV2NaX1BmYUNDMmt0X08xT094NGJ0OEZtODU4Rkxlc0J1STR3Nm52WHRNUUVIYlhCam5KMVhKVE9ZVV9HN0tVNkhLb2k3RWlxVlVCZUxwQ2pMLXdTbGQyTk5OTE1RcHM1aWhtbTZUcjRlYzQ4V3dDQk15NlRGR2ZPdXVHaHNOVnhab3dPa1pGTHZGSUg1Ti1ib1lHeU15YUV3bVVNaDV6SWc5Ny1xUDRycHVPRXdLR3p0elY2MHNoN3c4YVhtaw?oc=5",
-    "excerpt": "Teega Siri: Karnataka Farmers Who Grow Teak Alongside Crops to Get 70% of Harvest Income, Minister Says The Bengaluru Live",
-    "pillar_slug": "agriculture",
+    "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVFEzWTBFbmlsRmVISFU5V2pOZ3VYVmRleV9iNkJuYWxSZ2ttQVZJOG9DaDRnNXBfbDBFSDVPSmQ4N2ZJWHJjRU45SnJldlRWeU9fclpROUltOVRsVkZyVm8tNEVzQTlFaWdlRzZQQkM1VHBJc09NRFEwaHNPS1J6TGZjSkJEcmJ6UmtsTm9pblZZdTJFc1oyWWU5cFZUWWVuMHBBNTY5cmZOU1YzQUhFNGIxZVBGSGp5ZWVDd2kxMzBjdnBlMFFDOVk4aXJvWVFyMXVwc25KX2EwS2QtSVc1WFg2bjBsSXJ5ckF5cHJiVnlMZGowRU54S3NYMW9YdG55MVNDNmh30gGLAkFVX3lxTFBrUTVaaVRQRDc5NlR6WGxHbHE1YkpxeUtERVVFcG9tZktVcldBY2k4S2NrUUdxY1JGME03R2tqTldDV1EtWUduNUFJT0pVanJXMnBIZ1g3UUVpeWFQU1prOWMwdkxyRkFOSEdnYWtHVzJOMzBYaGNQNVNLcVNVelNoTk9PWVlGMmN6dDNwWnlVVnpEeEdjQnVfS1FXdGp2NHBrdnQyc2NGSExndUVjWlFiYTRoRHdaV2NKRkVHSmg3YndJbTdCNFJhOFNpbFZWN0lId2xrR0lPTjJCOFRuVl9HQnBjRXRWZk9qRTFPMk1TQmE3UFVKQS1DSTZuY2xlOHJJcXNiZGZmZWloTQ?oc=5",
+    "excerpt": "Karnataka teacher recruitment 2027: Exam postponed to February 15 as government plans changes to eligibility rules Education Times",
+    "pillar_slug": "jobs",
     "matched_guide_slug": null,
-    "source_published_at": "2026-12-29T17:44:00+00:00",
-    "fetched_at": "2026-12-29T19:00:05.522839+00:00"
+    "source_published_at": "2026-12-27T06:29:00+00:00",
+    "fetched_at": "2026-12-30T09:45:58.693065+00:00"
   },
   {
     "id": 3,
+    "title": "Karnataka Congress Govt in dock: Rs 2.79 crore Gruha Lakshmi payments made to dead beneficiaries in Koppal - Organiser",
+    "source_name": "Google News — Karnataka govt",
+    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaFpkdGxLMjYzZnlzZFU1MU9NTHplck9iamZVWC1RYUc3MFVNbHJTellfVG1wdDUwSkRoOEVEcGRkdm0yTmc0RmNJZEkxaVFxRU52b0hPb1RiNHJhbnpVR05xQ09WcUMtdUtPd0dzY1JnUXlFaTlHdmhYQ1NCSXA0RXh1QlA4SDFzbzhqU0FPUjdKQXJ2ZGphN0YxRjJSYmZyVFdMekVMTEpXZU5OVmhmU2xLM2JGdWxTakdLYmZWVUtneW5lWHhfZmdLRXJhU3FWQUh1Qk1lQXRoelQ3RzJFZEZ6bnlfaDdfSWtjbWhhdXdZOWhsckHSAfsBQVVfeXFMTnVfZUNzSExValBYM185QmdYdmx5RlZFT3QzWTQ5bjZ4QXZ4d3p2MGhnb1VGcWRoUXZCS2ZDVkJWUUxoeFJvN0tXQnN4cERQMTJJdURHWk5XTUlTaXhWZE9zRkxwcjJ2MzhmallfTVJKR0NGVE9MSnJ3dWNiVWNDZGlaajhDcDFnUm9mYXlwc3h1X296dFNZallwdUlYTkk2VHhWZmNpNkZWbEJQVjY4QnEtNG5IQXpBZFVZUEpDWWJJbDE0TnZ1UDNBNTFfUEJKakwxMk40SWJ4UllLelNJdFREMXlYdGxsNElVaWJ2TkI3UlVoZUMydW1fS00?oc=5",
+    "excerpt": "Karnataka Congress Govt in dock: Rs 2.79 crore Gruha Lakshmi payments made to dead beneficiaries in Koppal Organiser",
+    "pillar_slug": "schemes",
+    "matched_guide_slug": "gruha-lakshmi-status",
+    "source_published_at": "2026-12-29T14:04:48+00:00",
+    "fetched_at": "2026-12-30T09:45:58.647809+00:00"
+  },
+  {
+    "id": 2,
     "title": "Karnataka govt rolls out one-time loan settlement scheme - Deccan Herald",
     "source_name": "Google News — Karnataka govt",
     "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkdNQllBckRSQWFtNGpyQ182T29jNGF1UG9UN2xuSko2UlEzYzNKejZhaWFkb2N5UlJGc2FGV3lnamRkR0hRTkZHbVZzNDZSVTV5VWo3eFVZdVgteU5SaHZVTF8tNTNRajRoTFFBck5TVVNPSC12ZjNNcVRQcUQwdWFBZEs0eE5UTXlHZUVYdE92OUZEaTJ0eWk0SzJ2aHFndV9HRllTVVcxWVZZT3c?oc=5",
@@ -217,18 +184,7 @@
     "pillar_slug": "schemes",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-27T21:29:51+00:00",
-    "fetched_at": "2026-12-29T19:00:05.521839+00:00"
-  },
-  {
-    "id": 2,
-    "title": "Karnataka free student bus pass scheme: 10.5 lakh passes issued, but OTP delays leave students waiting - Education Times",
-    "source_name": "Google News — Karnataka govt",
-    "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSVNidzFMLU1QWHgyc2V4NF9hRGJqZmp6M1RHaTJSOUFjQzdNb1JYZUw0NnFvdTIzTlE3aHR4NHYwbTZDbUJLVXNNa2tLMEswWGVsZ2RMSXVxelY2WDNLU1JTTlRmbFUwcFRVb2JsQjNxbk03OUVPNVlGUEdLS2hGR2ZHaFYzaXRXbEgtZ3Q2YmZpeXJIbEpKWEgzU2Q2MUlHaXc4RU5qNHdRem5zZDl4cUFpVWthWWZ5YUFodTAxQmE2eTRGYnU4T1duRERxS2h0cURSUmJNZEJ1R1JSU0dqZFZTdXBYT0Ezb2xVNlI4RE50czRZ0gH6AUFVX3lxTE9PMEFBTzdNZzFQSFEwb2ZJb3FvNjlCWDVmQ0wyRzFUb21uNkVvSFA5QzF4TUtYM2xqQ3NEWjNOX19mcE9iX2ZPaUtmTlpYckdxdldzb1l1cWRMaUM2QVV2aUJCRkNsMlNsX19nV0loc1I4OXhJWHA3OThBZFRob2xuSkNpRzJQNW4tRWVHYVhxd053aENlWllZYkw4bGRFaXdmU1d3XzdFSGU5NzFQOER3eHlDQnZpRWFzd3J3Tm1lb2dUZzRnanVpd290MFkwcXl1dndPOUh6S19WdFJiUGVkOVdXZHlqY2RHcGd0QWtVeEtha1cyekRHLVE?oc=5",
-    "excerpt": "Karnataka free student bus pass scheme: 10.5 lakh passes issued, but OTP delays leave students waiting Education Times",
-    "pillar_slug": "schemes",
-    "matched_guide_slug": null,
-    "source_published_at": "2026-12-29T07:42:00+00:00",
-    "fetched_at": "2026-12-29T19:00:05.520849+00:00"
+    "fetched_at": "2026-12-30T09:45:58.645143+00:00"
   },
   {
     "id": 1,
@@ -239,6 +195,6 @@
     "pillar_slug": "schemes",
     "matched_guide_slug": null,
     "source_published_at": "2026-12-25T03:24:36+00:00",
-    "fetched_at": "2026-12-29T19:00:05.519038+00:00"
+    "fetched_at": "2026-12-30T09:45:58.643167+00:00"
   }
 ]
